@@ -1,6 +1,32 @@
 # Tareas y responsabilidades
 
-Reparto provisional entre Martín y Daniel. Cada integrante implementará su bloque en ambos clones. La [guía de conocimientos](CONOCIMIENTOS.md) define las restricciones de cada versión.
+Cada integrante implementará su bloque en ambos clones exclusivamente con HTML5 y CSS3. La prioridad es completar y verificar las dos portadas. Las páginas internas son un objetivo opcional posterior. La [guía de conocimientos](CONOCIMIENTOS.md) define las técnicas permitidas en cada versión.
+
+## Reparto y delimitadores de la portada
+
+Cada clave de la tabla aparece en ambos `index.html` como un par de comentarios. Se usa el mismo texto en la apertura `<!-- INICIO CLAVE -->` y en el cierre `<!-- FIN CLAVE -->`, sustituyendo `CLAVE` por la entrada exacta de la tabla. El bloque de encabezado contiene los accesos y las navegaciones. Los menús desplegables están dentro de la navegación principal.
+
+| Orden | Sección | Responsable | Clave del delimitador |
+|---:|---|---|---|
+| 1 | Encabezado e identidad institucional | Martín | `MARTIN ENCABEZADO` |
+| 1.1 | Accesos rápidos superiores | Martín | `MARTIN ACCESOS_RAPIDOS` |
+| 1.2 | Barra de navegación principal | Martín | `MARTIN NAVEGACION_PRINCIPAL` |
+| 1.2.1 | Menús desplegables | Martín | `MARTIN MENUS_DESPLEGABLES` |
+| 1.3 | Navegación móvil | Martín | `MARTIN NAVEGACION_MOVIL` |
+| 2 | Carrusel principal | Martín | `MARTIN CARRUSEL_PRINCIPAL` |
+| 3 | Presentación y buscador de carreras | Martín | `MARTIN BUSCADOR_CARRERAS` |
+| 4 | Investigación e innovación | Martín | `MARTIN INVESTIGACION_E_INNOVACION` |
+| 5 | Oferta académica | Daniel | `DANIEL OFERTA_ACADEMICA` |
+| 6 | Galerías | Daniel | `DANIEL GALERIAS` |
+| 7 | Alumni | Daniel | `DANIEL ALUMNI` |
+| 8 | Noticias | Daniel | `DANIEL NOTICIAS` |
+| 9 | Eventos | Daniel | `DANIEL EVENTOS` |
+| 10 | Acreditaciones | Daniel | `DANIEL ACREDITACIONES` |
+| 11 | Contadores | Daniel | `DANIEL CONTADORES` |
+| 12 | Pie de página | Daniel | `DANIEL PIE_DE_PAGINA` |
+| Superpuesto | Accesos flotantes | Daniel | `DANIEL ACCESOS_FLOTANTES` |
+
+Martín prepara los estilos generales iniciales. Los cambios posteriores en `general.css` se coordinan. Durante el trabajo paralelo se conserva el alcance de cada bloque según [AGENTS.md](../AGENTS.md). Para empezar la implementación cuando se autorice, Daniel trabaja en el interior de sus pares y en `css/inferior.css` de cada clon. Los recursos compartidos se referencian desde `../assets/` en HTML y `../../assets/` en CSS.
 
 ## Fase 1. Inspección y análisis
 
@@ -25,15 +51,21 @@ Reparto provisional entre Martín y Daniel. Cada integrante implementará su blo
 - [x] Documentar la procedencia y las condiciones de uso verificables de los recursos incorporados. [Registro de Martín](RECURSOS.md).
 - [x] Martín. Verificar el descargador y el catálogo local y guardar capturas de referencia en las cuatro resoluciones.
 
-## Fase 4. Clon avanzado
+## Fase 4. Preparación compartida y clon avanzado
+
+### Preparación compartida (4A)
+
+- [x] Martín. Actualizar la documentación del acuerdo HTML5 y CSS3 para ambos clones y conservar el análisis histórico.
+- [x] Martín. Crear los dos esqueletos HTML y sus hojas de estilos, y documentar el reparto y los delimitadores.
+- [x] Martín. Validar la estructura, la carga local en cuatro resoluciones, los recursos compartidos y la integridad de la referencia.
 
 ### Martín
 
-- [ ] Definir los estilos generales iniciales.
-- [ ] Implementar el encabezado institucional y la barra de navegación.
+- [x] Definir los estilos generales iniciales.
+- [ ] Implementar el encabezado institucional, los accesos rápidos y la barra de navegación.
 - [ ] Implementar menús desplegables y navegación móvil.
-- [ ] Implementar el carrusel principal.
-- [ ] Implementar el buscador de carreras.
+- [ ] Implementar el carrusel principal mediante HTML y CSS.
+- [ ] Implementar el buscador de carreras con controles HTML nativos.
 - [ ] Implementar Investigación e Innovación.
 
 ### Daniel
@@ -54,8 +86,8 @@ Reparto provisional entre Martín y Daniel. Cada integrante implementará su blo
 
 ### Martín
 
-- [ ] Definir los estilos generales iniciales con las técnicas acordadas.
-- [ ] Construir el encabezado, la barra de navegación y los menús desplegables con recursos HTML y CSS.
+- [x] Definir los estilos generales iniciales con las técnicas acordadas.
+- [ ] Construir el encabezado, los accesos rápidos, la barra de navegación y los menús con las técnicas HTML y CSS permitidas.
 - [ ] Representar el carrusel principal con una secuencia de sedes acorde al alcance académico.
 - [ ] Construir el formulario de carreras y la sección de Investigación e Innovación.
 
@@ -74,7 +106,7 @@ Reparto provisional entre Martín y Daniel. Cada integrante implementará su blo
 
 ## Fase 6. Verificación y comparación
 
-- [ ] Ambos. Eliminar los delimitadores temporales y comprobar que el código fuente final de ambos clones no contiene comentarios HTML, CSS ni JavaScript.
+- [ ] Ambos. Eliminar los delimitadores temporales y verificar que los clones finales se entregan solo con HTML y CSS, sin comentarios ni JavaScript.
 - [ ] Ambos. Ejecutar pruebas con Playwright a 1920 × 1080, 1366 × 768, 768 × 1024 y 390 × 844.
 - [ ] Ambos. Corregir los problemas detectados y volver a probar los componentes afectados.
 - [ ] Ambos. Completar la [comparación de las tres versiones](COMPARACION.md) con evidencia verificable.

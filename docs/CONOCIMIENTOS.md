@@ -2,13 +2,19 @@
 
 Estas reglas son acuerdos internos del equipo, basados en el alcance y los conocimientos declarados para los dos primeros parciales. El equipo podrá contrastar este registro con el sílabo y los ejercicios del curso cuando los incorpore como referencia. La meta de ambos clones es alcanzar la mayor fidelidad visual posible dentro de su alcance. El código académico debe ser comprensible para estudiantes de Fundamentos de Sistemas Web.
 
-## Clon avanzado
+## Acuerdo para ambos clones
 
-- HTML5 semántico y CSS3 moderno, con Flexbox, Grid, variables y funciones CSS.
-- Animaciones, transiciones y componentes responsive.
-- JavaScript nativo para manipulación del DOM, eventos, carruseles funcionales y menús interactivos.
-- Accesibilidad mediante teclado y optimización de recursos.
-- Evitar frameworks y dependencias innecesarias.
+El código entregable de ambos clones usa exclusivamente HTML5 y CSS3. Los controles que requieren programación se representan visualmente o se resuelven con capacidades nativas de HTML y CSS. La restricción se aplica a los clones. Se conservan el original, el análisis de sus tecnologías y el uso de Playwright, Python y la automatización externa de pruebas.
+
+Quedan excluidos JavaScript, TypeScript, las etiquetas `script`, los manejadores JavaScript en atributos HTML y las URL `javascript:`. También quedan excluidos React, Vue, Angular, frameworks similares, Bootstrap, Tailwind, Sass, SCSS, los generadores externos de componentes y la copia directa del código fuente original. El código final se entrega sin los delimitadores temporales ni comentarios explicativos.
+
+## Clon IA avanzado
+
+- HTML5 semántico y elementos HTML nativos interactivos.
+- CSS3 moderno, Flexbox, Grid, variables y funciones CSS.
+- Media queries, container queries, selectores avanzados, pseudoclases y pseudoelementos.
+- Animaciones, transiciones, menús HTML y CSS y carruseles mediante CSS.
+- Diseño responsive, accesibilidad por teclado y optimización de imágenes.
 
 ## Clon académico
 

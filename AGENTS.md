@@ -22,16 +22,21 @@ Usa los indicadores ✅ Completado y verificado, 🔵 En desarrollo, ⬜ Pendien
 
 ## Organización del código
 
-| Archivo futuro | Acuerdo |
-|---|---|
-| `index.html` | Uno por clon. Durante el desarrollo se pueden delimitar temporalmente los bloques de trabajo. |
-| `css/general.css` | Estilos comunes dentro de cada clon. |
-| `css/superior.css` | Estilos de las secciones superiores. Responsable inicial, Martín. |
-| `css/inferior.css` | Estilos de las secciones inferiores. Responsable inicial, Daniel. |
-| `js/superior.js` y `js/inferior.js` | Scripts opcionales de las secciones respectivas, exclusivos del clon avanzado. |
+El entregable prioritario son las dos portadas completas. El equipo puede considerar páginas internas opcionales después de terminar y verificar ambas portadas. Los dos clones se entregan exclusivamente con HTML5 y CSS3. Excluye JavaScript, archivos y etiquetas `script`, eventos JavaScript en atributos HTML y URL `javascript:`. Excluye React, Vue, Angular y herramientas similares, Bootstrap, Tailwind, Sass, SCSS y generadores externos de componentes. Usa controles HTML nativos o representaciones visuales para las funciones que requieren lógica. El original y las herramientas externas de análisis, Playwright, Python y automatización de pruebas conservan su alcance.
 
-Crea estos archivos cuando comience la implementación autorizada de cada versión.
+| Archivo | Acuerdo |
+|---|---|
+| `index.html` | Uno por clon. Conserva el orden de la portada y los delimitadores de [TAREAS.md](docs/TAREAS.md). |
+| `css/general.css` | Estilos base independientes de cada clon. Coordina cualquier cambio con ambos integrantes. |
+| `css/superior.css` | Estilos de los bloques de Martín. |
+| `css/inferior.css` | Estilos de los bloques de Daniel. |
+
+Durante el desarrollo paralelo, Martín modifica los bloques HTML que llevan su delimitador y `superior.css` en ambos clones. Daniel modifica sus bloques y `inferior.css`. Coordina con el equipo los cambios compartidos, las revisiones y las integraciones. Conserva el código y los delimitadores del compañero. Evita el reformateo completo de los HTML y las modificaciones globales innecesarias. Cada integrante actualiza únicamente las tareas que realizó y verificó.
+
+Comparte los recursos de [assets/](assets/) con rutas relativas, desde `../assets/` en HTML y `../../assets/` en CSS. Sigue las restricciones de [CONOCIMIENTOS.md](docs/CONOCIMIENTOS.md) y consulta [RECURSOS.md](docs/RECURSOS.md) para las rutas y condiciones de los archivos.
+
+Usa `.contenedor` para centrar el contenido con un máximo de 1170 px y reserva el ancho completo para los bloques que lo requieren. La base usa Helvetica con respaldo Arial, texto de 16 px y los colores del análisis de la portada. Investiga cualquier desbordamiento horizontal en el bloque que lo cause. Mantén los estilos específicos en la hoja del responsable.
 
 ### Comentarios del código
 
-Entrega el código fuente final de ambos clones sin comentarios HTML, CSS ni JavaScript. Durante el desarrollo solo se admiten comentarios temporales para delimitar los bloques asignados a Martín y Daniel. Excluye comentarios explicativos, nombres de autores, mensajes generados por IA e instrucciones del código de los clones. Elimina todos los delimitadores antes de la entrega y conserva la documentación técnica en `docs/`. Conserva intacto el código original descargado, incluidos sus comentarios.
+Entrega el código fuente final de ambos clones sin comentarios HTML ni CSS. Durante el desarrollo solo se admiten los pares temporales `INICIO` y `FIN` de los bloques asignados, con los identificadores de responsable y sección documentados en [TAREAS.md](docs/TAREAS.md). Conserva los delimitadores durante el trabajo paralelo. Evita nombres de integrantes en clases e identificadores y comentarios explicativos, mensajes de IA o instrucciones en el código. Elimina todos los delimitadores antes de la entrega y conserva la documentación técnica en `docs/`. Conserva intacto el código original descargado, incluidos sus comentarios.
