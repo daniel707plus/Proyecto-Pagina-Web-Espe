@@ -62,7 +62,7 @@ Martín prepara los estilos generales iniciales. Los cambios posteriores en `gen
 ### Martín
 
 - [x] Definir los estilos generales iniciales.
-- [ ] Implementar el encabezado institucional, los accesos rápidos y la barra de navegación.
+- [x] Implementar el encabezado institucional, los accesos rápidos y la barra de navegación. Validado con Edge a 1920 × 1080, 1366 × 768, 768 × 1024 y 390 × 844.
 - [ ] Implementar menús desplegables y navegación móvil.
 - [ ] Implementar el carrusel principal mediante HTML y CSS.
 - [ ] Implementar el buscador de carreras con controles HTML nativos.
