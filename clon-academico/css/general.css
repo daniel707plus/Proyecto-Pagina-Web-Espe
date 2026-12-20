@@ -1,0 +1,41 @@
+body,
+.contenedor,
+img {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #ffffff;
+  color: #4d4d4d;
+  font-family: Helvetica, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.contenedor {
+  width: 85.5%;
+  max-width: 1170px;
+  margin: 0 auto;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: #00723d;
+}
+
+a:hover,
+a:focus {
+  color: #006739;
+}
+
+@media screen and (min-width: 481px) {
+  .contenedor {
+    width: 90%;
+  }
+}

@@ -13,7 +13,7 @@ Proyecto grupal de **Fundamentos de Sistemas Web** de la **Universidad de las Fu
 
 El proyecto parte de la portada institucional de la ESPE. El objetivo general es desarrollar dos implementaciones independientes de esa portada y compararlas con el código original para documentar diferencias en el diseño, el comportamiento y el mantenimiento.
 
-El alcance provisional comprende la página principal completa, desde el encabezado hasta el pie, con el contenido que aparece al desplazarse. Las páginas internas, plataformas institucionales, servicios de autenticación, bases de datos y backend quedan fuera del alcance.
+La prioridad es reproducir la página principal completa, desde el encabezado hasta el pie, incluido el contenido que aparece al desplazarse. Las páginas internas son un objetivo opcional después de terminar y verificar ambas portadas. Las plataformas institucionales, la autenticación, las bases de datos y el backend quedan fuera del proyecto.
 
 Este es un ejercicio exclusivamente académico que se desarrolla de forma independiente de la institución. [Portal público de referencia](https://www.espe.edu.ec/)
 
@@ -22,8 +22,10 @@ Este es un ejercicio exclusivamente académico que se desarrolla de forma indepe
 | Versión | Propósito | Tecnologías |
 |---|---|---|
 | Original | Conservar una referencia local para el análisis y la comparación. | Tecnologías del portal público descritas en el [análisis preliminar](docs/ANALISIS.md). |
-| Clon avanzado | Reproducir el diseño y las interacciones de la portada con apoyo de IA. | HTML5 semántico, CSS3 moderno y JavaScript nativo. |
-| Clon académico | Reproducir la portada con apoyo de IA dentro de los conocimientos de los dos primeros parciales. | HTML5 y CSS externo, según los [acuerdos de implementación](docs/CONOCIMIENTOS.md). |
+| Clon avanzado | Reproducir la portada con apoyo de IA y técnicas modernas de diseño e interacción. | HTML5 semántico y CSS3 moderno. |
+| Clon académico | Reproducir la portada dentro de los conocimientos de los dos primeros parciales. | HTML5 y CSS3 con las técnicas de clase descritas en [CONOCIMIENTOS.md](docs/CONOCIMIENTOS.md). |
+
+Ambos clones excluyen JavaScript por acuerdo del equipo. Las interacciones se compararán según lo que pueda resolverse con HTML nativo y CSS. El original conserva sus tecnologías y la documentación histórica. Playwright, Python y las demás herramientas externas de análisis y pruebas siguen disponibles.
 
 ## Estructura del repositorio
 
@@ -31,10 +33,17 @@ Este es un ejercicio exclusivamente académico que se desarrolla de forma indepe
 original/
 └── css/
 clon-ia/
-├── css/
-└── js/
-clon-academico/
+├── index.html
 └── css/
+    ├── general.css
+    ├── superior.css
+    └── inferior.css
+clon-academico/
+├── index.html
+└── css/
+    ├── general.css
+    ├── superior.css
+    └── inferior.css
 assets/
 ├── imagenes/
 ├── iconos/
@@ -44,18 +53,24 @@ docs/
 ├── CONOCIMIENTOS.md
 ├── TAREAS.md
 ├── COMPARACION.md
+├── ORIGINAL.md
+├── RECURSOS.md
 └── inventario-enlaces-espe.csv
+scripts/
+├── descargar_original.py
+├── descargar_recursos.py
+└── recursos-portada.csv
 AGENTS.md
 README.md
 .gitignore
 ```
 
-`assets/` agrupa recursos que el equipo pueda compartir. Cada implementación tendrá sus propios archivos fuente. Los directorios preparados para trabajo posterior se conservan con archivos `.gitkeep`.
+`assets/` agrupa los recursos gráficos que comparten ambas implementaciones. Cada una tiene su propio HTML y sus hojas de estilo. El [procedimiento de recursos](docs/RECURSOS.md) explica cómo obtener los archivos locales que Git excluye y cómo referenciarlos desde los clones.
 
 ## Colaboración con Git
 
-Cada integrante trabaja en su rama de funcionalidad. Antes de editar, comprueba la rama y el estado de Git, revisa las tareas asignadas y conserva los cambios del compañero. El equipo coordina la revisión de los cambios y su integración en `main` mediante solicitudes de incorporación de cambios. Los agentes esperan autorización explícita del usuario local antes de ejecutar commits, push, merge o pull. Las reglas de trabajo están en [AGENTS.md](AGENTS.md) y el reparto provisional en [TAREAS.md](docs/TAREAS.md).
+Cada integrante trabaja en su rama y en los bloques HTML y la hoja CSS asignados. Los cambios en `general.css` y las integraciones se coordinan entre ambos. El equipo revisa los cambios e integra en `main` mediante solicitudes de incorporación. Los agentes comprueban la rama y el estado de Git antes de editar y esperan autorización explícita del usuario local antes de ejecutar commits, push, merge o pull. [Reglas de trabajo](AGENTS.md) · [Reparto y delimitadores](docs/TAREAS.md)
 
 ## Estado actual
 
-La inspección preliminar de la portada ya se realizó con Playwright y Edge. Esta fase deja preparada la arquitectura, el [inventario de enlaces](docs/inventario-enlaces-espe.csv) y la [plantilla de comparación](docs/COMPARACION.md). La obtención del código original y el desarrollo de ambos clones están pendientes.
+La inspección de la portada, la copia local del original y la selección de recursos ya están documentadas. Ambos clones cuentan con estructura HTML y estilos generales iniciales. La implementación visual de las secciones queda pendiente. [Copia original](docs/ORIGINAL.md) · [Inventario de enlaces](docs/inventario-enlaces-espe.csv) · [Plantilla de comparación](docs/COMPARACION.md)

@@ -1,0 +1,54 @@
+:root {
+  --fondo-pagina: #ffffff;
+  --texto-pagina: #4d4d4d;
+  --verde-institucional: #00723d;
+  --verde-enlace-activo: #006739;
+  --ancho-contenedor: 1170px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--fondo-pagina);
+  color: var(--texto-pagina);
+  font-family: Helvetica, Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.contenedor {
+  inline-size: min(90%, var(--ancho-contenedor));
+  margin-inline: auto;
+}
+
+img {
+  display: block;
+  max-inline-size: 100%;
+  block-size: auto;
+}
+
+a {
+  color: var(--verde-institucional);
+  text-underline-offset: 0.15em;
+}
+
+a:hover,
+a:focus-visible {
+  color: var(--verde-enlace-activo);
+}
+
+a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
+@media (width <= 480px) {
+  .contenedor {
+    inline-size: 85.5%;
+  }
+}
