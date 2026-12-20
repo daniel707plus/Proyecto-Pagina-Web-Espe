@@ -12,8 +12,17 @@
   display: grid;
   grid-template-columns: auto minmax(0, 1fr);
   align-items: center;
-  background-color: #f6f8f7;
   border-block-end: 1px solid #d7e5dd;
+}
+
+.encabezado-institucional::before {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background-color: rgb(246 250 247 / 88%);
+  backdrop-filter: blur(10px);
+  content: "";
+  pointer-events: none;
 }
 
 .encabezado-institucional ul {
@@ -625,5 +634,346 @@
   .grupo-desplegable > summary::after,
   .categoria-desplegable > summary::after {
     transition: none;
+  }
+}
+
+.carrusel-sedes {
+  --duracion-sede: 6s;
+  --ciclo-sedes: calc(3 * var(--duracion-sede));
+  --margen-sedes: clamp(17px, 4vw, 64px);
+  position: relative;
+  isolation: isolate;
+  block-size: clamp(590px, 66.3vh, 716px);
+  margin-block-start: -100px;
+  background-color: #193b2b;
+}
+
+.diapositiva-sede,
+.fondo-sede {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.turno-matriz {
+  --imagen-sede: url("../../assets/imagenes/terceros-local/carrusel/matriz-sangolqui.webp");
+  --fase-sede: 0s;
+}
+
+.turno-latacunga {
+  --imagen-sede: url("../../assets/imagenes/terceros-local/carrusel/sede-latacunga.webp");
+  --fase-sede: calc(-2 * var(--duracion-sede));
+}
+
+.turno-santo-domingo {
+  --imagen-sede: url("../../assets/imagenes/terceros-local/carrusel/sede-santo-domingo.webp");
+  --fase-sede: calc(-1 * var(--duracion-sede));
+}
+
+.fondo-sede {
+  background: var(--imagen-sede) center / cover no-repeat;
+  opacity: 0;
+}
+
+.fondo-sede video {
+  display: block;
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: cover;
+}
+
+.ficha-sede {
+  position: absolute;
+  z-index: 1;
+  inset-inline-start: var(--margen-sedes);
+  inset-block-end: 34px;
+  inline-size: min(calc(100% - 2 * var(--margen-sedes)), clamp(335px, 25vw, 455px));
+  padding: clamp(14px, 1.55vw, 23px);
+  border: 1px solid rgb(255 255 255 / 72%);
+  border-inline-start: 4px solid var(--verde-institucional);
+  border-radius: 16px;
+  background-color: rgb(248 253 249 / 83%);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 12px 28px rgb(7 32 20 / 21%);
+  color: #17241c;
+  visibility: hidden;
+  pointer-events: auto;
+}
+
+.ficha-sede h2 {
+  margin: 0 0 0.9rem;
+  font-size: clamp(1.2rem, 2vw, 1.55rem);
+  font-weight: 800;
+  line-height: 1.08;
+  text-transform: uppercase;
+}
+
+.ficha-sede h2 strong {
+  display: block;
+  color: var(--verde-enlace-activo);
+  font-size: clamp(1.55rem, 2.4vw, 2.1rem);
+  overflow-wrap: anywhere;
+}
+
+.enlaces-sede {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.enlaces-sede a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  min-block-size: 41px;
+  padding: 0.5rem 0.65rem;
+  border: 1px solid var(--verde-institucional);
+  border-radius: 10px;
+  font-size: clamp(0.82rem, 1.15vw, 0.95rem);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.enlaces-sede .explorar-sede {
+  background-color: var(--verde-institucional);
+  color: #fff;
+}
+
+.enlaces-sede .explorar-sede:hover {
+  background-color: #005a30;
+}
+
+.enlaces-sede .recorrido-sede {
+  background-color: rgb(255 255 255 / 64%);
+  color: var(--verde-enlace-activo);
+}
+
+.enlaces-sede .recorrido-sede:hover {
+  background-color: #fff;
+}
+
+.carrusel-sedes .icono-encabezado {
+  font-family: "Iconos ESPE";
+  font-size: 1.1em;
+  line-height: 1;
+}
+
+.controles-sedes {
+  position: absolute;
+  z-index: 2;
+  inset-block-end: 13px;
+  inset-inline: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.3rem;
+  inline-size: fit-content;
+  max-inline-size: calc(100% - 20px);
+  margin-inline: auto;
+  padding: 0.2rem 0.35rem;
+  border: 1px solid #d2e4d9;
+  border-radius: 30px;
+  background-color: rgb(249 253 250 / 94%);
+  box-shadow: 0 3px 15px #132f2452;
+  color: #19382a;
+}
+
+.selector-sedes {
+  display: flex;
+  min-inline-size: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.texto-lector-sedes,
+.opcion-sede input {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.opcion-sede,
+.bajar-sedes {
+  display: grid;
+  place-items: center;
+  min-inline-size: 28px;
+  min-block-size: 34px;
+  padding-inline: 0.3rem;
+  border-radius: 20px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.opcion-sede:has(input:focus-visible) {
+  outline: 2px solid var(--verde-institucional);
+  outline-offset: -1px;
+}
+
+.opcion-sede:has(input:checked),
+.opcion-sede:hover {
+  background-color: #e4f1e8;
+  color: var(--verde-enlace-activo);
+}
+
+.marca-sede {
+  inline-size: 8px;
+  block-size: 8px;
+  border-radius: 50%;
+  background-color: #71897a;
+}
+
+.indicador-sede:has(input:checked) .marca-sede,
+.carrusel-sedes:has(#sedes-automaticas:checked) .turno-matriz .marca-sede {
+  background-color: var(--verde-institucional);
+  box-shadow: 0 0 0 2px #d2e6d9;
+}
+
+.texto-inicio,
+.texto-reanudar,
+.opcion-pausa:has(input:checked) .texto-pausar {
+  display: none;
+}
+
+.opcion-pausa:has(input:checked) .texto-reanudar {
+  display: inline;
+}
+
+.bajar-sedes {
+  min-inline-size: 34px;
+  border: 1px solid #c9dfd0;
+  text-decoration: none;
+}
+
+.bajar-sedes:hover {
+  background-color: #e4f1e8;
+}
+
+.avance-sedes {
+  position: absolute;
+  inset: auto 0 0;
+  block-size: 3px;
+  background-color: #38aa68;
+  opacity: 0;
+  transform-origin: left;
+}
+
+.carrusel-sedes:has(:is(#sedes-automaticas, #seleccionar-matriz):checked) .turno-matriz .fondo-sede,
+.carrusel-sedes:has(#seleccionar-latacunga:checked) .turno-latacunga .fondo-sede,
+.carrusel-sedes:has(#seleccionar-santo-domingo:checked) .turno-santo-domingo .fondo-sede {
+  opacity: 1;
+}
+
+.carrusel-sedes:has(:is(#sedes-automaticas, #seleccionar-matriz):checked) .turno-matriz .ficha-sede,
+.carrusel-sedes:has(#seleccionar-latacunga:checked) .turno-latacunga .ficha-sede,
+.carrusel-sedes:has(#seleccionar-santo-domingo:checked) .turno-santo-domingo .ficha-sede {
+  visibility: visible;
+}
+
+.carrusel-sedes:has(#pausar-sedes:checked) video {
+  visibility: hidden;
+}
+
+.carrusel-sedes:has(#pausar-sedes:checked, .ficha-sede:focus-within) {
+  --estado-ciclo: paused;
+}
+
+@keyframes alternar-fondos-sedes {
+  0%, 29% { opacity: 1; }
+  33.333%, 96% { opacity: 0; }
+  100% { opacity: 1; }
+}
+
+@keyframes mostrar-ficha-sede {
+  0% { visibility: visible; }
+  33.333%, 100% { visibility: hidden; }
+}
+
+@keyframes marcar-sede {
+  0% {
+    background-color: var(--verde-institucional);
+    box-shadow: 0 0 0 2px #d2e6d9;
+  }
+
+  33.333%, 100% {
+    background-color: #71897a;
+    box-shadow: none;
+  }
+}
+
+@keyframes avanzar-sede {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .carrusel-sedes:has(#sedes-automaticas:checked) .fondo-sede {
+    animation: alternar-fondos-sedes var(--ciclo-sedes) linear infinite var(--fase-sede);
+  }
+
+  .carrusel-sedes:has(#sedes-automaticas:checked) .ficha-sede {
+    animation: mostrar-ficha-sede var(--ciclo-sedes) steps(1, end) infinite var(--fase-sede);
+  }
+
+  .carrusel-sedes:has(#sedes-automaticas:checked) .marca-sede {
+    animation: marcar-sede var(--ciclo-sedes) steps(1, end) infinite var(--fase-sede);
+  }
+
+  .carrusel-sedes:has(#sedes-automaticas:checked) .avance-sedes {
+    opacity: 1;
+    animation: avanzar-sede var(--duracion-sede) linear infinite;
+  }
+
+  .carrusel-sedes:has(#sedes-automaticas:checked) :is(.fondo-sede, .ficha-sede, .marca-sede, .avance-sedes) {
+    animation-play-state: var(--estado-ciclo, running);
+  }
+}
+
+@media (hover: hover) {
+  .carrusel-sedes:has(.ficha-sede:hover) {
+    --estado-ciclo: paused;
+  }
+}
+
+@media (width <= 1024px) {
+  .carrusel-sedes {
+    block-size: 614px;
+  }
+
+  .ficha-sede {
+    inline-size: min(455px, calc(100% - 2 * var(--margen-sedes)));
+    inset-block-end: 68px;
+  }
+}
+
+@media (width <= 600px) {
+  .carrusel-sedes {
+    --margen-sedes: 12px;
+  }
+
+  .ficha-sede {
+    inset-block-end: 74px;
+  }
+
+  .carrusel-sedes video {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .carrusel-sedes video,
+  .opcion-pausa,
+  .texto-auto {
+    display: none;
+  }
+
+  .texto-inicio {
+    display: inline;
   }
 }

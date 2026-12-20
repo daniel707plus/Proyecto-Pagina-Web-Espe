@@ -725,7 +725,102 @@
 
   <main id="contenido">
     <!-- INICIO MARTIN CARRUSEL_PRINCIPAL -->
-    <section id="carrusel-principal" aria-label="Sedes universitarias"></section>
+    <section id="carrusel-principal" class="carrusel-sedes" aria-label="Sedes universitarias">
+      <div class="controles-sedes">
+        <fieldset class="selector-sedes">
+          <legend class="texto-lector-sedes">Seleccionar una sede</legend>
+          <label class="opcion-sede opcion-automatica">
+            <input id="sedes-automaticas" type="radio" name="sede-activa" checked>
+            <span class="texto-auto">Auto<span class="texto-lector-sedes">mático</span></span>
+            <span class="texto-inicio">Inicio</span>
+          </label>
+          <label class="opcion-sede indicador-sede turno-matriz">
+            <input id="seleccionar-matriz" type="radio" name="sede-activa">
+            <span class="marca-sede" aria-hidden="true"></span>
+            <span class="texto-lector-sedes">Matriz Sangolquí</span>
+          </label>
+          <label class="opcion-sede indicador-sede turno-latacunga">
+            <input id="seleccionar-latacunga" type="radio" name="sede-activa">
+            <span class="marca-sede" aria-hidden="true"></span>
+            <span class="texto-lector-sedes">Sede Latacunga</span>
+          </label>
+          <label class="opcion-sede indicador-sede turno-santo-domingo">
+            <input id="seleccionar-santo-domingo" type="radio" name="sede-activa">
+            <span class="marca-sede" aria-hidden="true"></span>
+            <span class="texto-lector-sedes">Sede Santo Domingo</span>
+          </label>
+        </fieldset>
+        <label class="opcion-sede opcion-pausa">
+          <input id="pausar-sedes" type="checkbox" aria-label="Pausar movimiento del carrusel">
+          <span class="texto-pausar">Pausar</span>
+          <span class="texto-reanudar">Reanudar</span>
+        </label>
+        <a class="bajar-sedes" href="#buscador-carreras" aria-label="Bajar a la sección de carreras">
+          <span class="icono-encabezado" aria-hidden="true">&#xea4c;</span>
+        </a>
+      </div>
+
+      <article class="diapositiva-sede turno-matriz" aria-labelledby="titulo-matriz">
+        <div class="fondo-sede" aria-hidden="true">
+          <video autoplay muted loop playsinline poster="../assets/imagenes/terceros-local/carrusel/matriz-sangolqui.webp">
+            <source src="../assets/videos/terceros-local/carrusel/matriz-sangolqui.mp4" type="video/mp4"
+                    media="(min-width: 601px) and (prefers-reduced-motion: no-preference)">
+          </video>
+        </div>
+        <div class="ficha-sede">
+          <h2 id="titulo-matriz">Matriz <strong>Sangolquí</strong></h2>
+          <div class="enlaces-sede">
+            <a class="explorar-sede" href="https://www.espe.edu.ec/matriz-sangolqui/">
+              Explorar matriz <span class="icono-encabezado" aria-hidden="true">&#xea6c;</span>
+            </a>
+            <a class="recorrido-sede" href="https://tour360.espe.edu.ec/sedes">
+              <span class="icono-encabezado" aria-hidden="true">&#xef06;</span> Tour virtual 360°
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <article class="diapositiva-sede turno-latacunga" aria-labelledby="titulo-latacunga">
+        <div class="fondo-sede" aria-hidden="true">
+          <video autoplay muted loop playsinline poster="../assets/imagenes/terceros-local/carrusel/sede-latacunga.webp">
+            <source src="../assets/videos/terceros-local/carrusel/sede-latacunga.webm" type="video/webm"
+                    media="(min-width: 601px) and (prefers-reduced-motion: no-preference)">
+          </video>
+        </div>
+        <div class="ficha-sede">
+          <h2 id="titulo-latacunga">Sede <strong>Latacunga</strong></h2>
+          <div class="enlaces-sede">
+            <a class="explorar-sede" href="https://www.espe.edu.ec/sede-latacunga/">
+              Explorar sede <span class="icono-encabezado" aria-hidden="true">&#xea6c;</span>
+            </a>
+            <a class="recorrido-sede" href="https://tour360.espe.edu.ec/sedes">
+              <span class="icono-encabezado" aria-hidden="true">&#xef06;</span> Tour virtual 360°
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <article class="diapositiva-sede turno-santo-domingo" aria-labelledby="titulo-santo-domingo">
+        <div class="fondo-sede" aria-hidden="true">
+          <video autoplay muted loop playsinline poster="../assets/imagenes/terceros-local/carrusel/sede-santo-domingo.webp">
+            <source src="../assets/videos/terceros-local/carrusel/sede-santo-domingo.mp4" type="video/mp4"
+                    media="(min-width: 601px) and (prefers-reduced-motion: no-preference)">
+          </video>
+        </div>
+        <div class="ficha-sede">
+          <h2 id="titulo-santo-domingo">Sede <strong>Santo Domingo</strong></h2>
+          <div class="enlaces-sede">
+            <a class="explorar-sede" href="https://www.espe.edu.ec/sede-santo-domingo/">
+              Explorar sede <span class="icono-encabezado" aria-hidden="true">&#xea6c;</span>
+            </a>
+            <a class="recorrido-sede" href="https://tour360.espe.edu.ec/sedes">
+              <span class="icono-encabezado" aria-hidden="true">&#xef06;</span> Tour virtual 360°
+            </a>
+          </div>
+        </div>
+      </article>
+      <div class="avance-sedes" aria-hidden="true"></div>
+    </section>
     <!-- FIN MARTIN CARRUSEL_PRINCIPAL -->
 
     <!-- INICIO MARTIN BUSCADOR_CARRERAS -->
