@@ -21,8 +21,9 @@ Reparto provisional entre Martín y Daniel. Cada integrante implementará su blo
 - [x] Martín. Incorporar las reglas permanentes de seguimiento y de comentarios en `AGENTS.md`.
 - [x] Martín. Obtener el código público de la portada para la referencia local en `original/`.
 - [x] Martín. Verificar y documentar un procedimiento reproducible, el inventario de recursos y las mediciones de la copia local. [Procedimiento y resultados](ORIGINAL.md).
-- [ ] Ambos. Seleccionar y organizar imágenes, iconos y fuentes de uso compartido en `assets/`.
-- [ ] Ambos. Documentar la procedencia y las condiciones de uso de los recursos que se incorporen.
+- [x] Seleccionar y organizar imágenes, iconos y fuentes de uso compartido en `assets/`. Selección local verificada por Martín.
+- [x] Documentar la procedencia y las condiciones de uso verificables de los recursos incorporados. [Registro de Martín](RECURSOS.md).
+- [x] Martín. Verificar el descargador y el catálogo local y guardar capturas de referencia en las cuatro resoluciones.
 
 ## Fase 4. Clon avanzado
 

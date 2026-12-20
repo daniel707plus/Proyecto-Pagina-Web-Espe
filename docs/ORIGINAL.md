@@ -142,4 +142,3 @@ async (page) => {
 - Una ruta de imagen con aspecto de `linear-gradient(...)` se registró durante la observación de red y se excluyó del recuento de URL válidas. La incidencia ya figuraba en el [análisis de la portada](ANALISIS.md).
 - El script conserva los enlaces originales de HTML y CSS. La copia sirve para analizar el código, con referencias a recursos que permanecen en el servidor. Una ejecución nueva puede dejar CSS de una captura anterior en disco. Las estadísticas cuentan solo los archivos obtenidos en la ejecución correspondiente.
 - Los inventarios conservan los identificadores de versión estáticos admitidos y omiten credenciales, fragmentos y parámetros de sesión. La copia descargada y los inventarios se quedan en `original/`, excluido por `.gitignore`. El script y la documentación pueden versionarse.
-

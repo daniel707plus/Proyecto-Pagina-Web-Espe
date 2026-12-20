@@ -427,4 +427,3 @@ if __name__ == "__main__":
         principal()
     except DescargaFallida as error:
         sys.exit(f"No se pudo obtener la portada: {error}")
-
