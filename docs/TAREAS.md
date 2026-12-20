@@ -18,7 +18,9 @@ Reparto provisional entre Martín y Daniel. Cada integrante implementará su blo
 
 ## Fase 3. Original y recursos compartidos
 
-- [ ] Martín. Obtener el código público de la portada para la referencia local en `original/`.
+- [x] Martín. Incorporar las reglas permanentes de seguimiento y de comentarios en `AGENTS.md`.
+- [x] Martín. Obtener el código público de la portada para la referencia local en `original/`.
+- [x] Martín. Verificar y documentar un procedimiento reproducible, el inventario de recursos y las mediciones de la copia local. [Procedimiento y resultados](ORIGINAL.md).
 - [ ] Ambos. Seleccionar y organizar imágenes, iconos y fuentes de uso compartido en `assets/`.
 - [ ] Ambos. Documentar la procedencia y las condiciones de uso de los recursos que se incorporen.
 
@@ -71,6 +73,7 @@ Reparto provisional entre Martín y Daniel. Cada integrante implementará su blo
 
 ## Fase 6. Verificación y comparación
 
+- [ ] Ambos. Eliminar los delimitadores temporales y comprobar que el código fuente final de ambos clones no contiene comentarios HTML, CSS ni JavaScript.
 - [ ] Ambos. Ejecutar pruebas con Playwright a 1920 × 1080, 1366 × 768, 768 × 1024 y 390 × 844.
 - [ ] Ambos. Corregir los problemas detectados y volver a probar los componentes afectados.
 - [ ] Ambos. Completar la [comparación de las tres versiones](COMPARACION.md) con evidencia verificable.
