@@ -59,4 +59,34 @@ Se recorrió verticalmente la página antes de cada captura, con pausas para la 
 
 - La primera ejecución obtuvo **77 archivos únicos**, **10 695 215 bytes**, **0 duplicados de contenido descartados** y **0 descargas fallidas**, en **16,69 s**. Quedaron fuera las variantes alternativas y los recursos ajenos al alcance.
 - La segunda ejecución validó y reutilizó **77 archivos** en **0,57 s**, con **0 descargas**. Edge abrió el catálogo local, decodificó las **72 miniaturas** y cargó las **cinco fuentes**. Se comprobaron las cuatro capturas y las reglas de exclusión con `git check-ignore`.
-- Quedan fuera del manifiesto los tres videos del carrusel y la miniatura externa de YouTube de una galería. Las imágenes de las tres sedes permiten preparar una representación estática. El uso posterior de multimedia y de marcas institucionales deberá ajustarse al alcance y a las condiciones de uso que el equipo pueda verificar.
+- En la fase 3B quedaron fuera los tres videos del carrusel y la miniatura externa de YouTube de una galería. Las tres imágenes estáticas de las sedes se conservan. La miniatura de YouTube sigue fuera del manifiesto.
+
+## Videos del carrusel en la fase 4D
+
+Los tres archivos se obtuvieron de direcciones públicas del portal, sin editarlos. Las respuestas declararon tipos `video/mp4` y `video/webm`. Edge leyó las resoluciones y duraciones indicadas en la tabla. No se verificó una licencia de redistribución y los videos se mantienen para referencia académica local.
+
+| Sede y procedencia | Archivo local | Formato y resolución | Duración | Bytes |
+|---|---|---|---:|---:|
+| [Matriz Sangolquí](https://www.espe.edu.ec/wp-content/uploads/2026/06/Matriz-Banner.mp4) | `matriz-sangolqui.mp4` | MP4, 1280 × 720 | 7,07 s | 825 416 |
+| [Latacunga](https://www.espe.edu.ec/wp-content/uploads/2026/05/Espe-Latacunga-Banner.webm) | `sede-latacunga.webm` | WebM, 1280 × 720 | 8,00 s | 1 188 624 |
+| [Santo Domingo](https://www.espe.edu.ec/wp-content/uploads/2026/06/Santo-domingo.mp4) | `sede-santo-domingo.mp4` | MP4, 853 × 480 | 8,37 s | 851 565 |
+| **Total** | | | | **2 865 605** |
+
+Para obtener solo los videos, ejecuta desde la raíz:
+
+```sh
+python scripts/descargar_recursos.py --videos
+```
+
+El comando guarda los tres archivos en `assets/videos/terceros-local/carrusel/` y el registro de descarga en `assets/videos/terceros-local/descarga-videos.json`. Git excluye ambos. El comando habitual, sin `--videos`, conserva el alcance de los recursos gráficos. El clon usa las imágenes locales como respaldo, en teléfonos y con movimiento reducido.
+
+### Observación del original en Edge
+
+| Área visible | Altura del encabezado | Inicio del carrusel, desde arriba | Altura del carrusel |
+|---|---:|---:|---:|
+| 1920 × 1080 | 171 px | 71 px | 716 px |
+| 1366 × 768 | 144 px | 44 px | 590 px |
+| 768 × 1024 | 210 px | 110 px | 614 px |
+| 390 × 844 | 93 px | −7 px | 614 px |
+
+El original desplaza verticalmente una sede cada 6 s con una transición configurada de 850 ms. Tiene flecha manual de avance, una barra de progreso y videos silenciados en bucle. La tarjeta observada usa Helvetica, títulos en dos líneas de 24 y 28 px en escritorio, verde `#00723D`, fondo blanco al 57 %, desenfoque de 10 px, radio de 15 px y sombra interior clara. Las dos acciones llevan a la página pública de la sede y al mismo portal de recorridos. [Portada de la ESPE](https://www.espe.edu.ec/)

@@ -1,5 +1,6 @@
 """Descarga y cataloga la selección reproducible de recursos de la portada."""
 
+import argparse
 import csv
 import hashlib
 import json
@@ -30,6 +31,7 @@ FORMATOS = {
     ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".png": "image/png",
     ".webp": "image/webp", ".svg": "image/svg+xml", ".woff": "font/woff",
     ".woff2": "font/woff2", ".ttf": "font/ttf",
+    ".mp4": "video/mp4", ".webm": "video/webm",
 }
 MIME_ALTERNATIVOS = {
     ".woff": {"application/font-woff", "application/x-font-woff"},
@@ -52,7 +54,7 @@ class Seleccion:
     @property
     def ruta(self):
         carpeta = Path("assets") / self.grupo / "terceros-local"
-        if self.grupo == "imagenes":
+        if self.grupo in {"imagenes", "videos"}:
             carpeta /= self.seccion
         return carpeta / self.nombre
 
@@ -61,13 +63,14 @@ def leer_manifiesto():
     with MANIFIESTO.open(encoding="utf-8", newline="") as archivo:
         seleccion = [Seleccion(**fila) for fila in csv.DictReader(archivo)]
     rutas, urls = set(), set()
+    tipos = {"imagenes": "image/", "iconos": "image/", "fuentes": "font/", "videos": "video/"}
     for item in seleccion:
         url = urlsplit(item.url)
         mime = FORMATOS.get(item.extension, "")
-        tipo = "font/" if item.grupo == "fuentes" else "image/"
+        tipo = tipos.get(item.grupo)
         nombre_valido = re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*\.[a-z0-9]+", item.nombre)
         if (
-            item.grupo not in {"imagenes", "iconos", "fuentes"}
+            tipo is None
             or not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", item.seccion)
             or not nombre_valido or not mime.startswith(tipo)
             or url.hostname != HOST or url_publica(item.url, item.url) != item.url
@@ -228,6 +231,14 @@ def validar(datos, extension):
     }
     if not datos or len(datos) > LIMITE_BYTES:
         raise ValueError("Tamaño de archivo inválido")
+    if extension == ".mp4":
+        if datos[4:8] != b"ftyp" or not 16 <= int.from_bytes(datos[:4], "big") <= len(datos):
+            raise ValueError("Cabecera MP4 inválida")
+        return ()
+    if extension == ".webm":
+        if not datos.startswith(b"\x1a\x45\xdf\xa3") or b"\x42\x82\x84webm" not in datos[:64]:
+            raise ValueError("Cabecera WebM inválida")
+        return ()
     if extension not in validadores:
         return validar_fuente(datos, extension)
     dimensiones = validadores[extension](datos)
@@ -320,9 +331,15 @@ p{margin:.45rem 0}code{font-size:.82rem}
 
 
 def principal():
-    seleccion = leer_manifiesto()
-    ORIGINAL.mkdir(exist_ok=True)
-    registro = ORIGINAL / "descarga-recursos.json"
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--videos", action="store_true", help="Descarga solo los videos del carrusel.")
+    videos = parser.parse_args().videos
+    seleccion = [item for item in leer_manifiesto() if (item.grupo == "videos") == videos]
+    if videos:
+        registro = RAIZ / "assets" / "videos" / "terceros-local" / "descarga-videos.json"
+    else:
+        registro = ORIGINAL / "descarga-recursos.json"
+    registro.parent.mkdir(parents=True, exist_ok=True)
     anterior = registro_anterior(registro)
     descargador, contenidos = Descargador(), {}
     resultados = []
@@ -349,7 +366,8 @@ def principal():
         "duracion_segundos": round(time.monotonic() - inicio, 2),
     }
     guardar(registro, (json.dumps({"resumen": resumen, "recursos": resultados}, ensure_ascii=False, indent=2) + "\n").encode())
-    crear_catalogo(resultados)
+    if not videos:
+        crear_catalogo(resultados)
     print(json.dumps(resumen, indent=2))
     for fila in resultados:
         if fila["estado"] == "fallido":
