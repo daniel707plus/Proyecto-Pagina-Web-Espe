@@ -1,0 +1,46 @@
+# Temporales y archivos del sistema
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Dependencias, pruebas, cachés y registros
+.playwright-mcp/
+node_modules/
+.cache/
+.parcel-cache/
+.eslintcache
+__pycache__/
+*.log
+
+# Entorno y credenciales locales
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.json
+.npmrc.local
+
+# Preferencias locales del editor
+.vscode/
+.idea/
+*.code-workspace
+*.suo
+*.user
+
+# Copia local del portal y recursos de terceros sin permiso de redistribución
+/original/*
+!/original/.gitkeep
+!/original/css/
+/original/css/*
+!/original/css/.gitkeep
+/assets/**/terceros-local/
