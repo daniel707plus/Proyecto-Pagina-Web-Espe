@@ -70,11 +70,17 @@ Martín prepara los estilos generales iniciales. Los cambios posteriores en `gen
 
 ### Daniel
 
-- [ ] Implementar Oferta Académica y las galerías.
-- [ ] Implementar Alumni y Noticias.
-- [ ] Implementar Eventos y sus controles.
-- [ ] Implementar Acreditaciones y Contadores.
-- [ ] Implementar el pie y los accesos flotantes.
+- [x] Implementar Oferta Académica y las galerías.
+  - Galerías incorpora un control HTML para detener y reanudar ambas bandas; la pausa permite desplazarlas manualmente y respeta la preferencia de movimiento reducido.
+- [x] Implementar Alumni y Noticias.
+- [x] Implementar Eventos y sus controles.
+  - Alcance funcional del clon IA. Los filtros CSS actúan sobre los tres eventos de la muestra local, todos de tipo Encuentro y del Campus Matriz Sangolquí. Otras selecciones muestran un estado vacío con restablecimiento. La búsqueda por texto envía los parámetros GET al portal público de la ESPE, que procesa los resultados. La muestra local se actualiza manualmente en HTML. La navegación móvil usa dos enlaces a las tarjetas y admite desplazamiento horizontal nativo. En tableta y escritorio ambas tarjetas son visibles. Las animaciones respetan la preferencia de movimiento reducido.
+- [x] Implementar Acreditaciones y Contadores.
+  - Alcance funcional del clon IA. Acreditaciones usa una banda continua de logotipos con pausa y navegación horizontal. Los contadores presentan las cifras 47, 33K+, 100+ y Top 5 mediante animaciones CSS vinculadas al desplazamiento. El avance puede invertirse al desplazar hacia atrás y depende del soporte de las líneas temporales de vista. En navegadores sin ese soporte y con movimiento reducido se muestran las cifras finales en HTML. El fondo de los contadores aproxima mediante gradientes CSS la cuadrícula animada del Canvas original. Las cifras son estáticas y se actualizan manualmente.
+  - El control de pausa de Acreditaciones se sitúa antes de la banda para conservar su posición al cambiar de estado. Al detener y reanudar las bandas de Galerías y Acreditaciones, el recorrido comienza desde el inicio y se puede navegar manualmente durante la pausa.
+- [x] Implementar el pie y los accesos flotantes.
+  - Alcance funcional del clon IA. El pie incorpora los 18 enlaces de referencia. Los accesos flotantes usan HTML y CSS, con aviso de consentimiento reversible en la vista actual, enlace oficial de atención, paneles nativos y ajustes visuales de accesibilidad. El espacio final de los accesos permite alcanzar los enlaces del pie al desplazarse hasta el final. La demostración de consentimiento no almacena cookies ni preferencias. Los ajustes de accesibilidad no son un sustituto del servicio especializado del portal ni incluyen lector de pantalla, diccionario o navegación por voz. El asistente muestra respuestas de orientación y enlaces oficiales sin enviar mensajes ni conectarse a servicios de IA. Los paneles requieren soporte de `popover` y los ajustes locales se restablecen al recargar.
+  - Revisión de Daniel en las cuatro resoluciones: aviso con espacio adaptable, controles del pie y del formulario accesibles, foco visible, navegación móvil y controles de pausa comprobados con Playwright. Se ajustaron el contraste de etiquetas, espaciado de Alumni, encuadre de Galerías y fondos decorativos.
 
 ### Ambos
 
@@ -94,10 +100,15 @@ Martín prepara los estilos generales iniciales. Los cambios posteriores en `gen
 
 ### Daniel
 
-- [ ] Construir la Oferta Académica y las galerías.
-- [ ] Construir Alumni, Noticias y Eventos.
-- [ ] Construir Acreditaciones y presentar las cifras institucionales.
-- [ ] Construir el pie y los accesos flotantes.
+- [x] Construir la Oferta Académica y las galerías.
+  - Oferta Académica construida y verificada en las cuatro resoluciones con HTML5, Flexbox, CSS externo y media queries Mobile First. Galerías presenta doce recursos gráficos locales en dos grupos estáticos adaptables mediante CSS Grid e imágenes de fondo. El desplazamiento del carrusel original se representa mediante una cuadrícula visible completa. El video se enlaza a YouTube con una imagen local de la sede.
+- [x] Construir Alumni, Noticias y Eventos.
+  - Alumni construido y verificado en las cuatro resoluciones con HTML5, CSS Grid, retratos locales, fondo sólido y una inclinación estática sencilla en escritorio. Noticias construida y verificada en las cuatro resoluciones con tarjetas estáticas, imágenes locales y enlaces institucionales. Eventos construido y verificado en las cuatro resoluciones con un destacado, dos próximos eventos visibles, recursos locales y un formulario HTML que envía texto, tipo y sede mediante GET al portal institucional. Playwright verificó la solicitud mediante una respuesta simulada. La lista se actualiza manualmente en HTML y el carrusel y los filtros dinámicos locales se simplifican a una distribución estática.
+- [x] Construir Acreditaciones y presentar las cifras institucionales.
+  - Acreditaciones construida y verificada en las cuatro resoluciones con los trece logotipos locales a color y una galería estática centrada mediante Flexbox. Se conserva la ocultación móvil de la portada original. Contadores construido y verificado en las cuatro resoluciones con las cifras finales 47, 33K+, 100+ y Top 5 en HTML, CSS Grid y un fondo oscuro con líneas decorativas estáticas mediante bordes, sombras y pseudoelementos. La animación incremental y el Canvas original se simplifican a una representación estática; las cifras se actualizan manualmente.
+- [x] Construir el pie y los accesos flotantes.
+  - Pie de página construido y verificado en las cuatro resoluciones con HTML5, Flexbox, CSS Grid, logotipo y fondo locales, una capa verde RGBA y los 18 enlaces de referencia. Los cuatro grupos institucionales se ocultan en móvil como en el original; permanecen los avisos legales y las seis redes sociales. Accesos flotantes construidos y verificados en las cuatro resoluciones con enlaces fijos, paneles activados mediante anclas y la pseudoclase `:target`, formularios HTML y elementos `details`. Los paneles se muestran bajo el pie y el espacio final mantiene accesibles sus enlaces. El aviso de cookies se abre a petición del usuario y permite seleccionar y restablecer opciones ilustrativas sin gestionar cookies ni almacenar preferencias. Accesibilidad ofrece orientación sobre herramientas del navegador y del dispositivo, sin modificar el contenido de la página. El asistente presenta preguntas frecuentes y enlaces oficiales sin chat real ni IA. Playwright comprobó la apertura, cierre, navegación por teclado, controles y acceso al pie con los paneles abiertos y cerrados.
+  - Revisión de Daniel en las cuatro resoluciones: los accesos ocupan el espacio reservado al final del documento mientras existe foco en la página, sin cubrir los controles de cookies ni el formulario de Eventos durante su uso. Se verificaron los enlaces del pie, el foco y los formularios. Noticias tiene imágenes de fondo de altura uniforme con nombres accesibles. Galerías conserva sus doce recursos en distribución estática con encuadres ajustados, y se mejoraron el contraste de Eventos, el espaciado de Alumni y los fondos decorativos.
 
 ### Ambos
 
