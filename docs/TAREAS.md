@@ -101,6 +101,7 @@ Martín prepara los estilos generales iniciales. Los cambios posteriores en `gen
 - [x] Construir Alumni, Noticias y Eventos.
   - Alumni construido y verificado en las cuatro resoluciones con HTML5, CSS Grid, retratos locales, fondo sólido y una inclinación estática sencilla en escritorio. Noticias construida y verificada en las cuatro resoluciones con tarjetas estáticas, imágenes locales y enlaces institucionales. Eventos construido y verificado en las cuatro resoluciones con un destacado, dos próximos eventos visibles, recursos locales y un formulario HTML que envía texto, tipo y sede mediante GET al portal institucional. Playwright verificó la solicitud mediante una respuesta simulada. La lista se actualiza manualmente en HTML y el carrusel y los filtros dinámicos locales se simplifican a una distribución estática.
 - [ ] Construir Acreditaciones y presentar las cifras institucionales.
+  - Acreditaciones construida y verificada en las cuatro resoluciones con los trece logotipos locales a color y una galería estática centrada mediante Flexbox. Se conserva la ocultación móvil de la portada original. Contadores pendiente.
 - [ ] Construir el pie y los accesos flotantes.
 
 ### Ambos

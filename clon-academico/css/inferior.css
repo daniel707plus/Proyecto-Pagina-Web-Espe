@@ -815,3 +815,57 @@
     grid-template-columns: 1fr 200px 200px;
   }
 }
+
+#acreditaciones {
+  display: none;
+  padding: 32px 0 24px;
+  background-color: #ffffff;
+  color: #111111;
+  text-align: center;
+}
+
+#acreditaciones h2 {
+  margin: 0;
+  font-size: 28px;
+  line-height: 1.2;
+}
+
+#acreditaciones h2 span {
+  color: #00723d;
+}
+
+#acreditaciones p {
+  margin: 14px 0 23px;
+}
+
+#acreditaciones .lista-acreditaciones {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+#acreditaciones .lista-acreditaciones li {
+  width: 125px;
+}
+
+#acreditaciones .lista-acreditaciones img {
+  width: 100%;
+  height: auto;
+}
+
+@media screen and (min-width: 768px) {
+  #acreditaciones {
+    display: block;
+  }
+}
+
+@media screen and (min-width: 1025px) {
+  #acreditaciones .lista-acreditaciones li {
+    width: 150px;
+  }
+}
