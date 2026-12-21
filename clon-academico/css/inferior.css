@@ -1,0 +1,141 @@
+@font-face {
+  font-family: "Iconos oferta";
+  src: url("../../assets/fuentes/terceros-local/font-awesome-solidos.woff2") format("woff2");
+}
+
+#oferta-academica {
+  padding: 76px 0 36px;
+  background-color: #fbfbfb;
+  color: #111111;
+  text-align: center;
+}
+
+#oferta-academica .contenedor {
+  width: 95%;
+}
+
+#oferta-academica h2 {
+  margin: 0;
+  font-size: 28px;
+  line-height: 1.1;
+}
+
+#oferta-academica h2 span {
+  display: block;
+  color: #00723d;
+}
+
+#oferta-academica h2::after {
+  display: block;
+  width: 40%;
+  height: 5px;
+  margin: 30px auto 20px;
+  background-color: #00723d;
+  content: "";
+}
+
+#oferta-academica .lista-oferta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 2px 0;
+  margin: 0 auto;
+  padding: 0;
+  list-style: none;
+}
+
+#oferta-academica .lista-oferta li {
+  display: flex;
+  justify-content: center;
+  padding: 0 9px;
+  border-right: 1px solid #dedede;
+  box-sizing: border-box;
+}
+
+#oferta-academica .lista-oferta .fila-completa {
+  width: 100%;
+  border-right: 0;
+}
+
+#oferta-academica .lista-oferta a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 26px;
+  color: #111111;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+#oferta-academica .lista-oferta a:hover,
+#oferta-academica .lista-oferta a:focus {
+  color: #00723d;
+}
+
+#oferta-academica .icono-oferta {
+  color: #00723d;
+  font-family: "Iconos oferta";
+  font-size: 20px;
+}
+
+@media screen and (min-width: 481px) {
+  #oferta-academica {
+    padding: 62px 0 39px;
+  }
+
+  #oferta-academica .contenedor {
+    width: 90%;
+  }
+
+  #oferta-academica h2 span {
+    display: inline;
+  }
+
+  #oferta-academica h2::after {
+    width: 45%;
+    margin: 14px auto 22px;
+  }
+
+  #oferta-academica .lista-oferta {
+    max-width: 620px;
+    gap: 8px 0;
+  }
+
+  #oferta-academica .lista-oferta li,
+  #oferta-academica .lista-oferta .fila-completa {
+    width: auto;
+    padding: 0 14px;
+    border-right: 1px solid #dedede;
+  }
+
+  #oferta-academica .lista-oferta .ultimo-enlace {
+    border-right: 0;
+  }
+
+  #oferta-academica .lista-oferta a {
+    gap: 10px;
+    min-height: 30px;
+    font-size: 15px;
+  }
+}
+
+@media screen and (min-width: 1025px) {
+  #oferta-academica {
+    padding: 22px 0 51px;
+  }
+
+  #oferta-academica .lista-oferta {
+    max-width: 1170px;
+  }
+
+  #oferta-academica .lista-oferta li,
+  #oferta-academica .lista-oferta .fila-completa {
+    padding: 0 17px;
+  }
+
+  #oferta-academica .lista-oferta a {
+    font-size: 16px;
+  }
+}

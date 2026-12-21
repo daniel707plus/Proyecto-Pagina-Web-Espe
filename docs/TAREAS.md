@@ -97,6 +97,7 @@ Martín prepara los estilos generales iniciales. Los cambios posteriores en `gen
 ### Daniel
 
 - [ ] Construir la Oferta Académica y las galerías.
+  - Oferta Académica construida y verificada en las cuatro resoluciones con HTML5, Flexbox, CSS externo y media queries Mobile First. Galerías pendiente.
 - [ ] Construir Alumni, Noticias y Eventos.
 - [ ] Construir Acreditaciones y presentar las cifras institucionales.
 - [ ] Construir el pie y los accesos flotantes.
