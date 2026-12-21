@@ -121,7 +121,7 @@ Martín prepara los estilos generales iniciales. Los cambios posteriores en `gen
 - [ ] Revisar todos los enlaces y botones de ambas portadas. Comprobar los anclajes locales y los destinos institucionales originales, incluidos los formularios GET.
 
 - [ ] Ambos. Eliminar los delimitadores temporales y verificar que los clones finales se entregan solo con HTML y CSS, sin comentarios ni JavaScript.
-- [ ] Ambos. Ejecutar pruebas con Playwright a 1920 × 1080, 1366 × 768, 768 × 1024 y 390 × 844.
-- [ ] Ambos. Corregir los problemas detectados y volver a probar los componentes afectados.
+- [x] Ambos. Ejecutar pruebas con Playwright a 1920 × 1080, 1366 × 768, 768 × 1024 y 390 × 844. Auditoría integral en 6A y regresiones dirigidas con Edge en 6B.
+- [x] Ambos. Corregir los problemas detectados y volver a probar los componentes afectados. En 6B se verificaron los reemplazos institucionales, la reducción de movimiento, los ajustes del buscador y del encabezado, las acciones de las sedes y la transición a Galerías. El diagnóstico y las diferencias visuales restantes constan en `.playwright-mcp/fase-6b/CORRECCIONES.md`.
 - [ ] Ambos. Completar la [comparación de las tres versiones](COMPARACION.md) con evidencia verificable.
 - [ ] Ambos. Revisar la documentación y redactar las conclusiones del proyecto.
