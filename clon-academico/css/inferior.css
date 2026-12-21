@@ -501,3 +501,317 @@
     grid-template-columns: repeat(3, 1fr);
   }
 }
+
+#eventos {
+  padding: 70px 0 80px;
+  background-color: #fafafa;
+  background-image: url("../../assets/imagenes/terceros-local/eventos/patron-de-fondo.png");
+  background-position: center;
+  background-size: cover;
+  color: #171717;
+}
+
+#eventos .cabecera-eventos {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+#eventos h2 {
+  margin: 0 0 6px;
+  font-size: 20px;
+}
+
+#eventos .cabecera-eventos p {
+  margin: 0;
+  font-size: 15px;
+}
+
+#eventos .todos-eventos {
+  color: #171717;
+  font-weight: bold;
+  font-size: 15px;
+  text-decoration: none;
+}
+
+#eventos .todos-eventos span {
+  display: inline-block;
+  width: 18px;
+  height: 18px;
+  border: 1px solid #171717;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 17px;
+}
+
+#eventos .filtros-eventos {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+#eventos .busqueda-eventos {
+  display: flex;
+  gap: 8px;
+  min-width: 0;
+}
+
+#eventos .filtros-eventos input,
+#eventos .filtros-eventos select {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  height: 44px;
+  padding: 0 12px;
+  border: 1px solid #dce1e5;
+  border-radius: 10px;
+  background-color: #ffffff;
+  color: #171717;
+  font: inherit;
+  font-size: 14px;
+}
+
+#eventos .filtros-eventos button {
+  padding: 8px 14px;
+  border: 0;
+  border-radius: 8px;
+  background-color: #006b3c;
+  color: #ffffff;
+  font: inherit;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#eventos .filtros-eventos p {
+  margin: 0;
+  color: #525d66;
+  font-size: 13px;
+}
+
+#eventos .distribucion-eventos,
+#eventos .lista-eventos {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+#eventos .evento-destacado {
+  align-self: start;
+  border: 1px solid #00723d;
+  border-radius: 16px;
+  background-color: #edf4f1;
+  box-shadow: 0 10px 24px rgba(0, 114, 61, 0.18);
+}
+
+#eventos .imagen-evento {
+  position: relative;
+}
+
+#eventos .imagen-evento img {
+  width: 100%;
+  max-width: 430px;
+  height: auto;
+  margin: 0 auto;
+  border-radius: 14px 14px 0 0;
+}
+
+#eventos .distintivo-evento {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  padding: 10px;
+  border-radius: 4px;
+  background-color: #006b3c;
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+#eventos .contenido-destacado {
+  padding: 20px;
+}
+
+#eventos .titulo-destacado {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+#eventos .titulo-destacado h3 {
+  margin: 0;
+  color: #006b3c;
+  font-size: 24px;
+  line-height: 1.2;
+}
+
+#eventos .tipo-evento {
+  padding: 6px 9px;
+  border-radius: 5px;
+  background-color: #168ac0;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+#eventos .descripcion-evento {
+  margin: 8px 0 14px;
+  font-size: 13px;
+  font-weight: bold;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+#eventos .descripcion-evento::after {
+  content: "";
+  display: block;
+  width: 40px;
+  height: 3px;
+  margin-top: 12px;
+  background-color: #00723d;
+}
+
+#eventos .datos-evento {
+  display: grid;
+  gap: 12px;
+  margin: 0 0 20px;
+  padding: 0;
+  list-style: none;
+  color: #4d596b;
+  font-size: 13px;
+}
+
+#eventos .datos-evento li {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+
+#eventos .icono-evento {
+  font-family: "Iconos oferta";
+  font-weight: normal;
+  color: #617282;
+}
+
+#eventos .proximos-eventos h3 {
+  margin: 4px 0 20px;
+  font-size: 17px;
+}
+
+#eventos .proximos-eventos h3 span {
+  color: #00723d;
+}
+
+#eventos .tarjeta-evento {
+  display: flex;
+  flex-direction: column;
+  padding: 16px;
+  border: 1px solid #e3e7eb;
+  border-radius: 16px;
+  background-color: #ffffff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.07);
+}
+
+#eventos .cabecera-tarjeta-evento {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+#eventos .fecha-evento {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #4d596b;
+  font-size: 11px;
+  line-height: 1.2;
+}
+
+#eventos .fecha-evento strong {
+  color: #171717;
+  font-size: 24px;
+}
+
+#eventos .tarjeta-evento h4 {
+  margin: 12px 0 10px;
+  font-size: 16px;
+}
+
+#eventos .enlace-evento {
+  display: inline-block;
+  padding: 12px 16px;
+  border-radius: 8px;
+  background-color: #d4edda;
+  color: #006739;
+  text-align: center;
+  font-weight: bold;
+  font-size: 14px;
+  text-decoration: none;
+  transition: background-color 0.2s;
+}
+
+#eventos .evento-destacado .enlace-evento {
+  background-color: #006b3c;
+  color: #ffffff;
+}
+
+#eventos .tarjeta-evento .enlace-evento {
+  margin-top: auto;
+}
+
+#eventos .enlace-evento:hover,
+#eventos .enlace-evento:focus {
+  background-color: #b9dfc3;
+}
+
+#eventos .evento-destacado .enlace-evento:hover,
+#eventos .evento-destacado .enlace-evento:focus,
+#eventos .filtros-eventos button:hover {
+  background-color: #00532e;
+}
+
+@media screen and (min-width: 768px) {
+  #eventos {
+    padding: 60px 0 100px;
+  }
+
+  #eventos .cabecera-eventos {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+  }
+
+  #eventos .todos-eventos {
+    flex-shrink: 0;
+  }
+
+  #eventos .filtros-eventos {
+    grid-template-columns: 2fr 1fr 1fr;
+  }
+
+  #eventos .filtros-eventos p {
+    grid-column: 1 / 4;
+  }
+
+  #eventos .lista-eventos {
+    grid-template-columns: repeat(2, 1fr);
+    max-width: 580px;
+  }
+}
+
+@media screen and (min-width: 1025px) {
+  #eventos .distribucion-eventos {
+    grid-template-columns: 2fr 3fr;
+    gap: 24px;
+  }
+
+  #eventos .filtros-eventos {
+    grid-template-columns: 1fr 200px 200px;
+  }
+}
