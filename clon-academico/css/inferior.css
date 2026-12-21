@@ -139,3 +139,118 @@
     font-size: 16px;
   }
 }
+
+#galerias {
+  padding: 0 0 15px;
+  background-color: #fbfbfb;
+}
+
+#galerias .banda-galeria {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+#galerias .foto-galeria {
+  height: 145px;
+  background-color: #e5e5e5;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+#galerias .foto-electronica {
+  background-image: url("../../assets/imagenes/terceros-local/oferta/electronica-y-automatizacion.jpg");
+}
+
+#galerias .foto-petroquimica {
+  background-image: url("../../assets/imagenes/terceros-local/oferta/estudiantes-petroquimica.jpg");
+}
+
+#galerias .foto-mecanica {
+  background-image: url("../../assets/imagenes/terceros-local/oferta/estudiantes-mecanica.jpg");
+}
+
+#galerias .foto-estudiante-electronica {
+  background-image: url("../../assets/imagenes/terceros-local/oferta/estudiante-electronica.jpg");
+}
+
+#galerias .foto-laboratorio {
+  background-image: url("../../assets/imagenes/terceros-local/oferta/laboratorio-mecanica.jpg");
+}
+
+#galerias .foto-biotecnologia {
+  background-image: url("../../assets/imagenes/terceros-local/oferta/biotecnologia-en-laboratorio.jpg");
+}
+
+#galerias .foto-turismo {
+  background-image: url("../../assets/imagenes/terceros-local/oferta/turismo-en-linea.jpg");
+}
+
+#galerias .foto-biblioteca {
+  background-image: url("../../assets/imagenes/terceros-local/oferta/biblioteca-espe.webp");
+}
+
+#galerias .foto-ciencias-militares {
+  background-image: url("../../assets/imagenes/terceros-local/oferta/ciencias-militares.webp");
+}
+
+#galerias .foto-educacion-inicial {
+  background-image: url("../../assets/imagenes/terceros-local/oferta/educacion-inicial.webp");
+}
+
+#galerias .foto-autoridades {
+  background-image: url("../../assets/imagenes/terceros-local/oferta/autoridades.jpg");
+}
+
+#galerias .video-galeria {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-image: url("../../assets/imagenes/terceros-local/oferta/vista-aerea-espe.jpg");
+  text-decoration: none;
+}
+
+#galerias .video-galeria span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  height: 42px;
+  border-radius: 8px;
+  background-color: #be2020;
+  color: #ffffff;
+  font-size: 23px;
+}
+
+#galerias .video-galeria:hover span,
+#galerias .video-galeria:focus span {
+  background-color: #00723d;
+}
+
+@media screen and (min-width: 481px) {
+  #galerias .banda-galeria {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  #galerias .foto-galeria {
+    height: 180px;
+  }
+}
+
+@media screen and (min-width: 1025px) {
+  #galerias .banda-galeria {
+    grid-template-columns: repeat(6, 1fr);
+  }
+
+  #galerias .foto-galeria {
+    height: 200px;
+  }
+}
+
+@media screen and (min-width: 1440px) {
+  #galerias .foto-galeria {
+    height: 230px;
+  }
+}
