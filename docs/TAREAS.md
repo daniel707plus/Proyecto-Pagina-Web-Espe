@@ -4,7 +4,7 @@ Cada integrante implementará su bloque en las dos portadas con HTML5 y CSS3. El
 
 ## Reparto y delimitadores de la portada
 
-Cada clave de la tabla aparece en ambos `index.html` como un par de comentarios. Se usa el mismo texto en la apertura `<!-- INICIO CLAVE -->` y en el cierre `<!-- FIN CLAVE -->`, sustituyendo `CLAVE` por la entrada exacta de la tabla. El bloque de encabezado contiene los accesos y las navegaciones. Los menús desplegables están dentro de la navegación principal.
+La tabla conserva el reparto y las claves de los delimitadores usados durante el desarrollo paralelo. En la fase 6C se comprobaron y retiraron los 17 pares temporales de cada `index.html`. El bloque de encabezado contiene los accesos y las navegaciones. Los menús desplegables están dentro de la navegación principal.
 
 | Orden | Sección | Responsable | Clave del delimitador |
 |---:|---|---|---|
@@ -84,9 +84,9 @@ Martín prepara los estilos generales iniciales. Los cambios posteriores en `gen
 
 ### Ambos
 
-- [ ] Integrar los bloques y los recursos compartidos.
-- [ ] Adaptar la distribución a escritorio, tableta y celular.
-- [ ] Probar la navegación, la interacción por teclado y los estados de cada componente.
+- [x] Integrar los bloques y los recursos compartidos en `feature/martin`. La incorporación definitiva a `main` queda para el Pull Request final.
+- [x] Adaptar la distribución a escritorio, tableta y celular. Verificado en Edge en las cuatro resoluciones acordadas.
+- [x] Probar la navegación, la interacción por teclado y los estados de cada componente. Auditoría 6A y regresiones 6B y 6C.
 
 ## Fase 5. Clon académico
 
@@ -112,15 +112,15 @@ Martín prepara los estilos generales iniciales. Los cambios posteriores en `gen
 
 ### Ambos
 
-- [ ] Integrar los bloques y los recursos compartidos.
-- [ ] Adaptar la distribución a escritorio, tableta y celular.
-- [ ] Probar el contenido, los enlaces y los controles nativos y revisar el cumplimiento de las restricciones académicas.
+- [x] Integrar los bloques y los recursos compartidos en `feature/martin`. La incorporación definitiva a `main` queda para el Pull Request final.
+- [x] Adaptar la distribución a escritorio, tableta y celular. Verificado en Edge en las cuatro resoluciones acordadas.
+- [x] Probar el contenido, los enlaces y los controles nativos y revisar el cumplimiento de las restricciones académicas. Auditoría 6A, correcciones 6B y comprobación estática y funcional 6C.
 
 ## Fase 6. Verificación y comparación
 
-- [ ] Revisar todos los enlaces y botones de ambas portadas. Comprobar los anclajes locales y los destinos institucionales originales, incluidos los formularios GET.
+- [x] Revisar los enlaces y botones de ambas portadas. En 6C se contrastaron todos los destinos con el inventario y las sustituciones de 6B, se comprobaron las anclas y los formularios GET y se efectuó un muestreo HTTP sin credenciales. Las incidencias externas y la cobertura están registradas en `.playwright-mcp/fase-6c/VALIDACION-FINAL.md`.
 
-- [ ] Ambos. Eliminar los delimitadores temporales y verificar que los clones finales se entregan solo con HTML y CSS, sin comentarios ni JavaScript.
+- [x] Ambos. Eliminar los delimitadores temporales y verificar que los clones finales se entregan solo con HTML y CSS, sin comentarios ni JavaScript. Verificados los 17 pares retirados por portada y las ocho pruebas posteriores en Edge.
 - [x] Ambos. Ejecutar pruebas con Playwright a 1920 × 1080, 1366 × 768, 768 × 1024 y 390 × 844. Auditoría integral en 6A y regresiones dirigidas con Edge en 6B.
 - [x] Ambos. Corregir los problemas detectados y volver a probar los componentes afectados. En 6B se verificaron los reemplazos institucionales, la reducción de movimiento, los ajustes del buscador y del encabezado, las acciones de las sedes y la transición a Galerías. El diagnóstico y las diferencias visuales restantes constan en `.playwright-mcp/fase-6b/CORRECCIONES.md`.
 - [ ] Ambos. Completar la [comparación de las tres versiones](COMPARACION.md) con evidencia verificable.
