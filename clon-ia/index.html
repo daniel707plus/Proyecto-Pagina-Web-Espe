@@ -824,8 +824,63 @@
     <!-- FIN MARTIN CARRUSEL_PRINCIPAL -->
 
     <!-- INICIO MARTIN BUSCADOR_CARRERAS -->
-    <section id="buscador-carreras" aria-label="Presentación institucional y buscador de carreras">
-      <div class="contenedor"></div>
+    <section id="buscador-carreras" class="presentacion-carreras" aria-labelledby="pregunta-carreras" tabindex="-1">
+      <div class="contenedor contenido-carreras">
+        <h1 class="titulo-presentacion-carreras">Universidad de las Fuerzas Armadas <strong>ESPE</strong></h1>
+        <h2 id="pregunta-carreras" class="pregunta-carreras">¿Qué quieres estudiar?</h2>
+
+        <form class="formulario-carreras" action="https://www.espe.edu.ec/hub-carreras/" method="get" role="search" aria-label="Buscar carreras">
+          <label class="campo-carrera">
+            <span class="texto-lector-carreras">Nivel</span>
+            <select name="ucarr_tipo">
+              <option value="">Nivel</option>
+              <option value="grado">Grado</option>
+            </select>
+          </label>
+
+          <label class="campo-carrera">
+            <span class="texto-lector-carreras">Tipo</span>
+            <select name="ucarr_tipo_programa">
+              <option value="">Tipo</option>
+              <option value="ingenieria">Ingeniería</option>
+              <option value="licenciatura">Licenciatura</option>
+              <option value="medico-a">Médico/a</option>
+              <option value="tecnologia">Tecnología</option>
+            </select>
+          </label>
+
+          <label class="campo-carrera">
+            <span class="texto-lector-carreras">Modalidad</span>
+            <select name="ucarr_modalidad">
+              <option value="">Modalidad</option>
+              <option value="dual">Dual</option>
+              <option value="en-linea">En Línea</option>
+              <option value="presencial">Presencial</option>
+            </select>
+          </label>
+
+          <label class="campo-carrera">
+            <span class="texto-lector-carreras">Campus</span>
+            <select name="ucarr_sede">
+              <option value="">Campus</option>
+              <option value="campus-latacunga">Campus Latacunga</option>
+              <option value="campus-matriz-sangolqui">Campus Matriz Sangolquí</option>
+              <option value="campus-santo-domingo">Campus Santo Domingo</option>
+              <option value="iasa-i">IASA I</option>
+              <option value="esma">Unidad Académica Especial ESMA</option>
+              <option value="esmena">Unidad Académica Especial ESMENA</option>
+              <option value="esmil">Unidad Académica Especial ESMIL</option>
+              <option value="essuna">Unidad Académica Especial ESSUNA</option>
+              <option value="etfa">Unidad Académica Especial ETFA</option>
+            </select>
+          </label>
+
+          <button class="boton-buscar-carreras" type="submit">
+            <span class="icono-buscar-carreras" aria-hidden="true">&#xf0d1;</span>
+            Buscar
+          </button>
+        </form>
+      </div>
     </section>
     <!-- FIN MARTIN BUSCADOR_CARRERAS -->
 
