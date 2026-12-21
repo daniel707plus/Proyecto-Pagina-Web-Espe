@@ -2,7 +2,7 @@
 
 Completar después de obtener la referencia local y terminar ambas implementaciones. Usar el mismo alcance y las mismas vistas para las tres columnas. Registrar la fecha, la revisión de Git, el navegador, el estado de la caché y las condiciones de medición. Añadir una referencia a la evidencia de cada observación.
 
-La comparación principal abarca la portada completa. Comparar HTML y CSS modernos en el avanzado y las técnicas de clase en el académico, ambos bajo el [acuerdo tecnológico vigente](CONOCIMIENTOS.md). Si el equipo incorpora páginas internas opcionales tras verificar ambas portadas, registrar su evaluación por separado. Las mediciones y tecnologías históricas del original se conservan en el [análisis preliminar](ANALISIS.md).
+La comparación abarca exclusivamente la portada original como referencia y las portadas del clon avanzado y del clon académico, ambas implementadas con HTML y CSS. Comparar las técnicas modernas del avanzado con las técnicas de clase del académico conforme al [acuerdo tecnológico vigente](CONOCIMIENTOS.md). Los enlaces de las portadas conservan sus destinos institucionales originales. Las mediciones y tecnologías históricas del original se conservan en el [análisis preliminar](ANALISIS.md).
 
 ## Tamaño y estructura
 
