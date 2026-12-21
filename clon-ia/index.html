@@ -223,6 +223,41 @@
           </div>
           <a class="todos-eventos" href="https://www.espe.edu.ec/hub-eventos/">Ver todos los eventos <span aria-hidden="true">›</span></a>
         </header>
+        <form id="filtros-eventos" class="filtros-eventos" action="https://www.espe.edu.ec/" method="get" role="search" aria-label="Buscar y filtrar eventos">
+          <div class="busqueda-eventos">
+            <label class="campo-busqueda-eventos">
+              <span class="icono-evento" aria-hidden="true">&#xf002;</span>
+              <input type="search" name="evp_buscar" placeholder="Buscar eventos…" aria-label="Buscar eventos en el portal ESPE" aria-describedby="ayuda-filtros-eventos">
+            </label>
+            <button class="enviar-busqueda-eventos" type="submit">Buscar</button>
+          </div>
+          <select id="filtro-tipo-evento" name="evp_cat" aria-label="Tipo de evento">
+            <option value="">Todos los tipos</option>
+            <option value="congreso">Congreso</option>
+            <option value="convocatoria">Convocatoria</option>
+            <option value="encuentro">Encuentro</option>
+            <option value="feria">Feria</option>
+            <option value="seminario">Seminario</option>
+          </select>
+          <select id="filtro-sede-evento" name="evp_sede" aria-label="Sede del evento">
+            <option value="">Todas las sedes</option>
+            <option value="campus-latacunga">Campus Latacunga</option>
+            <option value="campus-matriz-sangolqui">Campus Matriz Sangolquí</option>
+            <option value="campus-santo-domingo">Campus Santo Domingo</option>
+            <option value="iasa-i">IASA I</option>
+            <option value="esma">Unidad Académica Especial ESMA</option>
+            <option value="esmena">Unidad Académica Especial ESMENA</option>
+            <option value="esmil">Unidad Académica Especial ESMIL</option>
+            <option value="essuna">Unidad Académica Especial ESSUNA</option>
+            <option value="etfa">Unidad Académica Especial ETFA</option>
+          </select>
+          <p id="ayuda-filtros-eventos">Los filtros se aplican a los eventos de esta portada. Buscar abre los resultados del portal institucional.</p>
+        </form>
+        <div class="eventos-sin-resultados">
+          <p>No hay eventos de esta selección en la muestra local.</p>
+          <button type="reset" form="filtros-eventos">Restablecer filtros</button>
+          <a href="https://www.espe.edu.ec/hub-eventos/">Consultar todos los eventos</a>
+        </div>
         <div class="distribucion-eventos">
           <article class="evento-destacado" aria-labelledby="titulo-evento-destacado">
             <div class="imagen-evento-destacado">
@@ -244,7 +279,7 @@
           </article>
           <section class="proximos-eventos" aria-labelledby="titulo-proximos-eventos">
             <h3 id="titulo-proximos-eventos"><span class="icono-evento" aria-hidden="true">&#xf133;</span> Próximos eventos</h3>
-            <div class="lista-eventos">
+            <div class="lista-eventos" tabindex="0" role="region" aria-label="Listado desplazable de próximos eventos">
               <article class="tarjeta-evento">
                 <div class="cabecera-tarjeta-evento">
                   <time class="fecha-evento" datetime="2026-12-23"><span>23</span><span>DIC</span></time>

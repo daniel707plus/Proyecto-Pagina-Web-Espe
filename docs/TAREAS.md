@@ -72,7 +72,8 @@ Martín prepara los estilos generales iniciales. Los cambios posteriores en `gen
 
 - [x] Implementar Oferta Académica y las galerías.
 - [x] Implementar Alumni y Noticias.
-- [ ] Implementar Eventos y sus controles.
+- [x] Implementar Eventos y sus controles.
+  - Alcance funcional del clon IA. Los filtros CSS actúan sobre los tres eventos de la muestra local, todos de tipo Encuentro y del Campus Matriz Sangolquí. Otras selecciones muestran un estado vacío con restablecimiento. La búsqueda por texto envía los parámetros GET al portal público de la ESPE, que procesa los resultados. La muestra local se actualiza manualmente en HTML. La navegación usa desplazamiento horizontal y botones CSS en navegadores compatibles, con desplazamiento nativo disponible en los demás. Las animaciones respetan la preferencia de movimiento reducido.
 - [ ] Implementar Acreditaciones y Contadores.
 - [ ] Implementar el pie y los accesos flotantes.
 
