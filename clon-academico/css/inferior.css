@@ -254,3 +254,96 @@
     height: 230px;
   }
 }
+
+#alumni {
+  display: none;
+  padding: 46px 0 64px;
+  background-color: #007c40;
+}
+
+#alumni h2 {
+  margin: 0 0 28px;
+  color: #ffffff;
+  text-align: center;
+  font-size: 28px;
+  line-height: 1.2;
+}
+
+#alumni .perfiles-alumni {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  align-items: end;
+  gap: 20px;
+  max-width: 1080px;
+  margin: 0 auto;
+}
+
+#alumni .perfil-alumni {
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.18);
+}
+
+#alumni .perfil-alumni img {
+  width: 100%;
+  height: auto;
+  border-radius: 12px 12px 0 0;
+}
+
+#alumni .contenido-alumni {
+  padding: 12px;
+  color: #171717;
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+#alumni .contenido-alumni h3 {
+  margin: 0 0 6px;
+  color: #00723d;
+  font-size: 16px;
+  line-height: 1.2;
+}
+
+#alumni .contenido-alumni p {
+  margin: 0;
+}
+
+#alumni .contenido-alumni .formacion-alumni {
+  margin-bottom: 8px;
+  color: #555555;
+}
+
+@media screen and (min-width: 768px) {
+  #alumni {
+    display: block;
+    padding-top: 64px;
+  }
+}
+
+@media screen and (min-width: 1025px) {
+  #alumni {
+    min-height: 662px;
+    padding-top: 46px;
+    box-sizing: border-box;
+  }
+
+  #alumni .perfiles-alumni {
+    gap: 40px;
+  }
+
+  #alumni .contenido-alumni {
+    padding: 14px 16px 20px;
+  }
+
+  #alumni .contenido-alumni h3 {
+    font-size: 18px;
+  }
+
+  #alumni .perfil-izquierdo {
+    transform: rotate(1deg);
+  }
+
+  #alumni .perfil-derecho {
+    transform: rotate(-1deg);
+  }
+}
