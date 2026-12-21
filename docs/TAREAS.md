@@ -1,6 +1,6 @@
 # Tareas y responsabilidades
 
-Cada integrante implementará su bloque en ambos clones exclusivamente con HTML5 y CSS3. La prioridad es completar y verificar las dos portadas. Las páginas internas son un objetivo opcional posterior. La [guía de conocimientos](CONOCIMIENTOS.md) define las técnicas permitidas en cada versión.
+Cada integrante implementará su bloque en las dos portadas con HTML5 y CSS3. El [alcance de AGENTS.md](../AGENTS.md) excluye las páginas internas y mantiene los destinos institucionales verificados. La [guía de conocimientos](CONOCIMIENTOS.md) define las técnicas permitidas en cada versión.
 
 ## Reparto y delimitadores de la portada
 
@@ -65,8 +65,8 @@ Martín prepara los estilos generales iniciales. Los cambios posteriores en `gen
 - [x] Implementar el encabezado institucional, los accesos rápidos y la barra de navegación. Validado con Edge a 1920 × 1080, 1366 × 768, 768 × 1024 y 390 × 844.
 - [x] Implementar los siete menús desplegables y la navegación móvil con HTML y CSS. Validado en Edge en las cuatro resoluciones, con ratón, teclado y tacto según el dispositivo.
 - [x] Implementar el carrusel principal de las tres sedes con HTML y CSS. Validado en Edge en las cuatro resoluciones, con ciclo automático completo, pausa, selección manual, movimiento reducido y encabezado superpuesto.
-- [x] Implementar el buscador de carreras con cuatro selectores HTML nativos y envío GET al catálogo público. Validado en Edge en las cuatro resoluciones, con teclado y acceso desde el carrusel.
-- [ ] Implementar Investigación e Innovación.
+- [x] Implementar el buscador de carreras con cuatro selectores HTML nativos y envío GET al catálogo público. Validado en Edge en las cuatro resoluciones, con teclado y acceso desde el carrusel. Confirmado el envío y reconocimiento de `ucarr_tipo=grado`.
+- [x] Implementar Investigación e Innovación con las tres tarjetas de la portada. Validado en Edge en las cuatro resoluciones, incluidos imágenes, destinos, teclado y continuidad del bloque superior.
 
 ### Daniel
 
@@ -105,6 +105,8 @@ Martín prepara los estilos generales iniciales. Los cambios posteriores en `gen
 - [ ] Probar el contenido, los enlaces y los controles nativos y revisar el cumplimiento de las restricciones académicas.
 
 ## Fase 6. Verificación y comparación
+
+- [ ] Revisar todos los enlaces y botones de ambas portadas. Comprobar los anclajes locales y los destinos institucionales originales, incluidos los formularios GET.
 
 - [ ] Ambos. Eliminar los delimitadores temporales y verificar que los clones finales se entregan solo con HTML y CSS, sin comentarios ni JavaScript.
 - [ ] Ambos. Ejecutar pruebas con Playwright a 1920 × 1080, 1366 × 768, 768 × 1024 y 390 × 844.
