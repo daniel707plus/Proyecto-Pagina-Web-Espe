@@ -92,7 +92,10 @@
 
     <!-- INICIO DANIEL GALERIAS -->
     <section id="galerias" aria-label="Galerías de la oferta académica">
-      <div class="banda-galeria" tabindex="0" aria-label="Galería de carreras y campus">
+      <div class="control-galerias">
+        <label for="pausar-galerias"><input id="pausar-galerias" type="checkbox"> Detener movimiento de las galerías</label>
+      </div>
+      <div class="banda-galeria" tabindex="0" role="region" aria-label="Galería de carreras y campus">
         <div class="pista-galeria">
           <img src="../assets/imagenes/terceros-local/oferta/electronica-y-automatizacion.jpg" alt="Ingeniería en Electrónica y Automatización">
           <img src="../assets/imagenes/terceros-local/oferta/estudiantes-petroquimica.jpg" alt="Estudiantes de Petroquímica">
@@ -106,7 +109,7 @@
           <img src="../assets/imagenes/terceros-local/oferta/laboratorio-mecanica.jpg" alt="Laboratorio de Mecánica">
         </div>
       </div>
-      <div class="banda-galeria banda-galeria-inversa" tabindex="0" aria-label="Galería de formación universitaria">
+      <div class="banda-galeria banda-galeria-inversa" tabindex="0" role="region" aria-label="Galería de formación universitaria">
         <div class="pista-galeria">
           <img src="../assets/imagenes/terceros-local/oferta/biotecnologia-en-laboratorio.jpg" alt="Prácticas de Biotecnología en laboratorio">
           <img src="../assets/imagenes/terceros-local/oferta/turismo-en-linea.jpg" alt="Formación en Turismo en línea">
@@ -279,8 +282,12 @@
           </article>
           <section class="proximos-eventos" aria-labelledby="titulo-proximos-eventos">
             <h3 id="titulo-proximos-eventos"><span class="icono-evento" aria-hidden="true">&#xf133;</span> Próximos eventos</h3>
+            <nav class="navegacion-eventos" aria-label="Navegación de próximos eventos">
+              <a href="#evento-misa-navidena" aria-label="Mostrar Misa Navideña">‹</a>
+              <a href="#evento-pase-del-nino" aria-label="Mostrar Pase del niño">›</a>
+            </nav>
             <div class="lista-eventos" tabindex="0" role="region" aria-label="Listado desplazable de próximos eventos">
-              <article class="tarjeta-evento">
+              <article id="evento-misa-navidena" class="tarjeta-evento" tabindex="-1">
                 <div class="cabecera-tarjeta-evento">
                   <time class="fecha-evento" datetime="2026-12-23"><span>23</span><span>DIC</span></time>
                   <span class="tipo-evento">Encuentro</span>
@@ -293,7 +300,7 @@
                 </ul>
                 <a class="enlace-evento" href="https://www.espe.edu.ec/eventos/misa-navidena/" aria-label="Ver detalles de la Misa Navideña">Ver detalles <span aria-hidden="true">→</span></a>
               </article>
-              <article class="tarjeta-evento">
+              <article id="evento-pase-del-nino" class="tarjeta-evento" tabindex="-1">
                 <div class="cabecera-tarjeta-evento">
                   <time class="fecha-evento" datetime="2026-12-23"><span>23</span><span>DIC</span></time>
                   <span class="tipo-evento">Encuentro</span>
@@ -318,6 +325,12 @@
       <div class="contenedor cabecera-acreditaciones">
         <h2><span>Certificaciones</span> y Acreditaciones</h2>
         <p>La ESPE garantiza estándares internacionales de calidad en sus procesos académicos y administrativos.</p>
+      </div>
+      <div class="control-acreditaciones">
+        <label for="pausar-acreditaciones">
+          <input type="checkbox" id="pausar-acreditaciones">
+          Detener movimiento
+        </label>
       </div>
       <div class="banda-acreditaciones" role="region" aria-label="Logotipos de certificaciones y acreditaciones" tabindex="0">
         <div class="pista-acreditaciones">
@@ -352,12 +365,6 @@
             <li><img src="../assets/imagenes/terceros-local/acreditaciones/iqnet.png" alt=""></li>
           </ul>
         </div>
-      </div>
-      <div class="control-acreditaciones">
-        <label for="pausar-acreditaciones">
-          <input id="pausar-acreditaciones" type="checkbox">
-          Detener movimiento
-        </label>
       </div>
     </section>
     <!-- FIN DANIEL ACREDITACIONES -->

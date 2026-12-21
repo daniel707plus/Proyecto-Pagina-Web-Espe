@@ -209,6 +209,7 @@
   align-items: center;
   justify-content: center;
   background-image: url("../../assets/imagenes/terceros-local/oferta/vista-aerea-espe.jpg");
+  background-position: center 60%;
   text-decoration: none;
 }
 
@@ -246,6 +247,17 @@
 
   #galerias .foto-galeria {
     height: 200px;
+  }
+}
+
+@media screen and (min-width: 1280px) {
+  #galerias .banda-galeria {
+    grid-template-columns: repeat(7, 1fr);
+  }
+
+  #galerias .video-galeria,
+  #galerias .foto-educacion-inicial {
+    grid-column: span 2;
   }
 }
 
@@ -317,6 +329,10 @@
   #alumni {
     display: block;
     padding-top: 64px;
+  }
+
+  #alumni .perfiles-alumni {
+    gap: 28px;
   }
 }
 
@@ -427,10 +443,23 @@
   position: relative;
 }
 
-#noticias .imagen-noticia img {
-  width: 100%;
-  height: auto;
+#noticias .foto-noticia {
+  height: 210px;
   border-radius: 12px 12px 0 0;
+  background-size: cover;
+  background-position: center;
+}
+
+#noticias .foto-cooperacion {
+  background-image: url("../../assets/imagenes/terceros-local/noticias/cooperacion-espe-yachay.jpg");
+}
+
+#noticias .foto-agenda-digital {
+  background-image: url("../../assets/imagenes/terceros-local/noticias/agenda-educativa-digital.jpg");
+}
+
+#noticias .foto-simulacion {
+  background-image: url("../../assets/imagenes/terceros-local/noticias/simulacion-clinica.jpg");
 }
 
 #noticias .etiqueta-noticia {
@@ -494,21 +523,44 @@
   #noticias .lista-noticias {
     grid-template-columns: repeat(2, 1fr);
   }
+
+  #noticias .foto-noticia {
+    height: 220px;
+  }
 }
 
 @media screen and (min-width: 1025px) {
   #noticias .lista-noticias {
     grid-template-columns: repeat(3, 1fr);
   }
+
+  #noticias .foto-noticia {
+    height: 240px;
+  }
 }
 
 #eventos {
+  position: relative;
   padding: 70px 0 80px;
   background-color: #fafafa;
   background-image: url("../../assets/imagenes/terceros-local/eventos/patron-de-fondo.png");
   background-position: center;
   background-size: cover;
   color: #171717;
+}
+
+#eventos::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(255, 255, 255, 0.5);
+}
+
+#eventos .contenedor {
+  position: relative;
 }
 
 #eventos .cabecera-eventos {
@@ -653,7 +705,7 @@
 #eventos .tipo-evento {
   padding: 6px 9px;
   border-radius: 5px;
-  background-color: #168ac0;
+  background-color: #0879a7;
   color: #ffffff;
   font-size: 12px;
   font-weight: bold;
@@ -883,8 +935,8 @@
   left: 10%;
   width: 80%;
   height: 1px;
-  background-color: rgba(173, 201, 195, 0.18);
-  box-shadow: 0 0 8px rgba(205, 229, 224, 0.3);
+  background-color: rgba(173, 201, 195, 0.14);
+  box-shadow: 0 0 8px rgba(205, 229, 224, 0.36);
 }
 
 #contadores .lista-contadores {
@@ -927,11 +979,15 @@
   height: 32px;
   background-color: rgba(113, 171, 179, 0.13);
   box-shadow: -56px -4px rgba(113, 171, 179, 0.09),
+    -49px 8px rgba(113, 171, 179, 0.10),
     -39px 6px rgba(113, 171, 179, 0.11),
+    -32px -10px rgba(113, 171, 179, 0.08),
     -24px 12px rgba(113, 171, 179, 0.07),
     -12px -6px rgba(113, 171, 179, 0.15),
+    5px -12px rgba(113, 171, 179, 0.09),
     16px 8px rgba(113, 171, 179, 0.09),
     30px -3px rgba(113, 171, 179, 0.12),
+    39px -8px rgba(113, 171, 179, 0.09),
     48px 5px rgba(113, 171, 179, 0.08);
 }
 
@@ -1162,9 +1218,18 @@
 }
 
 #accesos-flotantes {
+  position: relative;
   padding: 12px 0 132px;
   background-color: #004a2f;
   color: #222222;
+}
+
+body:focus-within #accesos-flotantes nav a {
+  position: absolute;
+}
+
+body:focus-within #accesos-flotantes nav a:active {
+  position: fixed;
 }
 
 #accesos-flotantes .icono-flotante {
@@ -1396,8 +1461,25 @@
 #accesos-flotantes summary:focus,
 #accesos-flotantes input:focus,
 #accesos-flotantes button:focus {
-  outline: 2px solid #2dad63;
+  outline: 2px solid #00552e;
   outline-offset: 2px;
+}
+
+#accesos-flotantes nav a:focus {
+  outline: 2px solid #ffffff;
+  outline-offset: 3px;
+  box-shadow: 0 0 0 6px #00552e;
+}
+
+#oferta-academica a:focus,
+#galerias a:focus,
+#noticias a:focus,
+#eventos a:focus,
+#eventos input:focus,
+#eventos select:focus,
+#eventos button:focus {
+  outline: 2px solid #006b3c;
+  outline-offset: 3px;
 }
 
 @media screen and (min-width: 768px) {
