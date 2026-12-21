@@ -1098,3 +1098,171 @@
     scroll-behavior: auto;
   }
 }
+
+#acreditaciones {
+  background: #fff;
+  color: #111;
+}
+
+#acreditaciones .cabecera-acreditaciones {
+  padding-block: 32px 23px;
+  text-align: center;
+}
+
+#acreditaciones h2 {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+#acreditaciones h2 span {
+  color: var(--verde-institucional);
+}
+
+#acreditaciones .cabecera-acreditaciones p {
+  margin: 14px 0 0;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+#acreditaciones .banda-acreditaciones {
+  container-type: inline-size;
+  overflow: clip;
+}
+
+#acreditaciones .pista-acreditaciones {
+  display: flex;
+  inline-size: max-content;
+  animation: recorrido-acreditaciones 120s linear infinite;
+}
+
+#acreditaciones .lista-acreditaciones {
+  display: flex;
+  flex: none;
+  justify-content: space-around;
+  align-items: center;
+  gap: 3px;
+  min-inline-size: 100cqw;
+  margin: 0;
+  padding: 0 3px 0 0;
+  list-style: none;
+}
+
+#acreditaciones .lista-acreditaciones li {
+  flex: none;
+  inline-size: 150px;
+  block-size: 150px;
+}
+
+#acreditaciones .lista-acreditaciones img {
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: contain;
+  filter: grayscale(1);
+  transition: filter 200ms ease;
+}
+
+#acreditaciones .lista-acreditaciones img:hover {
+  filter: grayscale(0);
+}
+
+#acreditaciones .banda-acreditaciones:hover .pista-acreditaciones {
+  animation-play-state: paused;
+}
+
+#acreditaciones .control-acreditaciones {
+  display: flex;
+  justify-content: flex-end;
+  min-block-size: 20px;
+  padding-inline: 24px;
+  font-size: 12px;
+  line-height: 20px;
+  color: #4d4d4d;
+}
+
+#acreditaciones .control-acreditaciones label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+
+#acreditaciones .control-acreditaciones input {
+  margin: 0;
+  accent-color: var(--verde-institucional);
+  cursor: pointer;
+}
+
+#acreditaciones .control-acreditaciones input:focus-visible {
+  outline: 2px solid var(--verde-institucional);
+  outline-offset: 2px;
+}
+
+#acreditaciones .banda-acreditaciones:focus-visible {
+  outline: 2px solid var(--verde-institucional);
+  outline-offset: -2px;
+}
+
+#acreditaciones:has(#pausar-acreditaciones:checked) .banda-acreditaciones,
+#acreditaciones .banda-acreditaciones:focus-within {
+  overflow-x: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #b4cdbd transparent;
+}
+
+#acreditaciones:has(#pausar-acreditaciones:checked) .pista-acreditaciones,
+#acreditaciones .banda-acreditaciones:focus-within .pista-acreditaciones {
+  animation: none;
+}
+
+#acreditaciones:has(#pausar-acreditaciones:checked) .repeticion-acreditaciones,
+#acreditaciones .banda-acreditaciones:focus-within .repeticion-acreditaciones {
+  display: none;
+}
+
+@keyframes recorrido-acreditaciones {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (width <= 1024px) {
+  #acreditaciones .cabecera-acreditaciones {
+    inline-size: calc(100% - 40px);
+  }
+
+  #acreditaciones .cabecera-acreditaciones p {
+    font-size: 15px;
+    line-height: 22px;
+  }
+}
+
+@media (width <= 767px) {
+  #acreditaciones {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #acreditaciones .banda-acreditaciones {
+    overflow-x: auto;
+    scrollbar-width: thin;
+  }
+
+  #acreditaciones .pista-acreditaciones {
+    animation: none;
+  }
+
+  #acreditaciones .repeticion-acreditaciones,
+  #acreditaciones .control-acreditaciones {
+    display: none;
+  }
+
+  #acreditaciones .lista-acreditaciones img {
+    transition: none;
+  }
+}
