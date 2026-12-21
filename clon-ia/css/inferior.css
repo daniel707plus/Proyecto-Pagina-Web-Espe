@@ -1684,8 +1684,38 @@
 }
 
 #accesos-flotantes {
+  position: sticky;
+  inset-block-end: 0;
+  z-index: 1000;
   min-block-size: 144px;
-  background: #004a2f;
+  padding-block-end: 104px;
+  pointer-events: none;
+}
+
+body:has(#accesos-flotantes) {
+  background-image: linear-gradient(#004a2f, #004a2f);
+  background-position: center bottom;
+  background-repeat: no-repeat;
+  background-size: 100% 144px;
+}
+
+#eventos .filtros-eventos,
+#pie-de-pagina,
+#contenido > :is(#oferta-academica, #galerias, #alumni, #noticias, #eventos, #acreditaciones, #contadores):focus-within,
+body:has(#flotante-monocromo:checked) #eventos {
+  position: relative;
+  z-index: 1001;
+}
+
+#accesos-flotantes:has(:focus-visible) {
+  position: relative;
+  inset-block-end: auto;
+}
+
+body:has(:focus-visible):not(:has(.boton-accesibilidad:focus-visible)) #panel-accesibilidad:popover-open:not(:focus-within),
+body:has(:focus-visible):not(:has(.boton-chat:focus-visible)) #panel-orientacion:popover-open:not(:focus-within) {
+  opacity: 0;
+  pointer-events: none;
 }
 
 #accesos-flotantes .icono-flotante {
@@ -1695,7 +1725,7 @@
 }
 
 #accesos-flotantes .boton-flotante {
-  position: fixed;
+  position: absolute;
   z-index: 1000;
   display: grid;
   place-items: center;
@@ -1705,6 +1735,7 @@
   background: var(--verde-institucional);
   color: #fff;
   cursor: pointer;
+  pointer-events: auto;
   transition: background-color 180ms ease;
 }
 
@@ -1729,7 +1760,7 @@
 }
 
 #accesos-flotantes .enlace-atencion-flotante {
-  position: fixed;
+  position: absolute;
   z-index: 1000;
   inset: auto auto 12px 50%;
   display: flex;
@@ -1749,6 +1780,7 @@
   text-align: center;
   text-decoration: none;
   transform: translateX(-50%);
+  pointer-events: auto;
 }
 
 #accesos-flotantes .enlace-atencion-flotante .icono-flotante {
@@ -1771,11 +1803,14 @@
   box-shadow: 0 0 0 6px #00723d;
 }
 
+#accesos-flotantes .formulario-consentimiento {
+  display: flex;
+  justify-content: flex-end;
+  padding-inline: 16px;
+}
+
 #accesos-flotantes .aviso-consentimiento {
-  position: fixed;
-  z-index: 1100;
-  inset: auto 16px 104px auto;
-  inline-size: min(804px, calc(100% - 32px));
+  inline-size: min(804px, 100%);
   max-block-size: calc(100dvh - 120px);
   overflow-y: auto;
   padding: 18px 20px;
@@ -1786,6 +1821,7 @@
   box-shadow: 0 10px 28px #0003;
   font-size: 14px;
   line-height: 1.55;
+  pointer-events: auto;
 }
 
 #accesos-flotantes .cabecera-flotante {
@@ -1911,9 +1947,6 @@
 }
 
 #accesos-flotantes .gestionar-consentimiento {
-  position: fixed;
-  z-index: 1000;
-  inset: auto 16px 104px auto;
   display: none;
   padding: 7px 14px;
   border: 1px solid #e3e8e4;
@@ -1924,6 +1957,7 @@
   font: inherit;
   font-size: 13px;
   cursor: pointer;
+  pointer-events: auto;
 }
 
 #accesos-flotantes .formulario-consentimiento:has(input[name="decision-consentimiento"]:checked) .aviso-consentimiento {
@@ -1950,6 +1984,7 @@
   box-shadow: 0 12px 36px #0003;
   font-size: 14px;
   line-height: 1.5;
+  pointer-events: auto;
 }
 
 #accesos-flotantes .panel-flotante:popover-open {
@@ -2088,7 +2123,8 @@ body:has(#flotante-espaciado:checked) > :is(header, main, footer) :is(p, li, dt,
   overflow-wrap: anywhere;
 }
 
-body:has(#flotante-monocromo:checked) > :is(header, main, footer) {
+body:has(#flotante-monocromo:checked) > :is(header, footer),
+body:has(#flotante-monocromo:checked) > main > section {
   filter: grayscale(1);
 }
 
@@ -2142,6 +2178,15 @@ body:has(#flotante-reducir-movimiento:checked) #acreditaciones .banda-acreditaci
 @media (width <= 767px) {
   #accesos-flotantes {
     min-block-size: 130px;
+    padding-block-end: 88px;
+  }
+
+  body:has(#accesos-flotantes) {
+    background-size: 100% 130px;
+  }
+
+  #accesos-flotantes .formulario-consentimiento {
+    padding-inline: 10px;
   }
 
   #accesos-flotantes .boton-accesibilidad {
@@ -2165,7 +2210,6 @@ body:has(#flotante-reducir-movimiento:checked) #acreditaciones .banda-acreditaci
     font-size: 16px;
   }
 
-  #accesos-flotantes .aviso-consentimiento,
   #accesos-flotantes .panel-flotante {
     inset: auto 10px 88px;
     inline-size: calc(100% - 20px);
@@ -2173,15 +2217,13 @@ body:has(#flotante-reducir-movimiento:checked) #acreditaciones .banda-acreditaci
   }
 
   #accesos-flotantes .aviso-consentimiento {
+    inline-size: 100%;
+    max-block-size: calc(100dvh - 104px);
     padding: 14px;
   }
 
   #accesos-flotantes .acciones-consentimiento {
     grid-template-columns: minmax(0, 1fr);
-  }
-
-  #accesos-flotantes .gestionar-consentimiento {
-    inset: auto 12px 88px auto;
   }
 }
 
