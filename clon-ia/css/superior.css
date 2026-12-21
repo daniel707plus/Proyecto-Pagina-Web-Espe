@@ -624,6 +624,29 @@
   }
 }
 
+@media (600px < width < 768px) {
+  .encabezado-institucional {
+    --alto-identidad: clamp(92px, calc(28vw - 76px), 138px);
+  }
+
+  .barra-accesos {
+    min-block-size: clamp(41px, calc(20vw - 79px), 72px);
+  }
+
+  .enlace-inicio {
+    inline-size: min(46vw, 300px);
+  }
+
+  .barra-accesos .enlaces-sociales,
+  .barra-accesos .enlaces-idiomas,
+  .barra-accesos .enlace-objetivos,
+  .enlaces-rapidos li:first-child,
+  .enlaces-rapidos li:nth-child(5),
+  .enlaces-rapidos li:nth-child(6) {
+    display: none;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .encabezado-institucional::after,
   .encabezado-institucional .navegacion-principal,
@@ -643,7 +666,7 @@
   --margen-sedes: clamp(17px, 4vw, 64px);
   position: relative;
   isolation: isolate;
-  block-size: clamp(590px, 66.3vh, 716px);
+  block-size: clamp(590px, 54vh, 716px);
   margin-block-start: -100px;
   background-color: #193b2b;
 }
@@ -876,7 +899,8 @@
   visibility: visible;
 }
 
-.carrusel-sedes:has(#pausar-sedes:checked) video {
+.carrusel-sedes:has(#pausar-sedes:checked) video,
+body:has(#flotante-reducir-movimiento:checked) .carrusel-sedes video {
   visibility: hidden;
 }
 
@@ -938,6 +962,12 @@
 @media (hover: hover) {
   .carrusel-sedes:has(.ficha-sede:hover) {
     --estado-ciclo: paused;
+  }
+}
+
+@media (width > 1024px) {
+  .ficha-sede {
+    inline-size: min(calc(100% - 2 * var(--margen-sedes)), clamp(382px, 25vw, 455px));
   }
 }
 

@@ -6,7 +6,7 @@
 
 #oferta-academica {
   background: #fbfbfb;
-  padding-block: 22px 51px;
+  padding-block: 22px 25px;
   text-align: center;
 }
 
@@ -233,7 +233,7 @@
 
 @media (width <= 1024px) {
   #oferta-academica {
-    padding-block: 62px 39px;
+    padding-block: 62px 17px;
     font-size: 15px;
   }
 
@@ -249,7 +249,7 @@
 
 @media (width <= 480px) {
   #oferta-academica {
-    padding-block: 76px 36px;
+    padding-block: 76px 16px;
     font-size: 14px;
   }
 
