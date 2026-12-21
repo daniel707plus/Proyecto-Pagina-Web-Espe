@@ -234,3 +234,366 @@
     box-shadow: 0 8px 16px rgba(0, 55, 30, 0.15);
   }
 }
+
+.escenario-sedes {
+  display: grid;
+  grid-template-areas: "sede" "indicadores";
+  background-color: #f3f8f4;
+}
+
+.diapositiva-sede {
+  grid-area: sede;
+  display: flex;
+  align-items: flex-end;
+  min-height: 460px;
+  background-color: #325949;
+  background-position: center;
+  background-size: cover;
+  visibility: hidden;
+  animation: turno-sede 18s infinite;
+}
+
+.sede-sangolqui {
+  background-image: url('../../assets/imagenes/terceros-local/carrusel/matriz-sangolqui.webp');
+  visibility: visible;
+}
+
+.sede-latacunga {
+  background-image: url('../../assets/imagenes/terceros-local/carrusel/sede-latacunga.webp');
+}
+
+.sede-santo-domingo {
+  background-image: url('../../assets/imagenes/terceros-local/carrusel/sede-santo-domingo.webp');
+}
+
+.sede-latacunga,
+.indicador-latacunga {
+  animation-delay: -12s;
+}
+
+.sede-santo-domingo,
+.indicador-santo-domingo {
+  animation-delay: -6s;
+}
+
+.marco-sede {
+  margin: 0 auto 28px;
+}
+
+.tarjeta-sede {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 370px;
+  padding: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  border-radius: 15px;
+  background-color: rgba(255, 255, 255, 0.9);
+  color: #006739;
+  box-shadow: 0 5px 18px rgba(0, 55, 30, 0.2);
+}
+
+.tarjeta-sede h2 {
+  margin: 0 0 16px;
+  font-size: 1.625rem;
+  line-height: 1.12;
+  text-transform: uppercase;
+}
+
+.tarjeta-sede h2 span {
+  display: block;
+  margin-bottom: 3px;
+  font-size: 0.72em;
+}
+
+.acciones-sede,
+.controles-sedes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.accion-superior {
+  display: inline-block;
+  padding: 10px 14px;
+  border: 1px solid #00723d;
+  border-radius: 6px;
+  background-color: #00723d;
+  color: #ffffff;
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: bold;
+  line-height: 1.4;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.accion-superior:hover,
+.accion-superior:focus {
+  background-color: #00562f;
+  color: #ffffff;
+}
+
+.accion-secundaria {
+  background-color: #ffffff;
+  color: #006739;
+}
+
+.accion-secundaria:hover,
+.accion-secundaria:focus {
+  background-color: #e1f0e5;
+  color: #00562f;
+}
+
+.indicadores-sedes {
+  grid-area: indicadores;
+  display: flex;
+  justify-content: center;
+  gap: 9px;
+  padding: 14px 0 8px;
+}
+
+.indicador-sede {
+  width: 28px;
+  height: 5px;
+  border-radius: 5px;
+  background-color: #c3d2c9;
+  animation-name: avance-sede;
+  animation-duration: 18s;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+.controles-sedes {
+  justify-content: center;
+  gap: 6px 18px;
+  padding: 7px 0 12px;
+  font-size: 0.875rem;
+}
+
+.controles-sedes .reanudar-sedes,
+.controles-sedes .volver-sedes,
+#carrusel-principal:target .pausar-sedes,
+#ver-sedes:target .pausar-sedes,
+#ver-sedes:target .listar-sedes,
+#ver-sedes:target .indicadores-sedes {
+  display: none;
+}
+
+#carrusel-principal:target .reanudar-sedes,
+#ver-sedes:target .volver-sedes {
+  display: inline;
+}
+
+#carrusel-principal:target .diapositiva-sede,
+#carrusel-principal:target .indicador-sede,
+.escenario-sedes:focus-within .diapositiva-sede,
+.escenario-sedes:focus-within .indicador-sede {
+  animation-play-state: paused;
+}
+
+#ver-sedes:target .escenario-sedes {
+  display: block;
+}
+
+#ver-sedes:target .diapositiva-sede {
+  min-height: 330px;
+  visibility: visible;
+  animation: none;
+}
+
+@keyframes turno-sede {
+  0%, 33.32% {
+    visibility: visible;
+  }
+
+  33.33%, 100% {
+    visibility: hidden;
+  }
+}
+
+@keyframes avance-sede {
+  0% {
+    transform: scaleX(0.35);
+    background-color: #00723d;
+  }
+
+  33.32% {
+    transform: scaleX(1);
+    background-color: #00723d;
+  }
+
+  33.33%, 100% {
+    transform: scaleX(1);
+    background-color: #c3d2c9;
+  }
+}
+
+#buscador-carreras {
+  padding: 32px 0;
+  border-top: 1px solid #d9e7de;
+  border-bottom: 1px solid #d9e7de;
+  text-align: center;
+}
+
+#buscador-carreras h1 {
+  margin: 0 0 22px;
+  font-size: 1.75rem;
+  line-height: 1.2;
+}
+
+#buscador-carreras h1 span,
+#titulo-buscador {
+  color: #00723d;
+}
+
+#titulo-buscador {
+  margin: 0 0 12px;
+  font-size: 1.125rem;
+}
+
+.formulario-carreras {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+  padding: 15px;
+  border: 1px solid #d9e7de;
+  border-radius: 12px;
+  background-color: #f3f8f4;
+}
+
+.formulario-carreras select {
+  box-sizing: border-box;
+  min-width: 0;
+  width: 100%;
+  padding: 10px 8px;
+  border: 1px solid #becfc5;
+  border-radius: 6px;
+  background-color: #ffffff;
+  color: #35443a;
+  font: inherit;
+  font-size: 0.875rem;
+}
+
+#investigacion-e-innovacion {
+  padding: 34px 0 42px;
+  background-color: #fbfbfb;
+}
+
+#titulo-investigacion {
+  margin: 0;
+  color: #00723d;
+  font-size: 1.75rem;
+  line-height: 1.2;
+  text-align: center;
+}
+
+.introduccion-investigacion {
+  margin: 10px 0 24px;
+  text-align: center;
+}
+
+.tarjetas-investigacion {
+  display: grid;
+  gap: 18px;
+}
+
+.tarjeta-investigacion {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #d9e7de;
+  border-radius: 12px;
+  background-color: #ffffff;
+  box-shadow: 0 3px 10px rgba(0, 55, 30, 0.1);
+  transition: box-shadow 0.2s;
+}
+
+.tarjeta-investigacion:hover,
+.tarjeta-investigacion:focus-within {
+  box-shadow: 0 6px 16px rgba(0, 55, 30, 0.18);
+}
+
+.tarjeta-investigacion img {
+  width: 100%;
+  border-radius: 11px 11px 0 0;
+}
+
+.contenido-investigacion {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 18px;
+}
+
+.contenido-investigacion h3 {
+  margin: 0;
+  color: #006739;
+  font-size: 1.125rem;
+  line-height: 1.2;
+}
+
+.contenido-investigacion p {
+  margin: 9px 0 16px;
+  font-size: 0.9375rem;
+}
+
+.contenido-investigacion a {
+  margin-top: auto;
+}
+
+@media screen and (min-width: 640px) {
+  .diapositiva-sede {
+    min-height: 580px;
+  }
+
+  .tarjeta-sede h2,
+  #buscador-carreras h1 {
+    font-size: 2.125rem;
+  }
+
+  .formulario-carreras {
+    grid-template-columns: repeat(4, 1fr) auto;
+  }
+
+  .tarjetas-investigacion {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media screen and (min-width: 1160px) {
+  .marco-sede {
+    margin-bottom: 40px;
+  }
+
+  .diapositiva-sede {
+    min-height: 64vh;
+  }
+
+  #buscador-carreras h1 {
+    font-size: 3rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .escenario-sedes {
+    display: block;
+  }
+
+  .diapositiva-sede {
+    min-height: 330px;
+    visibility: visible;
+    animation: none;
+  }
+
+  .indicadores-sedes,
+  .controles-sedes {
+    display: none;
+  }
+
+  .accion-superior,
+  .tarjeta-investigacion {
+    transition: none;
+  }
+}

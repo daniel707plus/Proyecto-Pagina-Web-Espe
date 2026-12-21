@@ -368,18 +368,131 @@
 
   <main id="contenido">
     <!-- INICIO MARTIN CARRUSEL_PRINCIPAL -->
-    <section id="carrusel-principal" aria-label="Sedes universitarias"></section>
+    <section id="carrusel-principal" aria-label="Sedes universitarias">
+      <div id="ver-sedes">
+        <div class="escenario-sedes">
+          <article class="diapositiva-sede sede-sangolqui">
+            <div class="contenedor marco-sede">
+              <div class="tarjeta-sede">
+                <h2><span>Matriz</span> Sangolquí</h2>
+                <div class="acciones-sede">
+                  <a class="accion-superior" href="https://www.espe.edu.ec/matriz-sangolqui/">Explorar matriz</a>
+                  <a class="accion-superior accion-secundaria" href="https://tour360.espe.edu.ec/sedes">Tour virtual 360º</a>
+                </div>
+              </div>
+            </div>
+          </article>
+          <article class="diapositiva-sede sede-latacunga">
+            <div class="contenedor marco-sede">
+              <div class="tarjeta-sede">
+                <h2><span>Sede</span> Latacunga</h2>
+                <div class="acciones-sede">
+                  <a class="accion-superior" href="https://www.espe.edu.ec/sede-latacunga/">Explorar sede</a>
+                  <a class="accion-superior accion-secundaria" href="https://tour360.espe.edu.ec/sedes">Tour virtual 360º</a>
+                </div>
+              </div>
+            </div>
+          </article>
+          <article class="diapositiva-sede sede-santo-domingo">
+            <div class="contenedor marco-sede">
+              <div class="tarjeta-sede">
+                <h2><span>Sede</span> Santo Domingo</h2>
+                <div class="acciones-sede">
+                  <a class="accion-superior" href="https://www.espe.edu.ec/sede-santo-domingo/">Explorar sede</a>
+                  <a class="accion-superior accion-secundaria" href="https://tour360.espe.edu.ec/sedes">Tour virtual 360º</a>
+                </div>
+              </div>
+            </div>
+          </article>
+          <div class="indicadores-sedes" aria-hidden="true">
+            <span class="indicador-sede"></span>
+            <span class="indicador-sede indicador-latacunga"></span>
+            <span class="indicador-sede indicador-santo-domingo"></span>
+          </div>
+        </div>
+        <div id="controles-sedes" class="contenedor controles-sedes">
+          <a class="pausar-sedes" href="#carrusel-principal">Pausar carrusel</a>
+          <a class="reanudar-sedes" href="#controles-sedes">Reanudar carrusel</a>
+          <a class="listar-sedes" href="#ver-sedes">Ver las tres sedes</a>
+          <a class="volver-sedes" href="#controles-sedes">Volver al carrusel</a>
+        </div>
+      </div>
+    </section>
     <!-- FIN MARTIN CARRUSEL_PRINCIPAL -->
 
     <!-- INICIO MARTIN BUSCADOR_CARRERAS -->
     <section id="buscador-carreras" aria-label="Presentación institucional y buscador de carreras">
-      <div class="contenedor"></div>
+      <div class="contenedor">
+        <h1>Universidad de las Fuerzas Armadas <span>ESPE</span></h1>
+        <h2 id="titulo-buscador">¿Qué quieres estudiar?</h2>
+        <form class="formulario-carreras" method="get" action="https://www.espe.edu.ec/hub-carreras/" aria-labelledby="titulo-buscador">
+          <select name="ucarr_tipo" aria-label="Nivel">
+            <option value="">Nivel</option>
+            <option value="grado">Grado</option>
+          </select>
+          <select name="ucarr_tipo_programa" aria-label="Tipo">
+            <option value="">Tipo</option>
+            <option value="ingenieria">Ingeniería</option>
+            <option value="licenciatura">Licenciatura</option>
+            <option value="medico-a">Médico/a</option>
+            <option value="tecnologia">Tecnología</option>
+          </select>
+          <select name="ucarr_modalidad" aria-label="Modalidad">
+            <option value="">Modalidad</option>
+            <option value="dual">Dual</option>
+            <option value="en-linea">En Línea</option>
+            <option value="presencial">Presencial</option>
+          </select>
+          <select name="ucarr_sede" aria-label="Campus">
+            <option value="">Campus</option>
+            <option value="campus-latacunga">Campus Latacunga</option>
+            <option value="campus-matriz-sangolqui">Campus Matriz Sangolquí</option>
+            <option value="campus-santo-domingo">Campus Santo Domingo</option>
+            <option value="iasa-i">IASA I</option>
+            <option value="esma">Unidad Académica Especial ESMA</option>
+            <option value="esmena">Unidad Académica Especial ESMENA</option>
+            <option value="esmil">Unidad Académica Especial ESMIL</option>
+            <option value="essuna">Unidad Académica Especial ESSUNA</option>
+            <option value="etfa">Unidad Académica Especial ETFA</option>
+          </select>
+          <button class="accion-superior" type="submit">Buscar</button>
+        </form>
+      </div>
     </section>
     <!-- FIN MARTIN BUSCADOR_CARRERAS -->
 
     <!-- INICIO MARTIN INVESTIGACION_E_INNOVACION -->
-    <section id="investigacion-e-innovacion" aria-label="Investigación e Innovación">
-      <div class="contenedor"></div>
+    <section id="investigacion-e-innovacion" aria-labelledby="titulo-investigacion">
+      <div class="contenedor">
+        <h2 id="titulo-investigacion">Investigación e Innovación</h2>
+        <p class="introduccion-investigacion">Generamos conocimiento que transforma la sociedad ecuatoriana y la región.</p>
+        <div class="tarjetas-investigacion">
+          <article class="tarjeta-investigacion">
+            <img src="../assets/imagenes/terceros-local/investigacion/edificio-investigacion.jpg" alt="">
+            <div class="contenido-investigacion">
+              <h3>Portal de investigación</h3>
+              <p>Impulsamos la investigación científica y desarrollo tecnológico en áreas estratégicas</p>
+              <a class="accion-superior" href="https://www.espe.edu.ec/portal-investigacion-e-innovacion/">Ver portal de investigación</a>
+            </div>
+          </article>
+          <article class="tarjeta-investigacion">
+            <img src="../assets/imagenes/terceros-local/investigacion/clase-geoespacial.webp" alt="">
+            <div class="contenido-investigacion">
+              <h3>Grupos de investigación</h3>
+              <p>Grupos de excelencia en sistemas inteligentes, geodinámica interna y externa y más…</p>
+              <a class="accion-superior" href="https://www.espe.edu.ec/grupos-de-investigacion/#grupos-de-investigacion">Ver grupos de investigación</a>
+            </div>
+          </article>
+          <article class="tarjeta-investigacion">
+            <img src="../assets/imagenes/terceros-local/investigacion/estudiantes-biotecnologia.jpg" alt="">
+            <div class="contenido-investigacion">
+              <h3>Proyectos de investigación</h3>
+              <p>Más de 200 proyectos activos en áreas de tecnología, ciencias de la vida y seguridad.</p>
+              <a class="accion-superior" href="https://www.espe.edu.ec/proyectos-por-departamentos/">Ver proyectos por departamento</a>
+            </div>
+          </article>
+        </div>
+      </div>
     </section>
     <!-- FIN MARTIN INVESTIGACION_E_INNOVACION -->
 
