@@ -1440,3 +1440,245 @@
     line-height: 37.5px;
   }
 }
+
+@font-face {
+  font-family: "Iconos redes pie";
+  src: url("../../assets/fuentes/terceros-local/remix-icon.woff2") format("woff2");
+  font-display: block;
+}
+
+#pie-de-pagina {
+  background: linear-gradient(rgb(0 74 47 / 90%), rgb(0 74 47 / 90%)), url("../../assets/imagenes/terceros-local/footer/fondo-educacion-continua.jpg") center / cover;
+  color: #fff;
+}
+
+#pie-de-pagina .fila-pie {
+  display: grid;
+  grid-template-columns: minmax(0, 1.185fr) minmax(0, 4fr);
+  min-block-size: 204px;
+  padding: 20px 100px 22px;
+}
+
+#pie-de-pagina .identidad-pie {
+  min-inline-size: 0;
+  padding: 10px;
+}
+
+#pie-de-pagina .identidad-pie img {
+  inline-size: min(142px, 100%);
+  block-size: auto;
+  aspect-ratio: 1;
+  object-fit: contain;
+}
+
+#pie-de-pagina .grupos-pie {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  min-inline-size: 0;
+}
+
+#pie-de-pagina .grupo-pie {
+  min-inline-size: 0;
+  padding: 15px;
+}
+
+#pie-de-pagina .grupo-pie h2 {
+  margin: 0 0 10px;
+  font-size: 17px;
+  font-weight: 500;
+  line-height: 20px;
+  text-transform: uppercase;
+  overflow-wrap: anywhere;
+}
+
+#pie-de-pagina .grupo-pie ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+#pie-de-pagina .grupo-pie li {
+  line-height: 20px;
+}
+
+#pie-de-pagina .grupo-pie a {
+  display: block;
+  color: #fff;
+  font-size: 15px;
+  line-height: 20px;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+#pie-de-pagina .grupo-pie:first-child li:last-child {
+  max-inline-size: 206px;
+  margin-block-start: 14px;
+}
+
+#pie-de-pagina .grupo-pie .mapa-pie {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+#pie-de-pagina .icono-mapa-pie {
+  flex: none;
+  color: #b7d4c6;
+  font-family: "Iconos oferta";
+  font-size: 18px;
+}
+
+#pie-de-pagina .franja-pie {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  min-block-size: 84px;
+  padding: 8px 10px 12px 20px;
+  border-block-start: 1px solid #ffffff80;
+}
+
+#pie-de-pagina .avisos-pie {
+  flex: 1;
+  min-inline-size: 0;
+  font-size: 14px;
+  line-height: 30px;
+  overflow-wrap: anywhere;
+}
+
+#pie-de-pagina .avisos-pie p {
+  margin: 0;
+}
+
+#pie-de-pagina .avisos-pie a {
+  color: #fff;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+#pie-de-pagina .redes-pie {
+  display: flex;
+  flex: none;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+}
+
+#pie-de-pagina .redes-pie a {
+  display: grid;
+  place-items: center;
+  inline-size: 50px;
+  block-size: 50px;
+  border-radius: 4px;
+  color: #fff;
+  text-decoration: none;
+  transition: background-color 180ms ease, transform 180ms ease;
+}
+
+#pie-de-pagina .redes-pie span {
+  font-family: "Iconos redes pie";
+  font-size: 25px;
+  line-height: 1;
+}
+
+#pie-de-pagina .grupo-pie a:hover,
+#pie-de-pagina .avisos-pie a:hover {
+  color: #e0f2e8;
+  text-decoration: underline;
+}
+
+#pie-de-pagina .redes-pie a:hover {
+  transform: translateY(-2px);
+  background: #ffffff1a;
+}
+
+#pie-de-pagina a:focus-visible {
+  color: #fff;
+  outline: 2px solid #fff;
+  outline-offset: 2px;
+}
+
+@media (width <= 1024px) {
+  #pie-de-pagina .fila-pie {
+    min-block-size: 278px;
+  }
+
+  #pie-de-pagina .identidad-pie img {
+    inline-size: min(78px, 100%);
+  }
+
+  #pie-de-pagina .grupo-pie {
+    padding-inline: 10px;
+  }
+
+  #pie-de-pagina .grupo-pie h2 {
+    font-size: 14px;
+    line-height: 18px;
+  }
+
+  #pie-de-pagina .franja-pie {
+    min-block-size: 100px;
+    padding-block: 8px 7px;
+    padding-inline: 24px 10px;
+  }
+
+  #pie-de-pagina .avisos-pie {
+    line-height: 28px;
+  }
+
+  #pie-de-pagina .redes-pie a {
+    inline-size: 44px;
+  }
+}
+
+@media (width <= 767px) {
+  #pie-de-pagina .fila-pie {
+    display: flex;
+    justify-content: center;
+    min-block-size: 198px;
+    padding: 20px 0 44px;
+  }
+
+  #pie-de-pagina .identidad-pie {
+    padding: 0;
+  }
+
+  #pie-de-pagina .identidad-pie img {
+    inline-size: 132px;
+  }
+
+  #pie-de-pagina .grupos-pie {
+    display: none;
+  }
+
+  #pie-de-pagina .franja-pie {
+    flex-direction: column;
+    justify-content: center;
+    gap: 18px;
+    min-block-size: 163px;
+    margin-inline: 9px;
+    padding: 5px 0 10px;
+  }
+
+  #pie-de-pagina .avisos-pie {
+    flex: none;
+    inline-size: 100%;
+    text-align: center;
+    line-height: 26px;
+  }
+
+  #pie-de-pagina .redes-pie {
+    max-inline-size: 100%;
+  }
+
+  #pie-de-pagina .redes-pie a {
+    inline-size: 50px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #pie-de-pagina .redes-pie a {
+    transition: none;
+    transform: none;
+  }
+}
