@@ -103,6 +103,7 @@ Martín prepara los estilos generales iniciales. Los cambios posteriores en `gen
 - [x] Construir Acreditaciones y presentar las cifras institucionales.
   - Acreditaciones construida y verificada en las cuatro resoluciones con los trece logotipos locales a color y una galería estática centrada mediante Flexbox. Se conserva la ocultación móvil de la portada original. Contadores construido y verificado en las cuatro resoluciones con las cifras finales 47, 33K+, 100+ y Top 5 en HTML, CSS Grid y un fondo oscuro con líneas decorativas estáticas mediante bordes, sombras y pseudoelementos. La animación incremental y el Canvas original se simplifican a una representación estática; las cifras se actualizan manualmente.
 - [ ] Construir el pie y los accesos flotantes.
+  - Pie de página construido y verificado en las cuatro resoluciones con HTML5, Flexbox, CSS Grid, logotipo y fondo locales, una capa verde RGBA y los 18 enlaces de referencia. Los cuatro grupos institucionales se ocultan en móvil como en el original; permanecen los avisos legales y las seis redes sociales. Accesos flotantes pendientes.
 
 ### Ambos
 

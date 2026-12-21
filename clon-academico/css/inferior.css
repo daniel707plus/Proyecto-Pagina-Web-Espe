@@ -961,3 +961,202 @@
     line-height: 50px;
   }
 }
+
+@font-face {
+  font-family: "Iconos redes pie";
+  src: url("../../assets/fuentes/terceros-local/remix-icon.woff2") format("woff2");
+}
+
+#pie-de-pagina {
+  background-color: #004a2f;
+  background-image: url("../../assets/imagenes/terceros-local/footer/fondo-educacion-continua.jpg");
+  background-position: center;
+  background-size: cover;
+  color: #ffffff;
+}
+
+#pie-de-pagina .contenido-pie {
+  background-color: rgba(0, 74, 47, 0.9);
+}
+
+#pie-de-pagina .fila-pie {
+  display: flex;
+  justify-content: center;
+  padding: 20px 0 44px;
+}
+
+#pie-de-pagina .identidad-pie img {
+  width: 132px;
+  height: auto;
+  margin: 0 auto;
+}
+
+#pie-de-pagina .grupos-pie {
+  display: none;
+}
+
+#pie-de-pagina .grupo-pie h2 {
+  margin: 0 0 10px;
+  font-size: 14px;
+  font-weight: normal;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+#pie-de-pagina .grupo-pie ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+#pie-de-pagina .grupo-pie li {
+  font-size: 15px;
+  line-height: 20px;
+}
+
+#pie-de-pagina .grupo-pie .recurso-adicional {
+  margin-top: 14px;
+}
+
+#pie-de-pagina a {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+#pie-de-pagina .mapa-pie {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+#pie-de-pagina .icono-mapa-pie {
+  color: #b7d4c6;
+  font-family: "Iconos oferta";
+  font-size: 18px;
+}
+
+#pie-de-pagina .franja-pie {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+  margin: 0 9px;
+  padding: 6px 0 10px;
+  border-top: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+#pie-de-pagina .avisos-pie {
+  text-align: center;
+  font-size: 14px;
+  line-height: 26px;
+}
+
+#pie-de-pagina .avisos-pie p {
+  margin: 0;
+}
+
+#pie-de-pagina .redes-pie {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+#pie-de-pagina .redes-pie a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 50px;
+  height: 50px;
+  border-radius: 4px;
+}
+
+#pie-de-pagina .redes-pie span {
+  font-family: "Iconos redes pie";
+  font-size: 25px;
+  line-height: 1;
+}
+
+#pie-de-pagina a:hover {
+  text-decoration: underline;
+}
+
+#pie-de-pagina a:focus {
+  outline: 2px solid #ffffff;
+  outline-offset: 2px;
+}
+
+#pie-de-pagina .redes-pie a:hover,
+#pie-de-pagina .redes-pie a:focus {
+  background-color: rgba(255, 255, 255, 0.12);
+  text-decoration: none;
+}
+
+@media screen and (min-width: 768px) {
+  #pie-de-pagina .fila-pie {
+    display: grid;
+    grid-template-columns: 1fr 4fr;
+    gap: 20px;
+    padding: 30px 0 40px;
+    min-height: 278px;
+  }
+
+  #pie-de-pagina .identidad-pie img {
+    width: 78px;
+  }
+
+  #pie-de-pagina .grupos-pie {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+  }
+
+  #pie-de-pagina .franja-pie {
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 12px;
+    margin: 0;
+    padding: 8px 20px 12px;
+  }
+
+  #pie-de-pagina .avisos-pie {
+    text-align: left;
+    line-height: 28px;
+  }
+
+  #pie-de-pagina .redes-pie {
+    flex-shrink: 0;
+  }
+
+  #pie-de-pagina .redes-pie a {
+    width: 44px;
+  }
+}
+
+@media screen and (min-width: 1025px) {
+  #pie-de-pagina .fila-pie {
+    grid-template-columns: 1.2fr 4fr;
+    min-height: 204px;
+    padding: 30px 0 32px;
+  }
+
+  #pie-de-pagina .identidad-pie img {
+    width: 142px;
+    margin: 0 10px;
+  }
+
+  #pie-de-pagina .grupo-pie h2 {
+    font-size: 17px;
+  }
+
+  #pie-de-pagina .grupo-pie {
+    padding: 5px 10px;
+  }
+
+  #pie-de-pagina .franja-pie {
+    padding: 12px 10px 12px 20px;
+  }
+
+  #pie-de-pagina .redes-pie a {
+    width: 50px;
+  }
+}
