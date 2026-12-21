@@ -22,7 +22,7 @@ Usa los indicadores ✅ Completado y verificado, 🔵 En desarrollo, ⬜ Pendien
 
 ## Organización del código
 
-El entregable prioritario son las dos portadas completas. El equipo puede considerar páginas internas opcionales después de terminar y verificar ambas portadas. Los dos clones se entregan exclusivamente con HTML5 y CSS3. Excluye JavaScript, archivos y etiquetas `script`, eventos JavaScript en atributos HTML y URL `javascript:`. Excluye React, Vue, Angular y herramientas similares, Bootstrap, Tailwind, Sass, SCSS y generadores externos de componentes. Usa controles HTML nativos o representaciones visuales para las funciones que requieren lógica. El original y las herramientas externas de análisis, Playwright, Python y automatización de pruebas conservan su alcance.
+El alcance se limita a las dos portadas completas. Las páginas internas quedan excluidas del desarrollo. Conserva los destinos institucionales originales y verificados de los botones y enlaces que salen de la portada. Los dos clones se entregan exclusivamente con HTML5 y CSS3. Excluye JavaScript, archivos y etiquetas `script`, eventos JavaScript en atributos HTML y URL `javascript:`. Excluye React, Vue, Angular y herramientas similares, Bootstrap, Tailwind, Sass, SCSS y generadores externos de componentes. Usa controles HTML nativos o representaciones visuales para las funciones que requieren lógica. El original y las herramientas externas de análisis, Playwright, Python y automatización de pruebas conservan su alcance.
 
 | Archivo | Acuerdo |
 |---|---|

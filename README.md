@@ -13,7 +13,7 @@ Proyecto grupal de **Fundamentos de Sistemas Web** de la **Universidad de las Fu
 
 El proyecto parte de la portada institucional de la ESPE. El objetivo general es desarrollar dos implementaciones independientes de esa portada y compararlas con el código original para documentar diferencias en el diseño, el comportamiento y el mantenimiento.
 
-La prioridad es reproducir la página principal completa, desde el encabezado hasta el pie, incluido el contenido que aparece al desplazarse. Las páginas internas son un objetivo opcional después de terminar y verificar ambas portadas. Las plataformas institucionales, la autenticación, las bases de datos y el backend quedan fuera del proyecto.
+Ambos clones abarcan exclusivamente la portada principal completa, desde el encabezado hasta el pie, incluido el contenido que aparece al desplazarse. Las páginas internas, las plataformas institucionales, la autenticación, las bases de datos y el backend quedan fuera del proyecto. Los botones y enlaces que salen de la portada conservan sus destinos institucionales originales y verificados.
 
 Este es un ejercicio exclusivamente académico que se desarrolla de forma independiente de la institución. [Portal público de referencia](https://www.espe.edu.ec/)
 
@@ -73,4 +73,4 @@ Cada integrante trabaja en su rama y en los bloques HTML y la hoja CSS asignados
 
 ## Estado actual
 
-La inspección de la portada, la copia local del original y la selección de recursos ya están documentadas. Ambos clones cuentan con estructura HTML y estilos generales iniciales. La implementación visual de las secciones queda pendiente. [Copia original](docs/ORIGINAL.md) · [Inventario de enlaces](docs/inventario-enlaces-espe.csv) · [Plantilla de comparación](docs/COMPARACION.md)
+La inspección de la portada, la copia local del original y la selección de recursos ya están documentadas. El clon avanzado cuenta con el bloque superior implementado, desde el encabezado hasta Investigación e Innovación. Quedan pendientes las secciones inferiores del avanzado y la implementación visual del académico. [Tareas](docs/TAREAS.md) · [Copia original](docs/ORIGINAL.md) · [Inventario de enlaces](docs/inventario-enlaces-espe.csv) · [Plantilla de comparación](docs/COMPARACION.md)
