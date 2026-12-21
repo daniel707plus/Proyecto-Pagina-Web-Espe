@@ -1266,3 +1266,177 @@
     transition: none;
   }
 }
+
+@property --valor-contado-espe {
+  syntax: "<integer>";
+  inherits: false;
+  initial-value: 0;
+}
+
+#contadores {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: radial-gradient(ellipse 14% 3% at 50% 50%, #c5dad54a, transparent), #212020;
+  color: #fff;
+}
+
+#contadores::before,
+#contadores::after {
+  position: absolute;
+  pointer-events: none;
+  content: "";
+}
+
+#contadores::before {
+  inset: 0 0 50%;
+  background:
+    radial-gradient(ellipse at 27% 65%, #71abb32e, transparent 28%),
+    radial-gradient(ellipse at 77% 65%, #71abb32b, transparent 27%),
+    repeating-linear-gradient(90deg, transparent 0 4px, #57818a40 5px, transparent 6px 10px),
+    repeating-linear-gradient(90deg, transparent 0 19px, #8ac5d23d 20px, transparent 21px 29px);
+  mask-image: radial-gradient(ellipse 74% 90% at 50% 60%, #000 8%, transparent 79%);
+  opacity: 0.75;
+}
+
+#contadores::after {
+  inset: 50% 0 0;
+  background:
+    repeating-linear-gradient(0deg, transparent 0 22px, #9aabaa30 23px 24px),
+    repeating-conic-gradient(from 0deg at 50% 0%, transparent 0deg 12deg, #abc5bd38 12deg 12.3deg, transparent 12.3deg 15deg);
+  mask-image: linear-gradient(to bottom, transparent, #000 15%, #000 60%, transparent 100%);
+  opacity: 0.55;
+}
+
+#contadores .lista-contadores {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: center;
+  gap: 20px;
+  margin-block: 0;
+  padding: 25px 10px;
+}
+
+#contadores .cifra-institucional {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-inline-size: 0;
+  text-align: center;
+}
+
+#contadores .cifra-institucional dt {
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 35px;
+}
+
+#contadores .cifra-institucional dd {
+  order: -1;
+  margin: 0;
+  font-size: 50px;
+  font-weight: 600;
+  line-height: 50px;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+#contadores .cifra-carreras {
+  --meta-contador: 47;
+}
+
+#contadores .cifra-estudiantes {
+  --meta-contador: 33;
+}
+
+#contadores .cifra-trayectoria {
+  --meta-contador: 100;
+}
+
+#contadores .cifra-investigacion {
+  --meta-contador: 5;
+}
+
+#contadores .valor-animado-contador {
+  display: none;
+}
+
+@keyframes aumentar-contador-espe {
+  from {
+    --valor-contado-espe: 0;
+  }
+  to {
+    --valor-contado-espe: var(--meta-contador);
+  }
+}
+
+@keyframes avance-fondo-contadores {
+  from {
+    background-position: 0 0, 0 0;
+  }
+  to {
+    background-position: 0 24px, 0 0;
+  }
+}
+
+@supports (animation-timeline: view()) and (animation-range: entry 0% entry 100%) {
+  @media (prefers-reduced-motion: no-preference) {
+    #contadores {
+      view-timeline-name: --vista-contadores-espe;
+      view-timeline-axis: block;
+    }
+
+    #contadores .valor-final-contador {
+      position: absolute;
+      inline-size: 1px;
+      block-size: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+    }
+
+    #contadores .valor-animado-contador {
+      display: inline-block;
+    }
+
+    #contadores .numero-contador {
+      counter-reset: cifra-espe var(--valor-contado-espe);
+      animation: aumentar-contador-espe auto ease-out both;
+      animation-timeline: --vista-contadores-espe;
+      animation-range: entry 0% entry 100%;
+    }
+
+    #contadores .numero-contador::before {
+      content: counter(cifra-espe);
+    }
+
+    #contadores::after {
+      animation: avance-fondo-contadores auto linear both;
+      animation-timeline: --vista-contadores-espe;
+      animation-range: entry 0% entry 100%;
+    }
+  }
+}
+
+@media (width <= 1024px) {
+  #contadores .lista-contadores {
+    inline-size: 95%;
+  }
+}
+
+@media (width <= 767px) {
+  #contadores .lista-contadores {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  #contadores .cifra-institucional dd {
+    font-size: 30px;
+    line-height: 30px;
+  }
+
+  #contadores .cifra-institucional dt {
+    font-size: 15px;
+    line-height: 37.5px;
+  }
+}

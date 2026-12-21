@@ -74,7 +74,8 @@ Martín prepara los estilos generales iniciales. Los cambios posteriores en `gen
 - [x] Implementar Alumni y Noticias.
 - [x] Implementar Eventos y sus controles.
   - Alcance funcional del clon IA. Los filtros CSS actúan sobre los tres eventos de la muestra local, todos de tipo Encuentro y del Campus Matriz Sangolquí. Otras selecciones muestran un estado vacío con restablecimiento. La búsqueda por texto envía los parámetros GET al portal público de la ESPE, que procesa los resultados. La muestra local se actualiza manualmente en HTML. La navegación usa desplazamiento horizontal y botones CSS en navegadores compatibles, con desplazamiento nativo disponible en los demás. Las animaciones respetan la preferencia de movimiento reducido.
-- [ ] Implementar Acreditaciones y Contadores.
+- [x] Implementar Acreditaciones y Contadores.
+  - Alcance funcional del clon IA. Acreditaciones usa una banda continua de logotipos con pausa y navegación horizontal. Los contadores presentan las cifras 47, 33K+, 100+ y Top 5 mediante animaciones CSS vinculadas al desplazamiento. El avance puede invertirse al desplazar hacia atrás y depende del soporte de las líneas temporales de vista. En navegadores sin ese soporte y con movimiento reducido se muestran las cifras finales en HTML. El fondo de los contadores aproxima mediante gradientes CSS la cuadrícula animada del Canvas original. Las cifras son estáticas y se actualizan manualmente.
 - [ ] Implementar el pie y los accesos flotantes.
 
 ### Ambos
