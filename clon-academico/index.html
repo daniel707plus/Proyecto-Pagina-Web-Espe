@@ -12,24 +12,357 @@
 </head>
 <body>
   <!-- INICIO MARTIN ENCABEZADO -->
-  <header id="encabezado">
+  <header id="encabezado" tabindex="-1">
     <!-- INICIO MARTIN ACCESOS_RAPIDOS -->
-    <nav id="accesos-rapidos" aria-label="Accesos institucionales"></nav>
+    <nav id="accesos-rapidos" aria-label="Accesos institucionales">
+      <div class="contenedor franja-accesos">
+        <ul class="lista-accesos">
+          <li><a href="https://www.espe.edu.ec/atencion-quejas-y-denuncias/">Atención, quejas y denuncias</a></li>
+          <li><a href="https://www.espe.edu.ec/admision/">Admisión</a></li>
+          <li><a href="https://www.espe.edu.ec/bibliotecas/">Biblioteca</a></li>
+          <li><a href="https://miespe.espe.edu.ec/">Mi ESPE</a></li>
+          <li><a href="https://www.espe.edu.ec/alumni/">Alumni</a></li>
+          <li><a href="https://www.espe.edu.ec/medios/">Medios</a></li>
+          <li><a class="enlace-postulacion" href="https://www.espe.edu.ec/postula-ahora/">Postula ahora</a></li>
+        </ul>
+        <ul class="lista-accesos enlaces-complementarios">
+          <li><a href="https://www.facebook.com/ESPE.U">Facebook</a></li>
+          <li><a href="https://www.instagram.com/espe.u?fbclid=IwY2xjawPnLxNleHRuA2FlbQIxMABicmlkETFxcjRUQUFOcWpneEg5SWNmc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHlEpgU2fa97ZMApym-TwNo1irYLFjGR9aYH7SRWQylTL-PHe5N_nFzZ6oTnK_aem_JJgYvlhflrRCbKjFqjILoA">Instagram</a></li>
+          <li><a href="https://x.com/ESPEU?fbclid=IwY2xjawPnLxRleHRuA2FlbQIxMABicmlkETFxcjRUQUFOcWpneEg5SWNmc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHumMYy2mvZUhZK7Nse8ealiU-IrIEslfi4RBueiRSxVlWnJaeYitYkysvEuu_aem_O9eeJdsUC46qQPWKrhe5yg">X</a></li>
+          <li><a href="https://www.linkedin.com/school/espe-universidad-de-las-fuerzas-armadas/">LinkedIn</a></li>
+          <li><a href="https://www.youtube.com/channel/UCjRzHl4K3cY5RhERJoIme-Q">YouTube</a></li>
+          <li><a aria-label="Objetivos de Desarrollo Sostenible" href="https://www.espe.edu.ec/ods">ODS</a></li>
+          <li>
+            <a class="enlace-idioma" href="https://www.espe.edu.ec/" lang="es">
+              <img src="../assets/iconos/terceros-local/bandera-ecuador.png" alt=""> Español
+            </a>
+          </li>
+          <li>
+            <a class="enlace-idioma" href="https://www.espe.edu.ec/en/" lang="en">
+              <img src="../assets/iconos/terceros-local/bandera-estados-unidos.svg" alt=""> English
+            </a>
+          </li>
+        </ul>
+      </div>
+    </nav>
     <!-- FIN MARTIN ACCESOS_RAPIDOS -->
 
-    <div id="identidad-institucional"></div>
+    <div id="identidad-institucional" class="contenedor">
+      <a class="enlace-identidad" href="https://www.espe.edu.ec/">
+        <img src="../assets/imagenes/terceros-local/encabezado/logotipo-institucional.png"
+          alt="Universidad de las Fuerzas Armadas ESPE">
+      </a>
+      <!-- INICIO MARTIN NAVEGACION_MOVIL -->
+      <div id="navegacion-movil">
+        <a id="abrir-navegacion" href="#encabezado"><span aria-hidden="true">☰</span> Menú</a>
+        <a id="cerrar-navegacion" href="#abrir-navegacion">Cerrar menú</a>
+      </div>
+      <!-- FIN MARTIN NAVEGACION_MOVIL -->
+    </div>
 
     <!-- INICIO MARTIN NAVEGACION_PRINCIPAL -->
     <nav id="navegacion-principal" aria-label="Navegación principal">
       <!-- INICIO MARTIN MENUS_DESPLEGABLES -->
-      <div id="menus-desplegables"></div>
+      <div id="menus-desplegables" class="contenedor">
+        <details name="categorias-espe">
+          <summary>La Universidad</summary>
+          <div class="panel-navegacion">
+            <section>
+              <h2>Conócenos</h2>
+              <ul>
+                <li><a href="https://www.espe.edu.ec/historia/">Historia de la ESPE</a></li>
+                <li><a href="https://www.espe.edu.ec/mision-vision-y-valores/">Misión, Visión y Valores</a></li>
+                <li><a href="https://www.espe.edu.ec/principios-institucionales/">Principios institucionales</a></li>
+                <li><a href="https://www.espe.edu.ec/cultura-organizacional/">Cultura organizacional</a></li>
+                <li><a href="https://www.espe.edu.ec/acreditacion-internacional/">Acreditación internacional</a></li>
+              </ul>
+            </section>
+            <section>
+              <h2>Estructura</h2>
+              <ul>
+                <li><a href="https://www.espe.edu.ec/organigrama">Organigrama</a></li>
+                <li><a href="https://www.espe.edu.ec/autoridades/">Autoridades</a></li>
+                <li><a href="https://www.espe.edu.ec/tablero-de-informacion-academica/">Datos estadísticos</a></li>
+                <li><a href="https://documental.espe.edu.ec/">Transparencia Institucional</a></li>
+              </ul>
+            </section>
+            <section>
+              <h2>Sedes</h2>
+              <ul>
+                <li><a href="https://www.espe.edu.ec/matriz-sangolqui/">Matriz Sangolquí</a></li>
+                <li><a href="https://www.espe.edu.ec/sede-latacunga/">Latacunga</a></li>
+                <li><a href="https://www.espe.edu.ec/sede-santo-domingo/">Santo Domingo</a></li>
+                <li><a href="https://www.espe.edu.ec/hub-carreras/">Oferta académica de las sedes</a></li>
+              </ul>
+            </section>
+            <section>
+              <h2>Departamentos</h2>
+              <ul>
+                <li><a href="https://www.espe.edu.ec/departamentos/ciencias-administrativas-economicas-y-de-comercio/">Ciencias Administrativas, Económicas y de Comercio</a></li>
+                <li><a href="https://www.espe.edu.ec/departamentos/ciencias-de-la-computacion/">Ciencias de la Computación</a></li>
+                <li><a href="https://www.espe.edu.ec/departamentos/ciencias-de-la-energia-y-mecanica/">Ciencias de la Energía y Mecánica</a></li>
+                <li><a href="https://www.espe.edu.ec/departamentos/ciencias-de-la-tierra-y-construccion/">Ciencias de la Tierra y Construcción</a></li>
+                <li><a href="https://www.espe.edu.ec/departamentos/ciencias-de-la-vida-y-de-la-agricultura/">Ciencias de la Vida y de la Agricultura</a></li>
+                <li><a href="https://www.espe.edu.ec/departamentos/electrica-electronica-y-telecomunicaciones/">Eléctrica, Electrónica y Telecomunicaciones</a></li>
+                <li><a href="https://www.espe.edu.ec/departamentos/ciencias-humanas-y-sociales/">Ciencias Humanas y Sociales</a></li>
+                <li><a href="https://www.espe.edu.ec/departamentos/ciencias-medicas/">Ciencias Médicas</a></li>
+                <li><a href="https://www.espe.edu.ec/departamentos/seguridad-y-defensa/">Seguridad y Defensa</a></li>
+                <li><a href="https://www.espe.edu.ec/departamentos/ciencias-exactas/">Ciencias Exactas</a></li>
+                <li><a href="https://www.espe.edu.ec/proyectos-por-departamentos/">Proyectos por departamentos</a></li>
+              </ul>
+            </section>
+            <section>
+              <h2>Gestión estratégica</h2>
+              <ul>
+                <li><a href="https://www.espe.edu.ec/modelo-educativo/">Modelo Educativo</a></li>
+                <li><a href="https://www.espe.edu.ec/plan-estrategico-institucional/">Plan Estratégico Institucional</a></li>
+                <li><a href="https://www.espe.edu.ec/internacionalizacion/">Internacionalización</a></li>
+                <li><a href="https://www.espe.edu.ec/sostenibilidad/">Sostenibilidad</a></li>
+              </ul>
+            </section>
+            <section>
+              <h2>Gestión de la calidad</h2>
+              <ul>
+                <li><a href="https://www.espe.edu.ec/acreditacion-nacional/">Acreditación Nacional</a></li>
+                <li><a href="https://www.espe.edu.ec/ranking/">Ranking</a></li>
+              </ul>
+            </section>
+          </div>
+        </details>
+        <details name="categorias-espe">
+          <summary>Oferta Académica</summary>
+          <div class="panel-navegacion">
+            <section>
+              <h2>Grado</h2>
+              <ul>
+                <li><a href="https://www.espe.edu.ec/carreras/administracion-de-empresas/">Administración de Empresas</a></li>
+                <li><a href="https://www.espe.edu.ec/carreras/ingenieria-software/">Ingeniería de Software</a></li>
+                <li><a href="https://www.espe.edu.ec/carreras/mecatronica/">Mecatrónica</a></li>
+                <li><a href="https://www.espe.edu.ec/carreras/ingenieria-geoespacial/">Ingeniería Geoespacial</a></li>
+                <li><a href="https://www.espe.edu.ec/carreras/biotecnologia/">Biotecnología</a></li>
+                <li><a href="https://www.espe.edu.ec/carreras/medicina/">Medicina</a></li>
+                <li><a href="https://www.espe.edu.ec/carreras/contabilidad-y-auditoria/">Contabilidad y Auditoría</a></li>
+                <li><a href="https://www.espe.edu.ec/hub-carreras/">Explorar todas las carreras</a></li>
+                <li><a href="https://www.espe.edu.ec/servicios-universitarios/">Servicios universitarios</a></li>
+              </ul>
+            </section>
+            <section>
+              <h2>Posgrados</h2>
+              <ul>
+                <li><a href="https://posgrados.espe.edu.ec/posgrados/">Portal de Posgrados</a></li>
+                <li><a href="https://posgrados.espe.edu.ec/posgrado-requisitos-de-admision/">Requisitos de postulación</a></li>
+                <li><a href="https://posgrados.espe.edu.ec/posgrado-fase-de-matriculacion/">Proceso de matriculación</a></li>
+                <li><a href="https://posgrados.espe.edu.ec/posgrado-titulacion/">Titulación</a></li>
+                <li><a href="https://posgrados.espe.edu.ec/posgrados-programa/">Explorar todos los programas</a></li>
+                <li><a href="https://www.espe.edu.ec/becas-cuarto-nivel/">Becas de cuarto nivel</a></li>
+              </ul>
+            </section>
+            <section>
+              <h2>Formación dual</h2>
+              <ul>
+                <li><a href="https://www.espe.edu.ec/carreras/ciencias-militares/">Ciencias militares</a></li>
+                <li><a href="https://www.espe.edu.ec/ciencias-navales/">Ciencias navales</a></li>
+                <li><a href="https://www.espe.edu.ec/carreras/ciencias-aeronauticas/">Ciencias aeronáuticas</a></li>
+                <li><a href="https://www.espe.edu.ec/carreras/ciencias-nauticas/">Ciencias náuticas</a></li>
+                <li><a href="https://www.espe.edu.ec/modelo-educativo/">Modelo educativo</a></li>
+              </ul>
+            </section>
+            <section>
+              <h2>Educación continua</h2>
+              <ul>
+                <li><a href="https://test-cec.espe.edu.ec/">Portal Educación Continua</a></li>
+                <li><a href="https://test-cec.espe.edu.ec/capacitacion-corporativa/">Capacitación Corporativa</a></li>
+                <li><a href="https://test-cec.espe.edu.ec/oxford-test/">Oxford Test</a></li>
+                <li><a href="https://test-cec.espe.edu.ec/oferta-academica-cec/">Explorar Oferta Académica</a></li>
+                <li><a href="https://www.espe.edu.ec/oferta-academica-cec/?espe_idiomas=1">Cursos de idiomas</a></li>
+              </ul>
+            </section>
+          </div>
+        </details>
+        <details name="categorias-espe">
+          <summary>Investigación e Innovación</summary>
+          <div class="panel-navegacion">
+            <section>
+              <h2>Gestión</h2>
+              <ul>
+                <li><a href="https://www.espe.edu.ec/portal-investigacion-e-innovacion/">Portal de Investigación e Innovación</a></li>
+                <li><a href="https://www.espe.edu.ec/comite-de-etica-ceish">Comité de ética – CEISH</a></li>
+                <li><a href="https://www.espe.edu.ec/procesos-generales/">Procesos Generales</a></li>
+                <li><a href="https://www.espe.edu.ec/grupos-de-investigacion/#grupos-de-investigacion">Grupos de investigación</a></li>
+                <li><a href="https://www.espe.edu.ec/politicas-y-dominios/">Políticas y dominios</a></li>
+              </ul>
+            </section>
+            <section>
+              <h2>Centros</h2>
+              <ul>
+                <li><a href="https://www.espe.edu.ec/centro-de-nanociencia-y-nanotecnologia/">Centro de Nanociencia y Nanotecnología - CENCINAT</a></li>
+                <li><a href="https://www.espe.edu.ec/centro-de-investigacion-de-aplicaciones-militares/">Centro de Investigación de Aplicaciones Militares - CIAM</a></li>
+                <li><a href="https://www.espe.edu.ec/centro-de-investigacion-modelamiento-simulacion-y-entrenamiento/">Centro de Investigación Modelamiento Simulación y Entrenamiento - CIMSE</a></li>
+                <li><a href="https://www.espe.edu.ec/centro-de-estudios-y-pensamiento-estrategico/">Centro de Estudios y Pensamiento Estratégico - CESPE</a></li>
+                <li><a href="https://journal.espe.edu.ec/ojs/index.php/index/es">Portal de revistas científicas</a></li>
+              </ul>
+            </section>
+            <section>
+              <h2>Grupos</h2>
+              <ul>
+                <li><a href="https://www.espe.edu.ec/grupos-de-investigacion/">Líneas de Investigación</a></li>
+                <li><a href="https://www.espe.edu.ec/grupos-de-investigacion/#redes-de-investigacion">Redes de Investigación</a></li>
+              </ul>
+            </section>
+            <section>
+              <h2>Proyectos</h2>
+              <ul>
+                <li><a href="https://drive.google.com/drive/folders/1c6Crhxty02uD5u0nociy2AUY2Aq_cAh4">Convocatorias de investigación</a></li>
+                <li><a href="https://www.espe.edu.ec/proyectos-por-departamentos/">Proyectos por Departamentos</a></li>
+                <li><a href="https://www.espe.edu.ec/proyectos-externos/">Proyectos Externos</a></li>
+                <li><a href="https://drive.google.com/drive/folders/1c6Crhxty02uD5u0nociy2AUY2Aq_cAh4?usp=sharing">Convocatorias Externas y Resultados</a></li>
+                <li><a href="https://www.espe.edu.ec/vinculacion/">Portal de Vinculación</a></li>
+              </ul>
+            </section>
+            <section>
+              <h2>Producción científica</h2>
+              <ul>
+                <li><a href="https://www.espe.edu.ec/revistas/">Revistas</a></li>
+                <li><a href="https://www.espe.edu.ec/libros/">Libros</a></li>
+                <li><a href="https://www.espe.edu.ec/produccion-cientifica-indexada/">Producción indexada en Scopus</a></li>
+                <li><a href="https://www.espe.edu.ec/hub-eventos/">Eventos</a></li>
+                <li><a href="https://www.espe.edu.ec/procesos-templates-manuales-de-citacion/">Procesos / Templates / Manuales de citación</a></li>
+                <li><a href="https://www.espe.edu.ec/biblioteca-home/">Recursos Digitales</a></li>
+              </ul>
+            </section>
+          </div>
+        </details>
+        <details name="categorias-espe">
+          <summary>Vinculación</summary>
+          <div class="panel-navegacion">
+            <section>
+              <h2>Transformamos territorios</h2>
+              <ul>
+                <li><a href="https://www.espe.edu.ec/vinculacion/">Portal de Vinculación</a></li>
+                <li><a href="https://www.espe.edu.ec/programas-e-impacto-vinculacion/">Programas, proyectos e impacto</a></li>
+                <li><a href="https://www.espe.edu.ec/convocatorias-vinculacion/">Convocatorias</a></li>
+              </ul>
+            </section>
+            <section>
+              <h2>Emprendimiento e innovación</h2>
+              <ul>
+                <li><a href="https://www.espe.edu.ec/emprendimiento-duplicado/">Cultura emprendedora</a></li>
+                <li><a href="https://www.espe.edu.ec/emprendimiento/">Ecosistema de emprendimiento</a></li>
+                <li><a href="https://www.espe.edu.ec/centro-medico/">Centro Médico Universitario</a></li>
+              </ul>
+            </section>
+            <section>
+              <h2>Transferencia tecnológica</h2>
+              <ul>
+                <li><a href="https://www.espe.edu.ec/transferencia-tecnologica/">Transferencia de tecnología</a></li>
+              </ul>
+            </section>
+          </div>
+        </details>
+        <details name="categorias-espe">
+          <summary>Vida Universitaria</summary>
+          <div class="panel-navegacion">
+            <section>
+              <h2>Apoyo financiero</h2>
+              <ul>
+                <li><a href="https://www.espe.edu.ec/becas-tercer-nivel/">Becas Tercer Nivel</a></li>
+                <li><a href="https://www.espe.edu.ec/becas-movilidad-academica-estudiantil/">Becas Movilidad Académica Estudiantil</a></li>
+                <li><a href="https://www.espe.edu.ec/becas-cuarto-nivel/">Becas Cuarto Nivel</a></li>
+              </ul>
+            </section>
+            <section>
+              <h2>Salud y bienestar</h2>
+              <ul>
+                <li><a href="https://www.espe.edu.ec/centro-medico">Centro Médico</a></li>
+                <li><a href="https://www.espe.edu.ec/psicologia/">Psicología</a></li>
+                <li><a href="https://www.espe.edu.ec/trabajo-social/">Trabajo Social</a></li>
+                <li><a href="https://www.espe.edu.ec/seguro-estudiantil/">Seguro Estudiantil</a></li>
+                <li><a href="https://www.espe.edu.ec/estratificacion-socieconomica/">Estratificación Socioeconómica (Quintiles)</a></li>
+              </ul>
+            </section>
+            <section>
+              <h2>Recursos académicos</h2>
+              <ul>
+                <li><a href="https://www.espe.edu.ec/calendarios-academicos/">Calendario Académico</a></li>
+                <li><a href="https://www.espe.edu.ec/normativa-para-estudiantes/">Normativas para Estudiantes</a></li>
+                <li><a href="https://www.espe.edu.ec/tramites-estudiantiles/">Trámites Estudiantiles</a></li>
+              </ul>
+            </section>
+            <section>
+              <h2>Vida y comunidad</h2>
+              <ul>
+                <li><a href="https://www.espe.edu.ec/clubes/">Clubes</a></li>
+                <li><a href="https://www.espe.edu.ec/servicios-universitarios">Servicios Universitarios</a></li>
+                <li><a href="https://www.espe.edu.ec/talento-humano/">Talento Humano</a></li>
+              </ul>
+            </section>
+            <section>
+              <h2>Prácticas preprofesionales</h2>
+              <ul>
+                <li><a href="https://www.espe.edu.ec/practicas-preprofesionales/">Prácticas preprofesionales</a></li>
+                <li><a href="https://www.espe.edu.ec/pasantias/">Pasantías</a></li>
+                <li><a href="https://www.espe.edu.ec/convenios-de-practicas/">Convenios de prácticas</a></li>
+                <li><a href="https://www.espe.edu.ec/bolsa-de-empleo/">Bolsa de empleo</a></li>
+              </ul>
+            </section>
+          </div>
+        </details>
+        <details name="categorias-espe">
+          <summary>Transparencia y Normativa</summary>
+          <div class="panel-navegacion">
+            <section>
+              <h2>Transparencia institucional</h2>
+              <ul>
+                <li><a href="https://transparencia.dpe.gob.ec/entidades/1328">Año 2026</a></li>
+                <li><a href="https://www.espe.edu.ec/transparencia-lotaip-ano-2025/">Año 2025</a></li>
+                <li><a href="https://www.espe.edu.ec/transparencia-institucional-anos-anteriores/">Años anteriores</a></li>
+                <li><a href="https://guia.espe.edu.ec/guia">Directorio Institucional</a></li>
+              </ul>
+            </section>
+            <section>
+              <h2>Rendición de cuentas</h2>
+              <ul>
+                <li><a href="https://www.espe.edu.ec/rendicion-de-cuentas-2025/">Año 2025</a></li>
+                <li><a href="https://www.espe.edu.ec/rendicion-de-cuentas-anos-anteriores/">Años anteriores</a></li>
+              </ul>
+            </section>
+            <section>
+              <h2>Secretaría General</h2>
+              <ul>
+                <li><a href="https://documental.espe.edu.ec/">Documental</a></li>
+                <li><a href="https://www.espe.edu.ec/preguntas-frecuentes/">Preguntas Frecuentes</a></li>
+              </ul>
+            </section>
+            <section>
+              <h2>Contratación pública</h2>
+              <ul>
+                <li><a href="https://mimaletin.espe.edu.ec/s/o3WkoFLj3MFXpzT?dir=/MONTOS%20CONTRATACION">Montos de contratación</a></li>
+                <li><a href="https://mimaletin.espe.edu.ec/s/o3WkoFLj3MFXpzT?dir=/PLAN%20ANUAL%20DE%20CONTRATACI%C3%93N">Plan anual de contratación</a></li>
+                <li><a href="https://mimaletin.espe.edu.ec/s/o3WkoFLj3MFXpzT?dir=/PROCESOS%20CONTRATACION">Procesos de contratación</a></li>
+                <li><a href="https://mimaletin.espe.edu.ec/s/o3WkoFLj3MFXpzT?dir=/RESOLUCIONES%20DE%20TERMINACI%C3%93N%20UNILATERAL">Resoluciones de terminación unilateral</a></li>
+              </ul>
+            </section>
+          </div>
+        </details>
+        <details name="categorias-espe">
+          <summary>Contactos</summary>
+          <div class="panel-navegacion">
+            <section>
+              <h2>Directorio y atención</h2>
+              <ul>
+                <li><a href="https://guia.espe.edu.ec/guia">Guía Telefónica</a></li>
+                <li><a href="https://www.espe.edu.ec/plataforma-soporte/">Soporte Técnico</a></li>
+                <li><a href="https://www.espe.edu.ec/centro-de-ayuda/">Centro de ayuda</a></li>
+                <li><a href="https://miespe.espe.edu.ec/">Acceso Mi ESPE</a></li>
+                <li><a href="https://www.espe.edu.ec/preguntas-frecuentes/">Portal de preguntas frecuentes</a></li>
+              </ul>
+            </section>
+          </div>
+        </details>
+      </div>
       <!-- FIN MARTIN MENUS_DESPLEGABLES -->
     </nav>
     <!-- FIN MARTIN NAVEGACION_PRINCIPAL -->
-
-    <!-- INICIO MARTIN NAVEGACION_MOVIL -->
-    <nav id="navegacion-movil" aria-label="Navegación móvil"></nav>
-    <!-- FIN MARTIN NAVEGACION_MOVIL -->
   </header>
   <!-- FIN MARTIN ENCABEZADO -->
 

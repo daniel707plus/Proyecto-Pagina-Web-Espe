@@ -87,7 +87,8 @@ Martín prepara los estilos generales iniciales. Los cambios posteriores en `gen
 ### Martín
 
 - [x] Definir los estilos generales iniciales con las técnicas acordadas.
-- [ ] Construir el encabezado, los accesos rápidos, la barra de navegación y los menús con las técnicas HTML y CSS permitidas.
+- [x] Construir el encabezado, los accesos rápidos, la barra principal, los siete desplegables y la navegación móvil con las técnicas HTML y CSS permitidas. Verificado en Edge a 1920 × 1080, 1366 × 768, 768 × 1024 y 390 × 844. Se contrastaron los 136 enlaces con el inventario local de la portada.
+  - Los desplegables nativos se activan por clic, teclado o tacto. El menú móvil se abre dentro de la página mediante un anclaje CSS y se cierra con «Cerrar menú». La apertura por puntero del original y su panel lateral se sustituyen por esos controles.
 - [ ] Representar el carrusel principal con una secuencia de sedes acorde al alcance académico.
 - [ ] Construir el formulario de carreras y la sección de Investigación e Innovación.
 
