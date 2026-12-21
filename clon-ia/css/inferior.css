@@ -1716,32 +1716,14 @@
 }
 
 #accesos-flotantes {
-  position: sticky;
-  inset-block-end: 0;
-  z-index: 1000;
-  min-block-size: 144px;
-  padding-block-end: 104px;
   pointer-events: none;
 }
 
-body:has(#accesos-flotantes) {
-  background-image: linear-gradient(#004a2f, #004a2f);
-  background-position: center bottom;
-  background-repeat: no-repeat;
-  background-size: 100% 144px;
-}
-
 #eventos .filtros-eventos,
-#pie-de-pagina,
 #contenido > :is(#oferta-academica, #galerias, #alumni, #noticias, #eventos, #acreditaciones, #contadores):focus-within,
 body:has(#flotante-monocromo:checked) #eventos {
   position: relative;
   z-index: 1001;
-}
-
-#accesos-flotantes:has(:focus-visible) {
-  position: relative;
-  inset-block-end: auto;
 }
 
 body:has(:focus-visible):not(:has(.boton-accesibilidad:focus-visible)) #panel-accesibilidad:popover-open:not(:focus-within),
@@ -1757,8 +1739,8 @@ body:has(:focus-visible):not(:has(.boton-chat:focus-visible)) #panel-orientacion
 }
 
 #accesos-flotantes .boton-flotante {
-  position: absolute;
-  z-index: 1000;
+  position: fixed;
+  z-index: 1002;
   display: grid;
   place-items: center;
   padding: 0;
@@ -1782,18 +1764,18 @@ body:has(:focus-visible):not(:has(.boton-chat:focus-visible)) #panel-orientacion
   inset: auto 26px 26px auto;
   inline-size: 64px;
   block-size: 64px;
-  background: linear-gradient(145deg, #00723d, #229b58);
-  box-shadow: 0 0 0 12px #00723d24, 0 6px 20px #0002;
+  background: #00723d;
+  box-shadow: 0 5px 14px #0003;
   font-size: 24px;
 }
 
-#accesos-flotantes .boton-flotante:hover {
+#accesos-flotantes .boton-accesibilidad:hover {
   background: #006739;
 }
 
 #accesos-flotantes .enlace-atencion-flotante {
-  position: absolute;
-  z-index: 1000;
+  position: fixed;
+  z-index: 1002;
   inset: auto auto 12px 50%;
   display: flex;
   align-items: center;
@@ -1803,25 +1785,79 @@ body:has(:focus-visible):not(:has(.boton-chat:focus-visible)) #panel-orientacion
   min-block-size: 54px;
   padding: 10px 16px;
   border-radius: 12px;
-  background: #0d5c2e;
+  background: #00723d;
   color: #fff;
   box-shadow: 0 4px 12px #0003;
   font-size: 14px;
-  font-weight: 600;
+  font-weight: 400;
   line-height: 1.4;
   text-align: center;
   text-decoration: none;
   transform: translateX(-50%);
   pointer-events: auto;
+  transition: background-color 220ms ease, color 220ms ease;
 }
 
-#accesos-flotantes .enlace-atencion-flotante .icono-flotante {
-  font-size: 20px;
+#accesos-flotantes .icono-conversacion {
+  position: relative;
+  flex: 0 0 24px;
+  height: 18px;
+  background: inherit;
+}
+
+#accesos-flotantes .icono-conversacion::before,
+#accesos-flotantes .icono-conversacion::after {
+  position: absolute;
+  width: 13px;
+  height: 8px;
+  border: 1.5px solid currentColor;
+  border-radius: 5px 5px 5px 0;
+  background: inherit;
+  content: "";
+}
+
+#accesos-flotantes .icono-conversacion::before {
+  top: 1px;
+  right: 0;
+}
+
+#accesos-flotantes .icono-conversacion::after {
+  bottom: 1px;
+  left: 0;
 }
 
 #accesos-flotantes .enlace-atencion-flotante:hover {
-  background: #006739;
-  color: #fff;
+  background: #ffdb54;
+  color: #19382a;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  #accesos-flotantes .enlace-atencion-flotante:hover::after,
+  #accesos-flotantes .boton-chat:hover::after {
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    content: "";
+    pointer-events: none;
+  }
+
+  #accesos-flotantes .enlace-atencion-flotante:hover::after {
+    animation: onda-verde 1100ms ease-out infinite;
+  }
+
+  #accesos-flotantes .boton-chat:hover::after {
+    animation: onda-amarilla 1100ms ease-out infinite;
+  }
+}
+
+@keyframes onda-verde {
+  from { box-shadow: 0 0 0 1px #00723d99, 0 0 0 4px #00723d66; }
+  to { box-shadow: 0 0 0 12px #00723d00, 0 0 0 19px #00723d00; }
+}
+
+@keyframes onda-amarilla {
+  from { box-shadow: 0 0 0 1px #ffdb54dd, 0 0 0 5px #ffdb5499; }
+  to { box-shadow: 0 0 0 12px #ffdb5400, 0 0 0 19px #ffdb5400; }
 }
 
 #accesos-flotantes :is(button, a, summary, input):focus-visible {
@@ -1836,9 +1872,11 @@ body:has(:focus-visible):not(:has(.boton-chat:focus-visible)) #panel-orientacion
 }
 
 #accesos-flotantes .formulario-consentimiento {
+  position: fixed;
+  z-index: 1003;
+  inset: auto 16px 100px;
   display: flex;
   justify-content: flex-end;
-  padding-inline: 16px;
 }
 
 #accesos-flotantes .aviso-consentimiento {
@@ -1980,14 +2018,19 @@ body:has(:focus-visible):not(:has(.boton-chat:focus-visible)) #panel-orientacion
 
 #accesos-flotantes .gestionar-consentimiento {
   display: none;
-  padding: 7px 14px;
+  position: fixed;
+  inset: auto auto 90px 32px;
+  place-items: center;
+  inline-size: 38px;
+  block-size: 38px;
+  padding: 0;
   border: 1px solid #e3e8e4;
-  border-radius: 8px;
+  border-radius: 50%;
   background: #fff;
-  color: #26382d;
+  color: #00723d;
   box-shadow: 0 4px 14px #0002;
   font: inherit;
-  font-size: 13px;
+  font-size: 18px;
   cursor: pointer;
   pointer-events: auto;
 }
@@ -1997,7 +2040,7 @@ body:has(:focus-visible):not(:has(.boton-chat:focus-visible)) #panel-orientacion
 }
 
 #accesos-flotantes .formulario-consentimiento:has(input[name="decision-consentimiento"]:checked) .gestionar-consentimiento {
-  display: block;
+  display: grid;
 }
 
 #accesos-flotantes .panel-flotante {
@@ -2188,37 +2231,42 @@ body:has(#flotante-reducir-movimiento:checked) #acreditaciones .banda-acreditaci
   clip-path: none;
 }
 
-@keyframes mostrar-atencion-flotante {
-  from {
-    visibility: hidden;
-    opacity: 0;
-  }
-  to {
-    visibility: visible;
-    opacity: 1;
+body:has(#flotante-reducir-movimiento:checked) #accesos-flotantes :is(.enlace-atencion-flotante, .boton-flotante) {
+  transition: none;
+}
+
+body:has(#flotante-reducir-movimiento:checked) #accesos-flotantes :is(.enlace-atencion-flotante, .boton-chat):hover::after {
+  animation: none;
+}
+
+@media (width >= 1140px) {
+  #pie-de-pagina .franja-pie {
+    padding-inline: 96px 104px;
   }
 }
 
-@supports (animation-timeline: scroll()) and (animation-range: 0px 400px) {
-  #accesos-flotantes .enlace-atencion-flotante {
-    animation: mostrar-atencion-flotante auto steps(1, end) both;
-    animation-timeline: scroll(root block);
-    animation-range: 0px 400px;
+@media (width < 1140px) {
+  #pie-de-pagina .franja-pie {
+    flex-direction: column;
+    justify-content: center;
+    gap: 8px;
+    padding-block: 10px 72px;
+  }
+
+  #pie-de-pagina .avisos-pie {
+    text-align: center;
   }
 }
 
 @media (width <= 767px) {
-  #accesos-flotantes {
-    min-block-size: 130px;
-    padding-block-end: 88px;
-  }
-
-  body:has(#accesos-flotantes) {
-    background-size: 100% 130px;
-  }
-
   #accesos-flotantes .formulario-consentimiento {
-    padding-inline: 10px;
+    inset: auto 10px 84px;
+  }
+
+  #accesos-flotantes .gestionar-consentimiento {
+    inset: auto auto 76px 12px;
+    inline-size: 34px;
+    block-size: 34px;
   }
 
   #accesos-flotantes .boton-accesibilidad {
@@ -2229,7 +2277,6 @@ body:has(#flotante-reducir-movimiento:checked) #acreditaciones .banda-acreditaci
     inset: auto 12px 12px auto;
     inline-size: 58px;
     block-size: 58px;
-    box-shadow: 0 0 0 6px #00723d24, 0 4px 12px #0002;
   }
 
   #accesos-flotantes .enlace-atencion-flotante {
@@ -2238,8 +2285,9 @@ body:has(#flotante-reducir-movimiento:checked) #acreditaciones .banda-acreditaci
     font-size: 13px;
   }
 
-  #accesos-flotantes .enlace-atencion-flotante .icono-flotante {
-    font-size: 16px;
+  #pie-de-pagina .redes-pie a {
+    inline-size: 34px;
+    block-size: 42px;
   }
 
   #accesos-flotantes .panel-flotante {
@@ -2260,11 +2308,13 @@ body:has(#flotante-reducir-movimiento:checked) #acreditaciones .banda-acreditaci
 }
 
 @media (prefers-reduced-motion: reduce) {
-  #accesos-flotantes .boton-flotante {
+  #accesos-flotantes .boton-flotante,
+  #accesos-flotantes .enlace-atencion-flotante {
     transition: none;
   }
 
-  #accesos-flotantes .enlace-atencion-flotante {
+  #accesos-flotantes .enlace-atencion-flotante:hover::after,
+  #accesos-flotantes .boton-chat:hover::after {
     animation: none;
   }
 }

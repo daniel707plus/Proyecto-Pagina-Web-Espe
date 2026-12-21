@@ -64,10 +64,31 @@
 .lista-accesos .enlace-postulacion {
   padding: 5px 10px;
   border: 1px solid #ffffff;
-  border-radius: 4px;
+  border-radius: 8px;
   background-color: #ffffff;
   color: #006739;
-  font-weight: bold;
+  font-weight: 500;
+}
+
+.lista-accesos .acceso-ods {
+  padding: 0 5px;
+  border-right: 2px solid #ffffff;
+  border-left: 2px solid #ffffff;
+}
+
+.lista-accesos .acceso-ods a {
+  padding: 2px;
+}
+
+.rueda-objetivos {
+  display: block;
+  width: 14px;
+  height: 14px;
+  border: 4px solid #e5243b;
+  border-right-color: #fcc30b;
+  border-bottom-color: #56c02b;
+  border-left-color: #26bde2;
+  border-radius: 50%;
 }
 
 .lista-accesos .enlace-idioma {
@@ -240,6 +261,8 @@
   #identidad-institucional {
     min-height: 68px;
     padding: 6px 0;
+    width: 94%;
+    max-width: none;
   }
 
   .enlace-identidad {
@@ -266,8 +289,10 @@
   }
 
   #menus-desplegables summary {
+    display: block;
     padding: 8px 6px;
     font-size: 0.875rem;
+    font-weight: 500;
   }
 
   .panel-navegacion {

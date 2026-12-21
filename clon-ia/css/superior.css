@@ -19,8 +19,8 @@
   position: absolute;
   z-index: -1;
   inset: 0;
-  background-color: rgb(246 250 247 / 88%);
-  backdrop-filter: blur(10px);
+  background-color: rgb(250 252 250 / 80%);
+  backdrop-filter: blur(12px);
   content: "";
   pointer-events: none;
 }
@@ -71,7 +71,7 @@
   gap: 0.3rem clamp(0.35rem, 1.4vw, 1.7rem);
   flex-wrap: wrap;
   font-size: 0.75rem;
-  font-weight: 600;
+  font-weight: 400;
   line-height: 1.15;
 }
 
@@ -90,8 +90,8 @@
   justify-content: center;
   min-block-size: 31px;
   padding-inline: 0.85rem;
-  border-radius: 999px;
-  background-color: #f1faf4;
+  border-radius: 9px;
+  background-color: #fff;
   color: var(--verde-enlace-activo);
   text-transform: none;
   white-space: nowrap;
@@ -105,7 +105,14 @@
 .encabezado-institucional .enlaces-idiomas {
   gap: clamp(0.1rem, 0.45vw, 0.5rem);
   padding-inline-start: clamp(0.3rem, 0.85vw, 1rem);
-  border-inline-start: 1px solid #ffffff66;
+}
+
+.encabezado-institucional .enlaces-sociales {
+  border-inline-start: 2px solid #fff;
+}
+
+.encabezado-institucional .enlaces-sociales .icono-encabezado {
+  font-size: 1.25rem;
 }
 
 .enlaces-sociales a,
@@ -129,8 +136,14 @@
   object-fit: cover;
 }
 
+.enlace-objetivos {
+  padding-inline: 7px;
+  border-inline: 2px solid #fff;
+  border-radius: 0;
+}
+
 .rueda-objetivos {
-  inline-size: 23px;
+  inline-size: 27px;
   aspect-ratio: 1;
   border-radius: 50%;
   background: conic-gradient(#e5243b 0deg 48deg, #dda63a 48deg 96deg,
@@ -240,12 +253,11 @@
   place-items: center;
   inline-size: 36px;
   block-size: 36px;
-  border: 1px solid #bfd2c6;
-  border-radius: 50%;
+  color: #070707;
 }
 
 .enlace-busqueda:hover {
-  background-color: #e6f1ea;
+  color: var(--verde-enlace-activo);
 }
 
 .panel-desplegable {
@@ -336,6 +348,23 @@
 }
 
 @media (width > 1024px) {
+  .enlaces-rapidos {
+    font-size: 0.8125rem;
+  }
+
+  .identidad-institucional {
+    padding-inline-start: 16px;
+  }
+
+  .enlaces-principales {
+    gap: clamp(0.45rem, 1.05vw, 1.3rem);
+    font-size: clamp(0.875rem, 1.08vw, 1rem);
+    font-weight: 500;
+  }
+
+  .grupo-desplegable > summary::after {
+    display: none;
+  }
   .panel-desplegable {
     --ancho-categorias: clamp(180px, 20vw, 237px);
     position: absolute;
@@ -400,8 +429,8 @@
     padding-inline-end: 5.5vw;
   }
 
-  .identidad-institucional {
-    padding-inline-start: 1.1vw;
+  .enlaces-rapidos {
+    font-size: 0.875rem;
   }
 
   .navegacion-principal {
@@ -666,6 +695,7 @@
   --margen-sedes: clamp(17px, 4vw, 64px);
   position: relative;
   isolation: isolate;
+  overflow: clip;
   block-size: clamp(590px, 54vh, 716px);
   margin-block-start: -100px;
   background-color: #193b2b;
@@ -707,7 +737,7 @@
 
 .ficha-sede {
   position: absolute;
-  z-index: 1;
+  z-index: 3;
   inset-inline-start: var(--margen-sedes);
   inset-block-end: 34px;
   inline-size: min(calc(100% - 2 * var(--margen-sedes)), clamp(335px, 25vw, 455px));
@@ -784,7 +814,7 @@
 
 .controles-sedes {
   position: absolute;
-  z-index: 2;
+  z-index: 4;
   inset-block-end: 13px;
   inset-inline: 0;
   display: flex;
@@ -880,6 +910,7 @@
 
 .avance-sedes {
   position: absolute;
+  z-index: 4;
   inset: auto 0 0;
   block-size: 3px;
   background-color: #38aa68;
@@ -909,9 +940,30 @@ body:has(#flotante-reducir-movimiento:checked) .carrusel-sedes video {
 }
 
 @keyframes alternar-fondos-sedes {
-  0%, 29% { opacity: 1; }
-  33.333%, 96% { opacity: 0; }
-  100% { opacity: 1; }
+  0% {
+    transform: translateY(-100%);
+    opacity: 1;
+    z-index: 2;
+    animation-timing-function: ease-in-out;
+  }
+
+  4.444%, 33.32% {
+    transform: translateY(0);
+    opacity: 1;
+    z-index: 2;
+  }
+
+  33.333%, 37.79% {
+    transform: translateY(0);
+    opacity: 1;
+    z-index: 1;
+  }
+
+  37.8%, 100% {
+    transform: translateY(0);
+    opacity: 0;
+    z-index: 1;
+  }
 }
 
 @keyframes mostrar-ficha-sede {
@@ -938,7 +990,7 @@ body:has(#flotante-reducir-movimiento:checked) .carrusel-sedes video {
 
 @media (prefers-reduced-motion: no-preference) {
   .carrusel-sedes:has(#sedes-automaticas:checked) .fondo-sede {
-    animation: alternar-fondos-sedes var(--ciclo-sedes) linear infinite var(--fase-sede);
+    animation: alternar-fondos-sedes var(--ciclo-sedes) linear infinite calc(var(--fase-sede) - 800ms);
   }
 
   .carrusel-sedes:has(#sedes-automaticas:checked) .ficha-sede {
