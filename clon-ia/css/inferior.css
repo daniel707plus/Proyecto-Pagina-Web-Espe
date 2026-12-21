@@ -1,0 +1,263 @@
+@font-face {
+  font-family: "Iconos oferta";
+  src: url("../../assets/fuentes/terceros-local/font-awesome-solidos.woff2") format("woff2");
+  font-display: block;
+}
+
+#oferta-academica {
+  background: #fbfbfb;
+  padding-block: 22px 51px;
+  text-align: center;
+}
+
+#oferta-academica h2 {
+  margin: 0;
+  color: #111;
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+#oferta-academica h2 span {
+  color: var(--verde-institucional);
+}
+
+#oferta-academica h2::after {
+  display: block;
+  inline-size: 45%;
+  block-size: 5px;
+  margin: 14px auto 22px;
+  background: var(--verde-institucional);
+  content: "";
+}
+
+#oferta-academica .lista-oferta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 8px 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+#oferta-academica .lista-oferta li {
+  padding-inline: 17px;
+  border-inline-end: 1px solid #dedede;
+}
+
+#oferta-academica .lista-oferta li:last-child {
+  border-inline-end: 0;
+}
+
+#oferta-academica .lista-oferta a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-block-size: 30px;
+  color: #111;
+  text-decoration: none;
+  transition: color 180ms ease;
+}
+
+#oferta-academica .lista-oferta a:hover,
+#oferta-academica .lista-oferta a:focus-visible {
+  color: var(--verde-institucional);
+}
+
+#oferta-academica .icono-oferta {
+  color: var(--verde-institucional);
+  font-family: "Iconos oferta";
+  font-size: 20px;
+}
+
+#galerias {
+  display: grid;
+  gap: 20px;
+  padding-block: 0 15px;
+  background: #fbfbfb;
+  overflow: hidden;
+}
+
+#galerias .banda-galeria {
+  container-type: inline-size;
+  position: relative;
+  min-inline-size: 0;
+  overflow: hidden;
+  clip-path: polygon(4% 0, 96% 0, 100% 46%, 100% 100%, 0 100%, 0 46%);
+}
+
+#galerias .banda-galeria-inversa {
+  clip-path: polygon(0 0, 100% 0, 100% 54%, 96% 100%, 4% 100%, 0 54%);
+}
+
+#galerias .banda-galeria::after {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to right, rgb(0 0 0 / 65%), transparent 12%, transparent 88%, rgb(0 0 0 / 65%));
+  pointer-events: none;
+  content: "";
+}
+
+#galerias .pista-galeria {
+  display: flex;
+  inline-size: max-content;
+  gap: 14px;
+  animation: recorrido-galeria 42s ease-in-out infinite alternate;
+}
+
+#galerias .banda-galeria-inversa .pista-galeria {
+  animation-direction: alternate-reverse;
+}
+
+#galerias .pista-galeria > img,
+#galerias .video-galeria {
+  flex: none;
+  inline-size: clamp(300px, 32vw, 560px);
+  block-size: 300px;
+  object-fit: cover;
+  clip-path: polygon(4% 0, 100% 0, 96% 100%, 0 100%);
+}
+
+#galerias .banda-galeria-inversa .pista-galeria > img {
+  clip-path: polygon(0 0, 96% 0, 100% 100%, 4% 100%);
+}
+
+#galerias .pista-galeria > img:nth-child(2n) {
+  inline-size: clamp(260px, 23vw, 390px);
+}
+
+#galerias .video-galeria {
+  position: relative;
+  display: grid;
+  place-items: center;
+  color: #fff;
+}
+
+#galerias .video-galeria img {
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: cover;
+}
+
+#galerias .video-galeria span {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  inline-size: 66px;
+  block-size: 48px;
+  border-radius: 12px;
+  background: #b71919;
+  font-size: 24px;
+  transition: background 180ms ease;
+}
+
+#galerias .video-galeria:hover span,
+#galerias .video-galeria:focus-visible span {
+  background: #00723d;
+}
+
+#galerias .video-galeria:focus-visible {
+  clip-path: none;
+  outline-offset: -4px;
+}
+
+#galerias .banda-galeria:hover .pista-galeria {
+  animation-play-state: paused;
+}
+
+#galerias .banda-galeria:focus-within {
+  overflow-x: auto;
+  clip-path: none;
+}
+
+#galerias .banda-galeria:focus-within .pista-galeria {
+  animation: none;
+}
+
+#galerias .banda-galeria:focus-within::after {
+  display: none;
+}
+
+@keyframes recorrido-galeria {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(min(0px, calc(100cqw - 100%)));
+  }
+}
+
+@media (width <= 1024px) {
+  #oferta-academica {
+    padding-block: 62px 39px;
+    font-size: 15px;
+  }
+
+  #oferta-academica .lista-oferta {
+    max-inline-size: 620px;
+    margin-inline: auto;
+  }
+
+  #oferta-academica .lista-oferta li {
+    padding-inline: 14px;
+  }
+}
+
+@media (width <= 480px) {
+  #oferta-academica {
+    padding-block: 76px 36px;
+    font-size: 14px;
+  }
+
+  #oferta-academica h2 span {
+    display: block;
+  }
+
+  #oferta-academica h2::after {
+    inline-size: 40%;
+    margin-block: 30px 20px;
+  }
+
+  #oferta-academica .contenedor {
+    inline-size: calc(100% - 20px);
+  }
+
+  #oferta-academica .lista-oferta {
+    gap: 2px 0;
+  }
+
+  #oferta-academica .lista-oferta li {
+    display: flex;
+    justify-content: center;
+    padding-inline: 9px;
+  }
+
+  #oferta-academica .lista-oferta li:first-child,
+  #oferta-academica .lista-oferta li:last-child {
+    flex-basis: 100%;
+    border-inline-end: 0;
+  }
+
+  #oferta-academica .lista-oferta a {
+    min-block-size: 26px;
+    gap: 8px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #galerias .banda-galeria {
+    overflow-x: auto;
+    clip-path: none;
+  }
+
+  #galerias .pista-galeria {
+    animation: none;
+  }
+
+  #galerias .banda-galeria::after {
+    display: none;
+  }
+}

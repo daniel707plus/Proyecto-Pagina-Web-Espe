@@ -70,7 +70,7 @@ Martín prepara los estilos generales iniciales. Los cambios posteriores en `gen
 
 ### Daniel
 
-- [ ] Implementar Oferta Académica y las galerías.
+- [x] Implementar Oferta Académica y las galerías.
 - [ ] Implementar Alumni y Noticias.
 - [ ] Implementar Eventos y sus controles.
 - [ ] Implementar Acreditaciones y Contadores.
