@@ -1682,3 +1682,515 @@
     transform: none;
   }
 }
+
+#accesos-flotantes {
+  min-block-size: 144px;
+  background: #004a2f;
+}
+
+#accesos-flotantes .icono-flotante {
+  font-family: "Iconos oferta";
+  font-weight: 400;
+  line-height: 1;
+}
+
+#accesos-flotantes .boton-flotante {
+  position: fixed;
+  z-index: 1000;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: var(--verde-institucional);
+  color: #fff;
+  cursor: pointer;
+  transition: background-color 180ms ease;
+}
+
+#accesos-flotantes .boton-accesibilidad {
+  inset: auto auto 30px 30px;
+  inline-size: 50px;
+  block-size: 50px;
+  font-size: 29px;
+}
+
+#accesos-flotantes .boton-chat {
+  inset: auto 26px 26px auto;
+  inline-size: 64px;
+  block-size: 64px;
+  background: linear-gradient(145deg, #00723d, #229b58);
+  box-shadow: 0 0 0 12px #00723d24, 0 6px 20px #0002;
+  font-size: 24px;
+}
+
+#accesos-flotantes .boton-flotante:hover {
+  background: #006739;
+}
+
+#accesos-flotantes .enlace-atencion-flotante {
+  position: fixed;
+  z-index: 1000;
+  inset: auto auto 12px 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  inline-size: min(296px, calc(100% - 160px));
+  min-block-size: 54px;
+  padding: 10px 16px;
+  border-radius: 12px;
+  background: #0d5c2e;
+  color: #fff;
+  box-shadow: 0 4px 12px #0003;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.4;
+  text-align: center;
+  text-decoration: none;
+  transform: translateX(-50%);
+}
+
+#accesos-flotantes .enlace-atencion-flotante .icono-flotante {
+  font-size: 20px;
+}
+
+#accesos-flotantes .enlace-atencion-flotante:hover {
+  background: #006739;
+  color: #fff;
+}
+
+#accesos-flotantes :is(button, a, summary, input):focus-visible {
+  outline: 3px solid #158b54;
+  outline-offset: 3px;
+}
+
+#accesos-flotantes .boton-flotante:focus-visible,
+#accesos-flotantes .enlace-atencion-flotante:focus-visible {
+  outline-color: #fff;
+  box-shadow: 0 0 0 6px #00723d;
+}
+
+#accesos-flotantes .aviso-consentimiento {
+  position: fixed;
+  z-index: 1100;
+  inset: auto 16px 104px auto;
+  inline-size: min(804px, calc(100% - 32px));
+  max-block-size: calc(100dvh - 120px);
+  overflow-y: auto;
+  padding: 18px 20px;
+  border: 1px solid #e7ebe8;
+  border-radius: 12px;
+  background: #fff;
+  color: #222;
+  box-shadow: 0 10px 28px #0003;
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+#accesos-flotantes .cabecera-flotante {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+#accesos-flotantes .cabecera-flotante h2 {
+  margin: 0;
+  font-size: 18px;
+  line-height: 1.25;
+}
+
+#accesos-flotantes .cerrar-consentimiento,
+#accesos-flotantes .cabecera-flotante button {
+  position: relative;
+  display: grid;
+  flex: none;
+  place-items: center;
+  inline-size: 34px;
+  block-size: 34px;
+  padding: 0;
+  border: 0;
+  border-radius: 6px;
+  background: #f1f4f2;
+  color: #33443b;
+  font: inherit;
+  font-size: 24px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+#accesos-flotantes .aviso-consentimiento > p {
+  margin: 12px 0 16px;
+}
+
+#accesos-flotantes .acciones-consentimiento {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  align-items: start;
+}
+
+#accesos-flotantes .opcion-consentimiento,
+#accesos-flotantes .preferencias-consentimiento > summary {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-block-size: 44px;
+  padding: 8px 12px;
+  border: 1px solid #e2e7e4;
+  border-radius: 8px;
+  background: #f7f8f7;
+  color: #222;
+  text-align: center;
+  font-size: 14px;
+  line-height: 1.3;
+  cursor: pointer;
+}
+
+#accesos-flotantes .aceptar-consentimiento {
+  border-color: #00723d;
+  background: #00723d;
+  color: #fff;
+  font-weight: 600;
+}
+
+#accesos-flotantes .opcion-consentimiento input[type="radio"],
+#accesos-flotantes .cerrar-consentimiento input[type="radio"] {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  opacity: 0;
+}
+
+#accesos-flotantes .opcion-consentimiento:focus-within,
+#accesos-flotantes .cerrar-consentimiento:focus-within {
+  outline: 3px solid #158b54;
+  outline-offset: 2px;
+}
+
+#accesos-flotantes .preferencias-consentimiento[open] {
+  grid-column: 1 / -1;
+}
+
+#accesos-flotantes .preferencias-consentimiento summary::-webkit-details-marker {
+  display: none;
+}
+
+#accesos-flotantes .detalle-preferencias {
+  display: grid;
+  gap: 8px;
+  margin-block-start: 10px;
+  padding: 12px;
+  border: 1px solid #e2e7e4;
+  border-radius: 8px;
+}
+
+#accesos-flotantes .detalle-preferencias > label:not(.opcion-consentimiento) {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+#accesos-flotantes .detalle-preferencias small {
+  margin-inline-start: auto;
+  color: #52655a;
+}
+
+#accesos-flotantes input[type="checkbox"] {
+  accent-color: var(--verde-institucional);
+}
+
+#accesos-flotantes .enlaces-consentimiento {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px 12px;
+  margin-block-start: 12px;
+  font-size: 12px;
+}
+
+#accesos-flotantes .gestionar-consentimiento {
+  position: fixed;
+  z-index: 1000;
+  inset: auto 16px 104px auto;
+  display: none;
+  padding: 7px 14px;
+  border: 1px solid #e3e8e4;
+  border-radius: 8px;
+  background: #fff;
+  color: #26382d;
+  box-shadow: 0 4px 14px #0002;
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+#accesos-flotantes .formulario-consentimiento:has(input[name="decision-consentimiento"]:checked) .aviso-consentimiento {
+  display: none;
+}
+
+#accesos-flotantes .formulario-consentimiento:has(input[name="decision-consentimiento"]:checked) .gestionar-consentimiento {
+  display: block;
+}
+
+#accesos-flotantes .panel-flotante {
+  position: fixed;
+  inset: auto auto 104px 30px;
+  display: none;
+  inline-size: min(370px, calc(100% - 32px));
+  max-block-size: min(576px, calc(100dvh - 120px));
+  margin: 0;
+  padding: 0;
+  overflow-y: auto;
+  border: 1px solid #dfe6e1;
+  border-radius: 12px;
+  background: #fff;
+  color: #222;
+  box-shadow: 0 12px 36px #0003;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+#accesos-flotantes .panel-flotante:popover-open {
+  display: block;
+}
+
+#accesos-flotantes .panel-flotante .cabecera-flotante {
+  padding: 14px 18px;
+  border-block-end: 1px solid #e1e7e3;
+  background: #f2f7f4;
+}
+
+#accesos-flotantes .cuerpo-panel-flotante {
+  padding: 16px 18px;
+}
+
+#accesos-flotantes .cuerpo-panel-flotante > p {
+  margin: 0 0 14px;
+}
+
+#accesos-flotantes .opciones-accesibilidad fieldset {
+  display: grid;
+  gap: 6px;
+  margin: 0 0 14px;
+  padding: 10px;
+  border: 1px solid #dfe6e1;
+  border-radius: 8px;
+}
+
+#accesos-flotantes .opciones-accesibilidad legend {
+  padding-inline: 4px;
+  color: #006739;
+  font-weight: 700;
+}
+
+#accesos-flotantes .opciones-accesibilidad label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-block-size: 36px;
+  padding: 4px 8px;
+  border-radius: 6px;
+  background: #f4f7f5;
+  cursor: pointer;
+}
+
+#accesos-flotantes .restablecer-accesibilidad,
+#accesos-flotantes .enlace-orientacion {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  inline-size: 100%;
+  min-block-size: 44px;
+  padding: 8px 14px;
+  border: 0;
+  border-radius: 8px;
+  background: #00723d;
+  color: #fff;
+  font: inherit;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+#accesos-flotantes .cuerpo-panel-flotante .nota-panel-flotante {
+  margin: 12px 0 0;
+  color: #4d5b52;
+  font-size: 12px;
+}
+
+#accesos-flotantes .panel-orientacion {
+  inset-inline: auto 26px;
+}
+
+#accesos-flotantes .panel-orientacion .cabecera-orientacion {
+  border: 0;
+  background: #006b3c;
+  color: #fff;
+}
+
+#accesos-flotantes .cabecera-orientacion p {
+  margin: 3px 0 0;
+  font-size: 12px;
+}
+
+#accesos-flotantes .cabecera-orientacion button {
+  background: #ffffff20;
+  color: #fff;
+}
+
+#accesos-flotantes .mensaje-orientacion {
+  padding: 12px;
+  border-radius: 0 10px 10px 10px;
+  background: #edf5ef;
+  color: #25392c;
+}
+
+#accesos-flotantes .preguntas-orientacion {
+  display: grid;
+  gap: 8px;
+  margin-block-end: 16px;
+}
+
+#accesos-flotantes .preguntas-orientacion details {
+  border: 1px solid #d6e7dc;
+  border-radius: 8px;
+}
+
+#accesos-flotantes .preguntas-orientacion summary {
+  padding: 10px;
+  color: #006739;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+#accesos-flotantes .preguntas-orientacion details p {
+  margin: 0;
+  padding: 0 10px 12px;
+}
+
+body:has(#flotante-resaltar-titulos:checked) > :is(header, main, footer) :is(h1, h2, h3, h4) {
+  outline: 2px dashed #eab308;
+  outline-offset: 3px;
+}
+
+body:has(#flotante-resaltar-enlaces:checked) > :is(header, main, footer) a {
+  outline: 2px solid #eab308;
+  outline-offset: 2px;
+  text-decoration: underline;
+}
+
+body:has(#flotante-espaciado:checked) > :is(header, main, footer) :is(p, li, dt, a) {
+  letter-spacing: 0.04em;
+  word-spacing: 0.08em;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+}
+
+body:has(#flotante-monocromo:checked) > :is(header, main, footer) {
+  filter: grayscale(1);
+}
+
+body:has(#flotante-reducir-movimiento:checked) > :is(header, main, footer),
+body:has(#flotante-reducir-movimiento:checked) > :is(header, main, footer) *,
+body:has(#flotante-reducir-movimiento:checked) > :is(header, main, footer) *::before,
+body:has(#flotante-reducir-movimiento:checked) > :is(header, main, footer) *::after {
+  animation: none !important;
+  transition: none !important;
+  scroll-behavior: auto !important;
+}
+
+body:has(#flotante-reducir-movimiento:checked) #contadores .valor-final-contador {
+  position: static;
+  inline-size: auto;
+  block-size: auto;
+  overflow: visible;
+  clip-path: none;
+}
+
+body:has(#flotante-reducir-movimiento:checked) #contadores .valor-animado-contador,
+body:has(#flotante-reducir-movimiento:checked) #acreditaciones .repeticion-acreditaciones {
+  display: none;
+}
+
+body:has(#flotante-reducir-movimiento:checked) #galerias .banda-galeria,
+body:has(#flotante-reducir-movimiento:checked) #acreditaciones .banda-acreditaciones {
+  overflow-x: auto;
+  clip-path: none;
+}
+
+@keyframes mostrar-atencion-flotante {
+  from {
+    visibility: hidden;
+    opacity: 0;
+  }
+  to {
+    visibility: visible;
+    opacity: 1;
+  }
+}
+
+@supports (animation-timeline: scroll()) and (animation-range: 0px 400px) {
+  #accesos-flotantes .enlace-atencion-flotante {
+    animation: mostrar-atencion-flotante auto steps(1, end) both;
+    animation-timeline: scroll(root block);
+    animation-range: 0px 400px;
+  }
+}
+
+@media (width <= 767px) {
+  #accesos-flotantes {
+    min-block-size: 130px;
+  }
+
+  #accesos-flotantes .boton-accesibilidad {
+    inset: auto auto 16px 12px;
+  }
+
+  #accesos-flotantes .boton-chat {
+    inset: auto 12px 12px auto;
+    inline-size: 58px;
+    block-size: 58px;
+    box-shadow: 0 0 0 6px #00723d24, 0 4px 12px #0002;
+  }
+
+  #accesos-flotantes .enlace-atencion-flotante {
+    padding-inline: 8px;
+    gap: 6px;
+    font-size: 13px;
+  }
+
+  #accesos-flotantes .enlace-atencion-flotante .icono-flotante {
+    font-size: 16px;
+  }
+
+  #accesos-flotantes .aviso-consentimiento,
+  #accesos-flotantes .panel-flotante {
+    inset: auto 10px 88px;
+    inline-size: calc(100% - 20px);
+    max-block-size: calc(100dvh - 104px);
+  }
+
+  #accesos-flotantes .aviso-consentimiento {
+    padding: 14px;
+  }
+
+  #accesos-flotantes .acciones-consentimiento {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  #accesos-flotantes .gestionar-consentimiento {
+    inset: auto 12px 88px auto;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #accesos-flotantes .boton-flotante {
+    transition: none;
+  }
+
+  #accesos-flotantes .enlace-atencion-flotante {
+    animation: none;
+  }
+}
