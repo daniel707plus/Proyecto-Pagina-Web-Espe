@@ -40,7 +40,7 @@ Martín prepara los estilos generales iniciales. Los cambios posteriores en `gen
 - [x] Martín. Preparar la arquitectura del repositorio y las exclusiones locales.
 - [x] Martín. Documentar el análisis, las reglas, las tareas y la plantilla de comparación.
 - [x] Martín. Trasladar el inventario a `docs/` y verificar su integridad.
-- [ ] Ambos. Revisar el reparto de trabajo, el alcance y los acuerdos tecnológicos.
+- [ ] Ambos. Confirmar conjuntamente el reparto de trabajo, el alcance y los acuerdos tecnológicos. La revisión definitiva con Daniel sigue pendiente.
 
 ## Fase 3. Original y recursos compartidos
 
@@ -118,10 +118,10 @@ Martín prepara los estilos generales iniciales. Los cambios posteriores en `gen
 
 ## Fase 6. Verificación y comparación
 
-- [x] Revisar los enlaces y botones de ambas portadas. En 6C se contrastaron todos los destinos con el inventario y las sustituciones de 6B, se comprobaron las anclas y los formularios GET y se efectuó un muestreo HTTP sin credenciales. Las incidencias externas y la cobertura están registradas en `.playwright-mcp/fase-6c/VALIDACION-FINAL.md`.
+- [x] Revisar los enlaces y botones de ambas portadas. En 6C se contrastaron los destinos con el inventario y las sustituciones, se comprobaron las anclas y los formularios GET y se efectuó un muestreo HTTP sin credenciales. Se documentó también la corrección posterior del destino de Convocatorias. Las incidencias externas y la cobertura están registradas en `.playwright-mcp/fase-6c/VALIDACION-FINAL.md`.
 
 - [x] Ambos. Eliminar los delimitadores temporales y verificar que los clones finales se entregan solo con HTML y CSS, sin comentarios ni JavaScript. Verificados los 17 pares retirados por portada y las ocho pruebas posteriores en Edge.
 - [x] Ambos. Ejecutar pruebas con Playwright a 1920 × 1080, 1366 × 768, 768 × 1024 y 390 × 844. Auditoría integral en 6A y regresiones dirigidas con Edge en 6B.
 - [x] Ambos. Corregir los problemas detectados y volver a probar los componentes afectados. En 6B se verificaron los reemplazos institucionales, la reducción de movimiento, los ajustes del buscador y del encabezado, las acciones de las sedes y la transición a Galerías. El diagnóstico y las diferencias visuales restantes constan en `.playwright-mcp/fase-6b/CORRECCIONES.md`.
-- [ ] Ambos. Completar la [comparación de las tres versiones](COMPARACION.md) con evidencia verificable.
-- [ ] Ambos. Revisar la documentación y redactar las conclusiones del proyecto.
+- [x] Completar la [comparación de las tres versiones](COMPARACION.md) con evidencia verificable. La fase 6D reunió las mediciones reproducibles, las pruebas anteriores y la propuesta de conclusiones técnicas.
+- [ ] Ambos. Revisar conjuntamente la documentación y validar las conclusiones técnicas de 6D. Esta revisión y la aprobación del Pull Request definitivo requieren confirmación humana. El informe académico formal se redactará cuando se reciba el formato del docente.
