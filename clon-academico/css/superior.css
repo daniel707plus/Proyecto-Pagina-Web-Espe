@@ -179,6 +179,51 @@
   .panel-navegacion {
     grid-template-columns: repeat(2, 1fr);
   }
+
+  .franja-accesos {
+    padding: 4px 0;
+    font-size: 0.8125rem;
+  }
+
+  .franja-accesos .acceso-secundario,
+  .franja-accesos .enlaces-complementarios {
+    display: none;
+  }
+
+  #encabezado:target .acceso-secundario {
+    display: list-item;
+  }
+
+  #encabezado:target .enlaces-complementarios {
+    display: flex;
+  }
+
+  #identidad-institucional {
+    min-height: 76px;
+    padding: 7px 0;
+  }
+}
+
+@media screen and (min-width: 900px) {
+  .franja-accesos .acceso-secundario {
+    display: list-item;
+  }
+
+  #identidad-institucional {
+    min-height: 92px;
+    padding: 12px 0;
+  }
+}
+
+@media screen and (min-width: 1025px) {
+  .franja-accesos {
+    padding: 8px 0;
+    font-size: 0.875rem;
+  }
+
+  .franja-accesos .enlaces-complementarios {
+    display: flex;
+  }
 }
 
 @media screen and (min-width: 1160px) {
@@ -193,8 +238,12 @@
   }
 
   #identidad-institucional {
-    min-height: 78px;
-    padding: 9px 0;
+    min-height: 68px;
+    padding: 6px 0;
+  }
+
+  .enlace-identidad {
+    max-width: 194px;
   }
 
   #navegacion-movil {
@@ -217,7 +266,7 @@
   }
 
   #menus-desplegables summary {
-    padding: 11px 6px;
+    padding: 8px 6px;
     font-size: 0.875rem;
   }
 
@@ -399,6 +448,7 @@
 
 #ver-sedes:target .diapositiva-sede {
   min-height: 330px;
+  height: auto;
   visibility: visible;
   animation: none;
 }
@@ -545,7 +595,8 @@
 
 @media screen and (min-width: 640px) {
   .diapositiva-sede {
-    min-height: 580px;
+    min-height: 460px;
+    height: 56.5vh;
   }
 
   .tarjeta-sede h2,
@@ -562,13 +613,21 @@
   }
 }
 
+@media screen and (min-width: 1025px) {
+  .diapositiva-sede {
+    min-height: 430px;
+    height: 49vh;
+  }
+}
+
 @media screen and (min-width: 1160px) {
   .marco-sede {
     margin-bottom: 40px;
   }
 
   .diapositiva-sede {
-    min-height: 64vh;
+    min-height: 410px;
+    height: 39vh;
   }
 
   #buscador-carreras h1 {
@@ -583,6 +642,7 @@
 
   .diapositiva-sede {
     min-height: 330px;
+    height: auto;
     visibility: visible;
     animation: none;
   }

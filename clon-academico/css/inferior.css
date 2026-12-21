@@ -4,7 +4,7 @@
 }
 
 #oferta-academica {
-  padding: 76px 0 36px;
+  padding: 76px 0 16px;
   background-color: #fbfbfb;
   color: #111111;
   text-align: center;
@@ -82,7 +82,7 @@
 
 @media screen and (min-width: 481px) {
   #oferta-academica {
-    padding: 62px 0 39px;
+    padding: 62px 0 17px;
   }
 
   #oferta-academica .contenedor {
@@ -123,7 +123,7 @@
 
 @media screen and (min-width: 1025px) {
   #oferta-academica {
-    padding: 22px 0 51px;
+    padding: 22px 0 25px;
   }
 
   #oferta-academica .lista-oferta {
@@ -208,7 +208,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  background-image: url("../../assets/imagenes/terceros-local/oferta/vista-aerea-espe.jpg");
+  background-image: url("../../assets/imagenes/terceros-local/carrusel/matriz-sangolqui.webp");
   background-position: center 60%;
   text-decoration: none;
 }
