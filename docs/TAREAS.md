@@ -89,8 +89,8 @@ Martín prepara los estilos generales iniciales. Los cambios posteriores en `gen
 - [x] Definir los estilos generales iniciales con las técnicas acordadas.
 - [x] Construir el encabezado, los accesos rápidos, la barra principal, los siete desplegables y la navegación móvil con las técnicas HTML y CSS permitidas. Verificado en Edge a 1920 × 1080, 1366 × 768, 768 × 1024 y 390 × 844. Se contrastaron los 136 enlaces con el inventario local de la portada.
   - Los desplegables nativos se activan por clic, teclado o tacto. El menú móvil se abre dentro de la página mediante un anclaje CSS y se cierra con «Cerrar menú». La apertura por puntero del original y su panel lateral se sustituyen por esos controles.
-- [ ] Representar el carrusel principal con una secuencia de sedes acorde al alcance académico.
-- [ ] Construir el formulario de carreras y la sección de Investigación e Innovación.
+- [x] Representar el carrusel principal con las tres imágenes locales y un ciclo CSS de seis segundos por sede. Verificado en Edge a 1920 × 1080, 1366 × 768, 768 × 1024 y 390 × 844, con indicadores, pausa, reanudación y movimiento reducido. La vista en lista permite acceder directamente a las tres sedes y sustituye el avance manual entre diapositivas.
+- [x] Construir el formulario de carreras y la sección de Investigación e Innovación. Verificado en las cuatro resoluciones con envío GET y los cuatro parámetros del catálogo, los destinos de las tarjetas, recursos locales, distribución adaptable y revisión de las restricciones académicas. Las capturas completas y comparaciones de la fase 5B se guardaron en `.playwright-mcp/fase-5b/`.
 
 ### Daniel
 
