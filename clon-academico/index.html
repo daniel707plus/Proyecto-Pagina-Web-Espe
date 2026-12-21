@@ -406,7 +406,95 @@
   <!-- FIN DANIEL PIE_DE_PAGINA -->
 
   <!-- INICIO DANIEL ACCESOS_FLOTANTES -->
-  <aside id="accesos-flotantes" aria-label="Accesos flotantes"></aside>
+  <aside id="accesos-flotantes" aria-label="Accesos flotantes">
+    <nav aria-label="Servicios de atención y ayuda">
+      <a class="boton-flotante boton-accesibilidad" href="#panel-accesibilidad" aria-label="Abrir accesibilidad"><span class="icono-flotante" aria-hidden="true">&#xf29a;</span></a>
+      <a class="enlace-atencion-flotante" href="https://www.espe.edu.ec/atencion-quejas-y-denuncias">Atención, quejas y denuncias <span class="icono-flotante" aria-hidden="true">&#xf086;</span></a>
+      <a class="boton-flotante boton-chat" href="#panel-orientacion" aria-label="Abrir asistente ESPE"><span class="icono-flotante" aria-hidden="true">&#xf075;</span></a>
+      <a class="boton-cookies" href="#panel-cookies">Gestionar consentimiento</a>
+    </nav>
+
+    <section id="panel-cookies" class="panel-ayuda" aria-labelledby="titulo-cookies" tabindex="-1">
+      <header class="cabecera-panel">
+        <h2 id="titulo-cookies">Gestionar consentimiento</h2>
+        <a class="cerrar-panel" href="#accesos-flotantes" aria-label="Cerrar consentimiento">×</a>
+      </header>
+      <div class="cuerpo-panel">
+        <p>El portal de la ESPE utiliza cookies. En esta demostración puedes seleccionar tus preferencias de forma local.</p>
+        <form class="formulario-cookies" aria-label="Preferencias de consentimiento de la demostración">
+          <fieldset>
+            <legend>Consentimiento</legend>
+            <label class="opcion-cookies"><input type="radio" name="consentimiento" value="aceptar"> Aceptar</label>
+            <label class="opcion-cookies"><input type="radio" name="consentimiento" value="denegar"> Denegar</label>
+          </fieldset>
+          <details class="detalle-panel">
+            <summary>Ver preferencias</summary>
+            <fieldset>
+              <legend>Categorías de cookies</legend>
+              <label class="opcion-cookies"><input type="checkbox" checked disabled> Funcional (siempre activo)</label>
+              <label class="opcion-cookies"><input type="checkbox" name="preferencias"> Preferencias</label>
+              <label class="opcion-cookies"><input type="checkbox" name="estadisticas"> Estadísticas</label>
+              <label class="opcion-cookies"><input type="checkbox" name="marketing"> Marketing</label>
+            </fieldset>
+          </details>
+          <button class="restablecer-cookies" type="reset">Restablecer elección</button>
+        </form>
+        <p class="nota-panel">Las opciones son ilustrativas y no almacenan preferencias ni gestionan cookies reales.</p>
+        <div class="enlaces-panel">
+          <a href="https://www.espe.edu.ec/politica-de-cookies/">Política de cookies</a>
+          <a href="https://www.espe.edu.ec/proteccion-de-datos-personales/">Protección de datos personales</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="panel-accesibilidad" class="panel-ayuda" aria-labelledby="titulo-accesibilidad" tabindex="-1">
+      <header class="cabecera-panel">
+        <h2 id="titulo-accesibilidad">Accesibilidad</h2>
+        <a class="cerrar-panel" href="#accesos-flotantes" aria-label="Cerrar accesibilidad">×</a>
+      </header>
+      <div class="cuerpo-panel">
+        <p>Consulta las opciones de lectura y navegación disponibles en tu navegador y dispositivo.</p>
+        <details class="detalle-panel">
+          <summary>Tamaño del texto</summary>
+          <p>Usa el zoom del navegador para ampliar o reducir el contenido de la página.</p>
+        </details>
+        <details class="detalle-panel">
+          <summary>Navegación por teclado</summary>
+          <p>Usa Tab y Mayús + Tab para recorrer los enlaces, y Enter para activarlos.</p>
+        </details>
+        <details class="detalle-panel">
+          <summary>Contraste y lectura</summary>
+          <p>Usa las opciones de contraste, ampliación y lectura de tu sistema operativo.</p>
+        </details>
+        <a class="enlace-panel" href="https://www.espe.edu.ec/">Consultar accesibilidad en el portal ESPE</a>
+        <p class="nota-panel">Panel de orientación con instrucciones de accesibilidad para el usuario.</p>
+      </div>
+    </section>
+
+    <section id="panel-orientacion" class="panel-ayuda" aria-labelledby="titulo-orientacion" tabindex="-1">
+      <header class="cabecera-panel cabecera-asistente">
+        <h2 id="titulo-orientacion">Asistente ESPE</h2>
+        <a class="cerrar-panel" href="#accesos-flotantes" aria-label="Cerrar asistente ESPE">×</a>
+      </header>
+      <div class="cuerpo-panel">
+        <p class="mensaje-orientacion">¡Hola! Consulta información académica y servicios de la ESPE mediante estas preguntas frecuentes.</p>
+        <details class="detalle-panel">
+          <summary>¿Qué maestrías ofrecen?</summary>
+          <p>Revisa los programas vigentes en el <a href="https://www.espe.edu.ec/programas-posgrados/">portal de posgrados</a>.</p>
+        </details>
+        <details class="detalle-panel">
+          <summary>¿Qué carreras ofrece la ESPE?</summary>
+          <p>Consulta el <a href="https://www.espe.edu.ec/hub-carreras/">buscador institucional de carreras</a>.</p>
+        </details>
+        <details class="detalle-panel">
+          <summary>¿Dónde puedo solicitar atención?</summary>
+          <p>Visita el área de <a href="https://www.espe.edu.ec/atencion-quejas-y-denuncias">atención, quejas y denuncias</a>.</p>
+        </details>
+        <a class="enlace-panel" href="https://www.espe.edu.ec/">Abrir portal institucional</a>
+        <p class="nota-panel">Demostración de orientación mediante preguntas frecuentes y enlaces, sin chat en tiempo real.</p>
+      </div>
+    </section>
+  </aside>
   <!-- FIN DANIEL ACCESOS_FLOTANTES -->
 </body>
 </html>
